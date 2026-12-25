@@ -6379,5 +6379,1202 @@ window.GOVERNMENT_LINK_DETAILS = {
         "Board notices and candidate services"
       ]
     ]
+  },
+  "indiaai-fellowship-2026-27": {
+    "id": "indiaai-fellowship-2026-27",
+    "icon": "🤖",
+    "type": "Government of India • AI research fellowship",
+    "title": "IndiaAI Fellowship 2026–27 – UG, Integrated and PG Students",
+    "desc": "Research support of up to ₹1 lakh for eligible UG / IDD students and ₹2 lakh for eligible PG students; the 2026 application deadline has passed.",
+    "status": "2026 cohort closed • last date 30 November 2026",
+    "updated": "Checked 25 December 2026",
+    "overview": "The IndiaAI Fellowship is part of the Government of India's IndiaAI Mission / FutureSkills initiative. It supports selected students undertaking approved AI-related projects through their recognised higher-education institutions. The published student guidelines provide up to ₹1 lakh for qualifying undergraduate / integrated dual-degree projects and up to ₹2 lakh for qualifying postgraduate projects, subject to the scheme's staged disbursement, academic performance, project-guide endorsement and institutional verification. A university circular for the 2026 cohort gave 30 November 2026 as the application deadline; that date has passed.",
+    "elig": [
+      "Undergraduate / Bachelor's (Honours with Research) / Integrated Dual Degree applicants must be in the prescribed final-year stage, have completed at least three AI-related courses and meet the published academic-performance threshold (80% or equivalent under the updated guidelines).",
+      "Postgraduate applicants must be studying an AI-related course in the eligible semester / year and meet the marks or CGPA conditions in the current guidelines.",
+      "The project or thesis must be AI / AI-related and must be supported by a project guide and the institution's authorised head / registrar.",
+      "PhD fellowships follow a separate research-fellowship track and eligibility; do not assume UG / PG benefit amounts apply to PhD scholars."
+    ],
+    "steps": [
+      "Open the official IndiaAI Fellowship portal and download the current guidelines and student project manual.",
+      "Check the academic-year / cohort and confirm that the institution and programme are eligible.",
+      "Prepare an AI-related project proposal and obtain the required endorsement from the project guide and institution head.",
+      "Submit the nomination through the official portal within the advertised cohort window.",
+      "Follow institutional verification and IndiaAI scrutiny; selected students must submit project progress and academic records for the later funding tranche.",
+      "For the next cohort, wait for a new official notice rather than reusing the expired 2026 application period."
+    ],
+    "docs": [
+      "Student identity and current enrolment / bonafide certificate",
+      "Academic marksheets / CGPA records meeting the applicable threshold",
+      "AI-related course completion evidence for the UG / IDD track",
+      "Project proposal, project guide endorsement and institution approval",
+      "Bank / institutional details and other documents requested by the current portal"
+    ],
+    "notes": [
+      "Up to ₹1 lakh (UG / IDD) and ₹2 lakh (PG) are scheme ceilings, not automatic payments to every student.",
+      "The 30 November 2026 deadline was published in a higher-education institution circular; as at 25 December 2026 it is past.",
+      "The scheme requires project-based work and staged progress verification; it is not a general merit scholarship for any course."
+    ],
+    "links": [
+      [
+        "IndiaAI Fellowship – Official Portal",
+        "https://fellowship.indiaai.gov.in/",
+        "Official application and cohort information"
+      ],
+      [
+        "IndiaAI Fellowship – Updated Guidelines (PDF)",
+        "https://fellowship.indiaai.gov.in/formats/Updated_Guidelines_IndiaAI_Fellowship_010725.pdf",
+        "UG, integrated, PG and research eligibility"
+      ],
+      [
+        "IndiaAI – Mission and FutureSkills",
+        "https://indiaai.gov.in/",
+        "Government programme information"
+      ]
+    ]
+  },
+  "mahadiscom-recruitment-2026": {
+    "id": "mahadiscom-recruitment-2026",
+    "icon": "⚡",
+    "type": "Maharashtra • Public-sector recruitment",
+    "title": "Mahavitaran (MSEDCL) Recruitment 2026 – Official Career Notices",
+    "desc": "MSEDCL issued 2026 advertisements for Chief Engineer, Superintending Engineer and Company Secretary roles; the application deadlines for those notices have passed.",
+    "status": "2026 notices checked • listed application periods closed",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra State Electricity Distribution Company Limited (MSEDCL / Mahavitaran) publishes recruitment notices only through its official website. Its November 2026 recruitment notices included Advertisement 02/2026 for Company Secretary and Joint Company Secretary, Advertisement 03/2026 for Chief Engineer (Distribution) and Advertisement 04/2026 for Superintending Engineer (Distribution). These were experienced professional / senior-level roles, not a general open recruitment for all 10th / 12th pass candidates. The company separately warned applicants to rely only on its official website and its own application links.",
+    "elig": [
+      "Eligibility is advertisement-specific. The 2026 posts required professional membership / graduate qualifications or an Electrical Engineering degree together with substantial post-qualification experience.",
+      "The Company Secretary / Joint Company Secretary advertisement required ACS membership and significant senior corporate / secretarial experience.",
+      "The Chief Engineer and Superintending Engineer posts required an Electrical Engineering degree and prescribed power-sector / power-distribution experience.",
+      "Age, reservation, experience, Marathi knowledge, application format and selection stages must be read from the exact advertisement."
+    ],
+    "steps": [
+      "Open MSEDCL's Recruitment & Career Options page and look for the exact advertisement number.",
+      "Download and read the full PDF; check the post, qualification, experience, age, category vacancies, method of application and last date.",
+      "For the November 2026 advertisements, note that the stated application periods ended in November / early December 2026; do not use an old PDF as an active form.",
+      "For a new advertisement, use only the application link, email or address stated in that specific official notification.",
+      "Save the application acknowledgement / dispatch proof and follow the company website for shortlisting and interview updates."
+    ],
+    "docs": [
+      "Degree / professional membership certificate as required for the post",
+      "Age proof and identity documents",
+      "Caste and caste-validity certificates where applicable",
+      "Post-qualification experience certificates and current / last pay evidence",
+      "Marathi-language proof where required",
+      "Prescribed application form, photograph, declaration and any demand draft / fee stated in the advertisement"
+    ],
+    "notes": [
+      "Advertisement 03/2026 (Chief Engineer) and 04/2026 (Superintending Engineer) had a 4 December 2026 receipt deadline; Advertisement 02/2026 (Company Secretary / Joint Company Secretary) had a 20 November 2026 email deadline.",
+      "Do not describe these senior-level advertisements as a general Mahavitaran mega recruitment for line staff / clerks.",
+      "MSEDCL's 13 November 2026 notice says recruitment information and online application links are to be published only on its official website. Beware of forwarded WhatsApp forms and agents."
+    ],
+    "links": [
+      [
+        "MSEDCL – Recruitment & Career Options",
+        "https://www.mahadiscom.in/en/recruitment-career-options/",
+        "Official vacancy list and application instructions"
+      ],
+      [
+        "MSEDCL Advertisement 03/2026 – Chief Engineer",
+        "https://www.mahadiscom.in/en/msedcl-advt-no-03-2026-advertisement-for-the-post-of-chief-engineer-dist-under-direct-recruitment/",
+        "Official advertisement and PDF"
+      ],
+      [
+        "MSEDCL Advertisement 04/2026 – Superintending Engineer",
+        "https://www.mahadiscom.in/wp-content/uploads/2026/11/MSEDCL-ADVT.-NO.-04_2026-_SUPTD.-ENGINEER_DIST._18112026.pdf",
+        "Official advertisement PDF"
+      ],
+      [
+        "MSEDCL Recruitment Authenticity Notice",
+        "https://www.mahadiscom.in/en/notification-regarding-direct-recruitment-in-mahavitaran/",
+        "Company warning about official-only recruitment links"
+      ]
+    ]
+  },
+  "india-post-gds-recruitment-2026": {
+    "id": "india-post-gds-recruitment-2026",
+    "icon": "📮",
+    "type": "Government of India • Department of Posts",
+    "title": "India Post Recruitment 2026 – GDS, BPM and ABPM",
+    "desc": "The latest verified 2026 cycle was GDS Schedule-II, July 2026; applications closed on 21 September and the first shortlisted list has been published.",
+    "status": "Schedule-II July 2026 applications closed • shortlist published",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Department of Posts recruits Gramin Dak Sevaks (GDS), including Branch Postmaster (BPM), Assistant Branch Postmaster (ABPM) and Dak Sevak, through the official GDS online-engagement portal. The verified Schedule-II, July 2026 notification was dated 20 August 2026. Registration ran from 31 August to 19 September 2026 and application submission / fee payment ran from 2 to 21 September 2026. The portal now displays the List-I shortlisted candidates for that schedule. GDS engagement is governed by its own Conduct and Engagement Rules and is not the same as regular Central Government civil-service employment.",
+    "elig": [
+      "Candidates must meet the age, educational, local-language and other eligibility conditions in the specific GDS notification.",
+      "The July 2026 notification required the prescribed Class 10 qualification and knowledge of the local language for the selected circle / division.",
+      "A candidate may submit only one registration / application for the specified schedule; duplicate applications can lead to cancellation.",
+      "BPM applicants must arrange suitable accommodation for the Branch Post Office at their own cost, as stated in the notification."
+    ],
+    "steps": [
+      "Open the official India Post GDS Online Engagement portal and select the active schedule, if one is displayed.",
+      "Download the schedule-specific descriptive notification and circle-wise vacancy annexure before applying.",
+      "Register with the required identity and mobile details; upload photograph and signature as instructed.",
+      "Select the circle / division and post preference carefully, then submit the online form and fee if applicable.",
+      "Download the acknowledgement and monitor the official shortlisted-candidate lists and document-verification instructions.",
+      "For Schedule-II, July 2026, use the portal for shortlist / next-stage updates; the fresh application window is closed."
+    ],
+    "docs": [
+      "Class 10 marksheet / certificate with Mathematics and English details as required by the notice",
+      "Proof of date of birth and identity",
+      "Local-language study / knowledge evidence as prescribed",
+      "Recent photograph and signature",
+      "Category / disability certificate if claiming a notified reservation",
+      "Original documents for later document verification"
+    ],
+    "notes": [
+      "GDS Schedule-II, July 2026 application submission closed on 21 September 2026; correction ended on 24 September 2026.",
+      "The official portal has published List-I shortlisted candidates for this schedule; check the portal for the latest circle-wise updates.",
+      "The Department explicitly says GDS are not regular Department / Central Government employees; hours and service conditions are governed by GDS Rules, 2020.",
+      "Other India Post posts such as Postal Assistant / Sorting Assistant or MTS may be recruited through different notifications / agencies; do not assume every 'Post Office Bharti' is a GDS form."
+    ],
+    "links": [
+      [
+        "India Post – GDS Online Engagement",
+        "https://www.indiapost.gov.in/gdsonlineengagement",
+        "Official schedule, notification, vacancies and shortlist"
+      ],
+      [
+        "GDS Schedule-II July 2026 – Descriptive Notification",
+        "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
+        "Official 2026 notification and service conditions"
+      ],
+      [
+        "Department of Posts",
+        "https://www.indiapost.gov.in/",
+        "Other postal recruitment and department notices"
+      ]
+    ]
+  },
+  "msrtc-recruitment-guide": {
+    "id": "msrtc-recruitment-guide",
+    "icon": "🚌",
+    "type": "Maharashtra • State Transport Corporation",
+    "title": "MSRTC / ST Mahamandal Recruitment – Official Vacancy Verification",
+    "desc": "Check the ST Corporation's own recruitment and e-recruitment pages; do not confuse MSRTC vacancies with Maharashtra Motor Vehicle Department driver recruitment.",
+    "status": "Use the official MSRTC recruitment page • verify each notice",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra State Road Transport Corporation (MSRTC / ST Mahamandal) publishes recruitment notices on its own official Recruitment and e-Recruitment pages. Recruitment may be for drivers, conductors, apprentices or professional / administrative roles, and each notice has separate eligibility and selection conditions. A major 2026 driver advertisement for 1,177 posts is being issued by the Maharashtra Motor Vehicle Department (Transport Commissioner Office), not MSRTC. The two organisations are different and the 1,177-post notice must not be presented as an ST Corporation vacancy.",
+    "elig": [
+      "Eligibility depends on the exact MSRTC advertisement and post; driver, apprentice and professional posts have different licence, education, age and experience rules.",
+      "Applicants must check whether the post is regular, contractual, apprentice or another engagement type.",
+      "A candidate should not rely on a social-media poster that uses an MSRTC logo without an exact matching official notice."
+    ],
+    "steps": [
+      "Open the official MSRTC Recruitment page and check both Recruitment and e-Recruitment links.",
+      "Open the exact notification and verify its advertisement number, issuing authority, post name, division, vacancies, dates and application destination.",
+      "If an online application is enabled, use only the e-Recruitment link specified by MSRTC.",
+      "For driver / conductor notices, verify the licence class, experience, medical and physical requirements from the official PDF.",
+      "Save the application ID and keep checking the official page for admit-card, test and result updates."
+    ],
+    "docs": [
+      "Identity and address proof",
+      "Educational qualification documents stated in the notice",
+      "Driving licence and required transport / badge endorsements for driver posts",
+      "Experience / apprentice records where relevant",
+      "Caste / category and domicile documents if required",
+      "Photograph, signature and fee payment evidence if requested"
+    ],
+    "notes": [
+      "Do not assume a 13,567-post driver / conductor / clerk social-media claim is genuine; MSRTC has warned against fake recruitment messages in 2026.",
+      "The separate Maharashtra Motor Vehicle Department Vehicle Driver Recruitment 2026 advertises 1,177 Group C driver vacancies under 13 RTO regions. Registration starts 24 December 2026 and ends 13 January 2027 at 23:55; the examination-fee deadline is 14 January 2027. This is not an MSRTC recruitment.",
+      "MSRTC's own recruitment portal is the final source for ST Corporation vacancies. Never pay an agent for a guaranteed post."
+    ],
+    "links": [
+      [
+        "MSRTC – Official Recruitment Page",
+        "https://msrtc.maharashtra.gov.in/GeneralPages/Recruitment.aspx",
+        "Corporation recruitment notices"
+      ],
+      [
+        "MSRTC – e-Recruitment",
+        "https://www.msrtcexam.in/",
+        "Official online recruitment portal when activated"
+      ],
+      [
+        "Maharashtra Motor Vehicle Department – Vehicle Driver Recruitment 2026",
+        "https://transport.maharashtra.gov.in/1215/Vehicle-Driver-Recruitment",
+        "Separate 1,177-post RTO Department recruitment"
+      ],
+      [
+        "Maharashtra Motor Vehicle Driver Recruitment – Official Advertisement",
+        "https://transport.maharashtra.gov.in/Site/Upload/GR/Vehicle-Driver-Recruitment-Advertisement-2026.pdf",
+        "Department advertisement dated 23 December 2026"
+      ]
+    ]
+  },
+  "maharashtra-fire-service-recruitment": {
+    "id": "maharashtra-fire-service-recruitment",
+    "icon": "🚒",
+    "type": "Maharashtra • Municipal Fire & Emergency Services",
+    "title": "Fireman / Firefighter Recruitment 2026–27 – Maharashtra City-wise Notices",
+    "desc": "Fire-service hiring is issued by individual municipal corporations and local authorities; there is no single verified statewide Fireman application form.",
+    "status": "City-wise recruitment • verify the local authority's latest notice",
+    "updated": "Checked 25 December 2026",
+    "overview": "Fireman / Fire-Rescue recruitment in Maharashtra is generally conducted by the relevant Municipal Corporation or local authority under its approved service-entry and recruitment rules. The physical standards, educational qualification, fire-training certificates, driving requirements and tests may differ by city and post. Nagpur Municipal Corporation's fire-service recruitment rules were approved in 2026, but an approval of service rules is not itself an open application advertisement. Nashik Municipal Corporation's 2025 fire-service recruitment had moved into selection / appointment activity by December 2026. Applicants must therefore check their own city corporation's current notice.",
+    "elig": [
+      "The applicant must satisfy the age, education, physical fitness, medical and other eligibility requirements in the city's specific advertisement.",
+      "Fireman / Fire-Rescuer, Driver-Operator, Leading Fireman and officer posts can have different qualifications and licence / experience requirements.",
+      "A valid fire-service or technical qualification may be required where the advertisement specifies it.",
+      "The recruitment authority may conduct written, physical, skill and medical tests."
+    ],
+    "steps": [
+      "Identify the Municipal Corporation / local authority for the intended work location.",
+      "Open that authority's official recruitment / notice page and search for Fireman, Fire Rescuer, Fire Driver or Fire & Emergency Services.",
+      "Read the service rules and the actual recruitment advertisement separately; rules approval alone does not open applications.",
+      "Check the physical-test standards, height / chest requirements, driving licence, certificate and medical criteria in the advertisement.",
+      "Apply only through the portal or address officially specified by the corporation and keep the acknowledgement.",
+      "Track physical-test, written-test and selection-list updates on the same official website."
+    ],
+    "docs": [
+      "Age and identity proof",
+      "SSC / HSC / other educational certificates required by the post",
+      "Fire-training certificate / technical qualification if specified",
+      "Driving licence and transport endorsement for driver posts",
+      "Domicile / category certificates if required",
+      "Photograph, signature and medical / physical fitness documents as instructed"
+    ],
+    "notes": [
+      "No single Maharashtra-wide 2026–27 Fireman form was verified. Recruitment notices are city-specific.",
+      "Nagpur's 2026 Fire Service Rules approval does not, by itself, establish that an application window is open.",
+      "Nashik Municipal Corporation's Fire & Disaster Management recruitment notices are on its official recruitment page; verify the current stage before applying.",
+      "Never pay a private agent for a Fireman selection or a physical-test guarantee."
+    ],
+    "links": [
+      [
+        "Nagpur Municipal Corporation",
+        "https://www.nmcnagpur.gov.in/",
+        "Official city notices and recruitment"
+      ],
+      [
+        "Nashik Municipal Corporation – Fire & Disaster Management Recruitment",
+        "https://nmc.gov.in/home/getfrontpage/243/208/",
+        "Official recruitment advertisement, corrigenda and test notices"
+      ],
+      [
+        "Maharashtra Directorate of Municipal Administration",
+        "https://mahadma.maharashtra.gov.in/",
+        "Municipal recruitment coordination and notices"
+      ],
+      [
+        "Vasai-Virar City Municipal Corporation",
+        "https://vvcmc.in/",
+        "City-specific vacancy announcements"
+      ]
+    ]
+  },
+  "railway-rrb-recruitment-2026": {
+    "id": "railway-rrb-recruitment-2026",
+    "icon": "🚆",
+    "type": "Government of India • Indian Railways",
+    "title": "Railway Recruitment 2026–27 – RRB Notifications and Online Forms",
+    "desc": "Track RRB CEN notices, application windows, exam updates and results; the 2026 Station Master application window is closed.",
+    "status": "Use the live RRB notice list • CEN 08/2026 application closed",
+    "updated": "Checked 25 December 2026",
+    "overview": "Indian Railways recruits through Railway Recruitment Boards (RRBs) and other authorised railway agencies. The recruitment process is notification-based: each Centralised Employment Notice (CEN) states its posts, RRB-wise vacancies, age, qualification, fee, examination stages and schedule. One recent 2026 notification, CEN 08/2026 for Station Master, advertised 1,265 posts nationwide and had an application deadline of 25 November 2026. Railway recruitment does not have one all-purpose application form covering every post.",
+    "elig": [
+      "Eligibility varies by CEN and post. Station Master requires the educational qualification and medical standard stated in its own notice; Group D, NTPC, ALP, Technician and apprentice posts have different requirements.",
+      "Age limits, relaxations, educational qualification, technical certificates and medical standards are notification-specific.",
+      "Candidates must select the correct RRB / zone and apply only once through the authorised portal as instructed."
+    ],
+    "steps": [
+      "Open the official Railway Recruitment Boards website and select the relevant CEN / recruitment notice.",
+      "Download the full notification and check post-wise and RRB-wise vacancy tables, qualifications, age, reservation, fee and exam pattern.",
+      "Create / sign in to the official RRB Apply portal and complete the form for the chosen CEN.",
+      "Upload documents, photograph and signature in the required format and pay the fee through the official gateway.",
+      "Download the application printout / acknowledgement and track correction windows, city intimation, admit card, answer key and result.",
+      "For CEN 08/2026 Station Master, use the official portal for exam and subsequent-stage updates; the fresh application deadline has passed."
+    ],
+    "docs": [
+      "Aadhaar / identity proof as required by the CEN",
+      "Class 10 / 12 / degree / ITI / diploma documents as relevant to the post",
+      "Category / EWS / PwBD / ex-serviceman certificates, if claimed",
+      "Photograph and signature",
+      "Medical fitness / technical qualification evidence where required",
+      "Application fee transaction record and acknowledgement"
+    ],
+    "notes": [
+      "CEN 08/2026 Station Master offered 1,265 vacancies and its online application deadline was 25 November 2026.",
+      "A vacancy count from one CEN must not be applied to all Railway recruitment or all RRB regions.",
+      "Use only `rrb.indianrailways.gov.in` and `rrbapply.gov.in`; beware of lookalike websites and fee-collection agents."
+    ],
+    "links": [
+      [
+        "Railway Recruitment Boards – Official Website",
+        "https://rrb.indianrailways.gov.in/",
+        "All RRB notices, CEN and results"
+      ],
+      [
+        "RRB Apply – Official Online Portal",
+        "https://www.rrbapply.gov.in/",
+        "Online applications and candidate login"
+      ],
+      [
+        "PIB – RRB Official Recruitment Platform Guidance",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321873&lang=2&r=&reg=48",
+        "Government guidance on official recruitment channels"
+      ]
+    ]
+  },
+  "maharashtra-municipal-council-recruitment": {
+    "id": "maharashtra-municipal-council-recruitment",
+    "icon": "🏛️",
+    "type": "Maharashtra • Municipal Councils / Nagar Panchayats",
+    "title": "Nagar Parishad / Nagar Panchayat Recruitment 2026–27",
+    "desc": "Check Directorate of Municipal Administration and the relevant municipal body's own notice; a generic statewide Shipai vacancy was not verified.",
+    "status": "Post- and authority-specific • check official notices",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra Municipal Council and Nagar Panchayat recruitment may be conducted through State Municipal Services recruitment or through a particular Urban Local Body. The Directorate of Municipal Administration (DMA) coordinates municipal councils and Nagar Panchayats and publishes recruitment guidance, notices and selection-list updates. During 2026 the official DMA website displayed the Municipal State Services candidate guidelines and additional final / waiting-list notices for some cadres. These updates do not establish a fresh statewide Shipai / Peon application window for every Nagar Parishad.",
+    "elig": [
+      "Eligibility depends on the cadre and advertisement: clerk-typist, tax / administrative officer, engineering, sanitation, fire or Group-D posts have different educational and technical requirements.",
+      "Some State Municipal Services posts use a centralised selection process; other municipal vacancies may be advertised by the individual ULB.",
+      "Reservation, domicile, age and language requirements must be checked against the current notice."
+    ],
+    "steps": [
+      "Open the Directorate of Municipal Administration website and locate the Recruitment / Maharashtra Municipal State Services section.",
+      "Read the current General Guidelines to Candidates and the syllabus / exam notices for the specific cadre.",
+      "For a Nagar Parishad-specific post, open the official website of that council / Nagar Panchayat and check its recruitment / notices section.",
+      "Download the advertisement and check whether applications are open or the notice is only a selection / waiting list / appointment update.",
+      "Apply through the exact official link or in-person route stated in the advertisement; retain the acknowledgement and payment receipt."
+    ],
+    "docs": [
+      "Identity, age and Maharashtra residence proof",
+      "Educational certificates for the exact cadre",
+      "Typing / computer certificate for clerk-typist posts where required",
+      "Technical qualification for engineering / fire / specialised posts",
+      "Caste, non-creamy-layer, EWS, disability and other certificates if claimed",
+      "Photograph, signature and application fee evidence"
+    ],
+    "notes": [
+      "The Directorate's FAQ says municipal job notifications are published on the DMA or the concerned Corporation / ULB website.",
+      "The DMA site displayed additional final / waiting-list appointment notices in July 2026 and candidate guidelines dated 1 January 2026; these are not the same as fresh applications.",
+      "Do not advertise 'Nagar Parishad Shipai Bharti 2026–27' with a vacancy number or last date unless a signed local / State advertisement confirms it."
+    ],
+    "links": [
+      [
+        "Directorate of Municipal Administration – Maharashtra",
+        "https://mahadma.maharashtra.gov.in/",
+        "State notices, Municipal Services guidelines and updates"
+      ],
+      [
+        "Maharashtra ULB Data Portal",
+        "https://ulbdataportal.in/",
+        "Urban local body directory and municipal administration information"
+      ],
+      [
+        "Maharashtra Government Portal",
+        "https://maharashtra.gov.in/",
+        "Government orders and department information"
+      ]
+    ]
+  },
+  "maharashtra-water-resources-recruitment": {
+    "id": "maharashtra-water-resources-recruitment",
+    "icon": "💧",
+    "type": "Maharashtra • Water Resources Department",
+    "title": "Maharashtra Water Resources Department Recruitment 2026–27",
+    "desc": "The 39,722 figure is an approved staffing structure, not 39,722 open vacancies; apply only against a separate recruitment notice.",
+    "status": "Staffing structure approved • no corresponding statewide application notice verified",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Maharashtra Cabinet approved a revised staffing structure for the Water Resources Department in October 2026, totalling 39,722 positions / manpower services across regular and outsourced categories. The official Cabinet decision explains that this includes 31,541 regular positions (including 1,982 working posts in a dead cadre) and 8,181 outsourced manpower services. This is an organisational staffing structure, not a live recruitment advertisement for 39,722 vacant posts. Applicants must wait for separate post-wise recruitment notices and rules.",
+    "elig": [
+      "Eligibility is post-specific: engineering, irrigation assistant, clerk, survey, field and technical roles each have distinct qualifications and recruitment rules.",
+      "A sanctioned staffing pattern does not establish that a particular post is vacant, funded for direct recruitment or open for applications.",
+      "Recruitment may be handled centrally or by the relevant regional / project establishment according to the issued advertisement."
+    ],
+    "steps": [
+      "Open the Maharashtra Water Resources Department website and the Government GR / Cabinet decision portal.",
+      "Search for a new recruitment advertisement with a post name, advertisement number, vacancy distribution and application dates.",
+      "Read the exact service-entry / recruitment rules and check technical qualification, age, reservation and selection process.",
+      "Apply through the online portal / authority named in the signed advertisement only.",
+      "Keep the acknowledgement and track examination, document verification and merit-list updates on the official site."
+    ],
+    "docs": [
+      "Educational certificate and technical qualification relevant to the post",
+      "Age and identity proof",
+      "Maharashtra domicile / residence evidence if required",
+      "Caste / EWS / non-creamy-layer / disability certificates, if claimed",
+      "Experience / registration / licence documents where the post requires them",
+      "Photograph, signature and application-fee receipt"
+    ],
+    "notes": [
+      "The 39,722 approved figure includes 31,541 regular posts and 8,181 outsourced manpower services; it must not be advertised as 39,722 open government jobs.",
+      "The Cabinet decision created / reorganised certain cadres including Irrigation Assistant, but a separate recruitment notice is still required before applications can be accepted.",
+      "No fresh statewide 2026–27 application form matching the generic supplied headline was verified during this review."
+    ],
+    "links": [
+      [
+        "Maharashtra Water Resources Department",
+        "https://wrd.maharashtra.gov.in/",
+        "Official department notices and recruitment"
+      ],
+      [
+        "Maharashtra Government – Cabinet Decision on WRD Staffing",
+        "https://maharashtra.gov.in/Upload/PDF/Cabinet-Decisions27102026-Meeting-No42-05-11-2026.pdf",
+        "Official approved staffing structure"
+      ],
+      [
+        "Maharashtra Government GR Portal",
+        "https://gr.maharashtra.gov.in/",
+        "Recruitment rules and Government Resolutions"
+      ]
+    ]
+  },
+  "maharashtra-gram-rojgar-sevak-recruitment": {
+    "id": "maharashtra-gram-rojgar-sevak-recruitment",
+    "icon": "🌱",
+    "type": "Maharashtra • MGNREGS local engagement",
+    "title": "Gram Rojgar Sevak / Gram Rojgar Sahayak Recruitment",
+    "desc": "Engagement is local and notice-based; the State lists an ₹8,000 monthly honorarium under a 2024 GR, not a universal statewide vacancy.",
+    "status": "District / Gram Panchayat notice required",
+    "updated": "Checked 25 December 2026",
+    "overview": "Gram Rojgar Sevak (also referred to in some notices as Gram Rojgar Sahayak) supports local implementation of the Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS). The work can include job-card records, work-demand registers, muster-roll and measurement coordination, MIS entries and supporting the Gram Panchayat. Maharashtra's Planning Department lists a Government Resolution dated 3 October 2024 providing a monthly honorarium of ₹8,000 for Gram Rojgar Sevaks. Recruitment / engagement is handled through local and district-level processes; the honorarium is not evidence of a current open vacancy in every Gram Panchayat.",
+    "elig": [
+      "The required education, computer knowledge, age, residence and other conditions are set by the particular district / Gram Panchayat advertisement.",
+      "The role is connected to the local Gram Panchayat / MGNREGS implementation area; the applicant may need local residence or local-language knowledge.",
+      "The position may be an honorarium-based local engagement rather than a regular permanent State civil-service post."
+    ],
+    "steps": [
+      "Check the Zilla Parishad website, CEO ZP notices and the relevant Block Development Office / Panchayat Samiti recruitment notices.",
+      "Search the advertisement for Gram Rojgar Sevak / Gram Rojgar Sahayak and confirm the village / Gram Panchayat allocation.",
+      "Read education, computer, age, residence, selection, merit and document rules from the exact notice.",
+      "Submit the application to the authority and by the method stated in the notice.",
+      "Retain the acknowledgement and monitor scrutiny, merit list, objections and appointment order."
+    ],
+    "docs": [
+      "Educational certificates required by the local notice",
+      "Computer / MS-CIT or equivalent certificate if prescribed",
+      "Residence proof for the relevant Gram Panchayat / district where required",
+      "Age and identity proof",
+      "Caste / non-creamy-layer / EWS certificates if claimed",
+      "Photograph, signature and any prescribed undertaking"
+    ],
+    "notes": [
+      "Maharashtra Planning Department lists an ₹8,000 monthly honorarium for Gram Rojgar Sevaks under a GR dated 3 October 2024; an honorarium amount is not a statewide job opening.",
+      "Do not confuse Gram Rojgar Sevak with a registered MGNREGS job-card worker demanding wage employment; they are different roles.",
+      "There is no one permanent statewide application form for every Gram Panchayat. Wait for the competent district / local authority's advertisement."
+    ],
+    "links": [
+      [
+        "Maharashtra Planning Department – MGNREGS / Gram Rojgar Sevak",
+        "https://plan.maharashtra.gov.in/additional-programmes-of-the-department/",
+        "Official programme and honorarium information"
+      ],
+      [
+        "MGNREGA – Official Portal",
+        "https://nrega.dord.gov.in/",
+        "Scheme implementation and public reports"
+      ],
+      [
+        "Maharashtra Government GR Portal",
+        "https://gr.maharashtra.gov.in/",
+        "Search the 3 October 2024 Gram Rojgar Sevak GR"
+      ]
+    ]
+  },
+  "government-hospital-deo-recruitment": {
+    "id": "government-hospital-deo-recruitment",
+    "icon": "🏥",
+    "type": "Maharashtra • Public Health / NHM contract recruitment",
+    "title": "Government Hospital Data Entry Operator Recruitment",
+    "desc": "DEO posts are advertised by individual hospitals, municipal corporations and District Health Societies; there is no single statewide open form.",
+    "status": "District / institution-specific • verify contract and deadline",
+    "updated": "Checked 25 December 2026",
+    "overview": "Data Entry Operator vacancies in government hospitals may be issued by the National Health Mission (NHM) Maharashtra, a District Health Society, a Government Medical College / hospital or a Municipal Corporation health department. Many such posts are contractual and tied to a specific health programme, project or fixed period. The qualification may include HSC / graduation, computer certification, typing, relevant experience and local-language requirements. A generic 'Government Hospital DEO Recruitment 2026' headline does not establish one statewide recruitment drive.",
+    "elig": [
+      "The applicant must meet the educational qualification, computer / typing certificate, experience and age conditions in the institution's advertisement.",
+      "The post may be contractual, project-funded or temporary; check tenure, remuneration, working location and renewal conditions.",
+      "A district / hospital notice may require Maharashtra residence, Marathi knowledge or local registration."
+    ],
+    "steps": [
+      "Open the NHM Maharashtra recruitment page and the official website of the relevant District Health Society / hospital / municipal corporation.",
+      "Search the exact advertisement number, programme name and post of Data Entry Operator / DEO.",
+      "Download the notice and verify whether applications are online, by post or in person.",
+      "Prepare the computer, typing and educational proofs required by the specific notice.",
+      "Submit only to the official receiving authority before the stated date and retain proof of submission.",
+      "Check the same institution website for shortlist, interview, document-verification and selection notices."
+    ],
+    "docs": [
+      "HSC / graduation certificate as required by the post",
+      "Computer course certificate such as MS-CIT / equivalent if prescribed",
+      "Typing certificate / speed proof if required",
+      "Experience certificate for data-entry / hospital MIS work, if required",
+      "Age, identity and residence proof",
+      "Caste / EWS / disability documents if claimed",
+      "Photograph, signature and application receipt"
+    ],
+    "notes": [
+      "A BMC Public Health Department DEO notice in November 2026 was for two contractual Data Entry Operator posts and had an application deadline of 26 November 2026; it is not an open statewide drive.",
+      "Vacancy count, salary and work location must be taken from the actual district / hospital advertisement, not copied from a generic article.",
+      "Never send Aadhaar, bank data or a payment to a private WhatsApp number claiming guaranteed government-hospital selection."
+    ],
+    "links": [
+      [
+        "National Health Mission Maharashtra",
+        "https://nhm.maharashtra.gov.in/",
+        "NHM notices and programme recruitment"
+      ],
+      [
+        "Maharashtra Public Health Department",
+        "https://phd.maharashtra.gov.in/",
+        "Department and district health information"
+      ],
+      [
+        "Brihanmumbai Municipal Corporation",
+        "https://portal.mcgm.gov.in/",
+        "Mumbai municipal recruitment notices"
+      ],
+      [
+        "Maharashtra District Websites",
+        "https://maharashtra.gov.in/",
+        "Find the relevant district health / recruitment notice"
+      ]
+    ]
+  },
+  "maharashtra-district-court-recruitment": {
+    "id": "maharashtra-district-court-recruitment",
+    "icon": "⚖️",
+    "type": "Maharashtra • Judiciary recruitment",
+    "title": "District Court / Bombay High Court Recruitment 2026–27",
+    "desc": "Court staff notices are issued through the High Court / District Judiciary; the 2025 common Clerk and Peon processes continued to receive updates in 2026.",
+    "status": "Check current recruitment notice and candidate-specific stage",
+    "updated": "Checked 25 December 2026",
+    "overview": "Recruitment for court establishment posts in Maharashtra may be published by the Bombay High Court for its Principal Seat and Benches, or by a particular District / Taluka Court under the authorised judiciary process. The High Court's recruitment listings show common 2025 Clerk and Peon / Hamal / Farash recruitment notices for Bombay, Nagpur and Aurangabad, updated with further notices in 2026. Other 2026 listings include a Cook-cum-Peon recruitment and technical manpower posts for courts on a contractual basis. These are separate notices, not a single 2026–27 'District Court Bharti' form.",
+    "elig": [
+      "Clerk, Peon / Hamal / Farash, Stenographer, Driver and technical-system posts have different educational, typing, shorthand, driving or technical criteria.",
+      "Age, reservation, local-language and document requirements are governed by the specific recruitment notice.",
+      "A contract-based System Officer / Senior System Officer post must not be treated as a permanent clerk / peon vacancy."
+    ],
+    "steps": [
+      "Open the Bombay High Court official Recruitment / Notifications section.",
+      "Search for the exact post title, advertisement date and establishment (Principal Seat, Nagpur Bench, Aurangabad Bench or District / Taluka Court).",
+      "Download the detailed advertisement and verify application window, fee, qualification, age, exam pattern and selection stages.",
+      "For an existing application, use the official candidate login / notices for admit card, screening test, skill test, result and document verification.",
+      "For a District Court outside the High Court establishment notice, follow the link to the official Maharashtra District Courts / eCourts portal and the specific court's notice."
+    ],
+    "docs": [
+      "Educational certificates and marksheets for the post",
+      "Typing / shorthand / computer / driving / technical certificate if the post requires it",
+      "Age, identity and address proof",
+      "Caste / EWS / disability certificates if claimed",
+      "Photograph, signature and fee receipt",
+      "Original documents for scrutiny and verification"
+    ],
+    "notes": [
+      "The Bombay High Court recruitment page was updated in December 2026 with ongoing notices for common Clerk and Peon / Hamal / Farash processes originally published in December 2025.",
+      "The High Court also listed 2026 Cook-cum-Peon and technical manpower recruitment notices. Check the exact notice rather than assuming every post is a fresh district-court application.",
+      "Avoid private forms claiming a direct appointment in a court without a corresponding official advertisement."
+    ],
+    "links": [
+      [
+        "Bombay High Court – Official Recruitment Notices",
+        "https://bombayhighcourt.gov.in/bhc/all-notifications",
+        "High Court, Bench and establishment recruitment"
+      ],
+      [
+        "Bombay High Court – Main Website",
+        "https://bombayhighcourt.gov.in/",
+        "Official notices, recruitment and candidate updates"
+      ],
+      [
+        "Maharashtra District Courts – eCourts Services",
+        "https://services.ecourts.gov.in/",
+        "District / Taluka court information and links"
+      ]
+    ]
+  },
+  "jio-careers-work-from-home": {
+    "id": "jio-careers-work-from-home",
+    "icon": "🏠",
+    "type": "Private-sector careers • Reliance Jio",
+    "title": "Jio Work From Home Jobs – Official Careers and Fraud Check",
+    "desc": "Jio advertises genuine roles through its own careers site, but a generic 'work from home vacancy' link is not proof of a remote job.",
+    "status": "Private employer • role and work location vary",
+    "updated": "Checked 25 December 2026",
+    "overview": "Reliance Jio is a private-sector employer. Its official careers website lists opportunities across technology, campus, Jio Point, sales and other business areas. Some roles may offer flexible or location-specific arrangements, but there is no verified universal Jio 'work from home' vacancy open to everyone. Applicants must check the individual role's work location, employment type, skills and selection process. Reliance Industries publishes a fraud alert warning that it does not charge applicants for jobs or interviews and does not issue offers through unauthorised agents.",
+    "elig": [
+      "Eligibility is role-specific and may include education, technical skills, language, work experience and the ability to work at a designated location.",
+      "A work-from-home arrangement must be explicitly stated in the official job description / offer; do not infer it from a social-media post.",
+      "Jio / Reliance roles are private employment, not Government of India jobs."
+    ],
+    "steps": [
+      "Open the official Jio Careers website and search by role, location, business area and employment type.",
+      "Open the individual vacancy and read the work location, shift, required skills, employment type and application steps.",
+      "Create / sign in to the official applicant profile and submit the resume through the careers site.",
+      "Check that interview communication comes from a legitimate company domain and verify any offer through the official company channel.",
+      "Do not pay a registration fee, laptop security deposit, training deposit or interview fee to any agent."
+    ],
+    "docs": [
+      "Updated resume / CV",
+      "Education and experience records requested by the specific role",
+      "Identity and work-authorisation details through the official recruitment process",
+      "Portfolio / certification for technical or specialist roles if required"
+    ],
+    "notes": [
+      "Reliance Industries states that it does not charge job seekers for employment offers, interviews or starter kits and does not appoint agents to issue offers.",
+      "Do not share Aadhaar, PAN, bank details or documents through personal Gmail / WhatsApp before verifying the hiring process.",
+      "If a Jio role is not explicitly marked remote / work from home, treat the work location as the one stated in the vacancy."
+    ],
+    "links": [
+      [
+        "Jio Careers – Official Job Search",
+        "https://careers.jio.com/",
+        "Official vacancies and application"
+      ],
+      [
+        "Reliance Industries – Recruitment Fraud Alert",
+        "https://www.ril.com/careers/search-apply/fraud-alert",
+        "Official anti-fraud guidance"
+      ],
+      [
+        "Jio Careers – Students / Campus Opportunities",
+        "https://careers.jio.com/",
+        "Official campus and early-career roles"
+      ]
+    ]
+  },
+  "gram-panchayat-deo-recruitment": {
+    "id": "gram-panchayat-deo-recruitment",
+    "icon": "🖥️",
+    "type": "Maharashtra • Gram Panchayat / local administration",
+    "title": "Gram Panchayat Data Entry Operator Recruitment",
+    "desc": "Data-entry engagements are usually local, contractual or scheme-specific; there is no single verified Maharashtra-wide GP DEO application.",
+    "status": "Village / Panchayat Samiti / Zilla Parishad notice required",
+    "updated": "Checked 25 December 2026",
+    "overview": "Gram Panchayat Data Entry Operator work may be engaged by an individual Gram Panchayat, Panchayat Samiti, Zilla Parishad or a particular government programme / e-governance project. The job title, contract term, pay, education, computer qualification and selection method can differ between local notices. It should not be described as a regular statewide Government of Maharashtra cadre unless the advertisement explicitly states that status.",
+    "elig": [
+      "The applicant must meet the educational and computer / data-entry qualifications stated by the local authority.",
+      "The local notice may require Marathi typing, MS-CIT / computer certification, local residence or experience with government MIS portals.",
+      "Some roles are outsourced or contractual and have no guarantee of permanent government service."
+    ],
+    "steps": [
+      "Check the relevant Gram Panchayat notice board and official Panchayat Samiti / Zilla Parishad recruitment page.",
+      "Search the notice for Data Entry Operator, Computer Operator, MIS Assistant or the exact project title.",
+      "Read whether the engagement is direct, contractual or through an authorised service provider.",
+      "Submit the application using the receiving authority, format and date in the notice.",
+      "Keep the acknowledgement and verify interview / merit / selection updates with the issuing office."
+    ],
+    "docs": [
+      "Education certificate and marksheet",
+      "MS-CIT / computer certificate or equivalent if prescribed",
+      "Marathi / English typing certificate if required",
+      "Residence / local address proof where required",
+      "Age and identity proof",
+      "Photograph, signature and experience certificate if applicable"
+    ],
+    "notes": [
+      "Do not assume all Gram Panchayats recruit under one common notification or use one standard salary / qualification.",
+      "A Gram Rojgar Sevak / Sahayak role is separate from a general DEO engagement; check the job title and duty list carefully.",
+      "Do not pay a private placement firm unless the specific government notice identifies it as the authorised hiring agency."
+    ],
+    "links": [
+      [
+        "Rural Development Department, Maharashtra",
+        "https://rdd.maharashtra.gov.in/",
+        "Panchayat and rural-development notices"
+      ],
+      [
+        "Maharashtra District Portal",
+        "https://maharashtra.gov.in/",
+        "Find Zilla Parishad / Panchayat Samiti notices"
+      ],
+      [
+        "Mahaegram / e-GramSwaraj",
+        "https://egramswaraj.gov.in/",
+        "Panchayat digital governance information"
+      ]
+    ]
+  },
+  "maharashtra-asha-worker-selection": {
+    "id": "maharashtra-asha-worker-selection",
+    "icon": "🩺",
+    "type": "Maharashtra • National Health Mission",
+    "title": "ASHA Sevika Selection 2026–27 – Maharashtra Eligibility and Local Process",
+    "desc": "ASHA selection is local and community-based; eligibility and application are handled through the village health committee / district health authority.",
+    "status": "Village / urban-area selection • no single statewide application",
+    "updated": "Checked 25 December 2026",
+    "overview": "Accredited Social Health Activists (ASHAs) are community-based health volunteers under the National Health Mission. Maharashtra's official NHM guidance describes rural selection criteria and directs an eligible woman to submit her application to the Village Health, Nutrition, Sanitation and Water Supply Committee for the work area. ASHA work is not a conventional statewide recruitment exam, and the role should not be presented as a permanent salaried government post with one fixed vacancy count.",
+    "elig": [
+      "For rural areas, the official Maharashtra guidance lists women aged 20–45 who are permanent local residents of the work area and married.",
+      "Educational qualification is listed as Class 8 pass in tribal areas and Class 10 pass in non-tribal areas; more highly educated women may be preferred.",
+      "Tribal women, widows, marginalised women and applicants with health-related experience may receive preference under the selection guidance.",
+      "Urban-area selection may follow separate municipal / health-authority norms."
+    ],
+    "steps": [
+      "Contact the local Primary Health Centre, Village Health / Nutrition / Sanitation / Water Supply Committee or district NHM office to ask whether an ASHA position is vacant for the applicant's area.",
+      "Obtain the current local advertisement / application form and verify the work area and community coverage.",
+      "Submit the application and education / residence documents to the committee named in the notice.",
+      "The local committee scrutinises applications and the competent health authority finalises selection under the applicable rules.",
+      "Attend induction / training and follow the local ASHA programme instructions after selection."
+    ],
+    "docs": [
+      "Age proof",
+      "Education certificate (Class 8 / Class 10 as applicable)",
+      "Permanent local residence proof for the work area",
+      "Marital-status proof where required by the local process",
+      "Identity and contact information",
+      "Experience / category documents if preference is being claimed"
+    ],
+    "notes": [
+      "The rural criteria on Maharashtra's NHM page specify 20–45 years, local residence, married status, and 8th / 10th qualification depending on tribal / non-tribal area.",
+      "ASHA is described by the Public Health Department as a community volunteer / health-link worker. Do not promise a uniform monthly salary or treat the role as a regular government cadre.",
+      "Vacancies are area-specific; apply only when the local committee / health authority publishes or confirms a vacancy."
+    ],
+    "links": [
+      [
+        "NHM Maharashtra – ASHA Scheme and Selection",
+        "https://nhm.maharashtra.gov.in/en/scheme/accredited-social-health-activist-asha/",
+        "Official role and rural selection criteria"
+      ],
+      [
+        "Maharashtra Public Health Department",
+        "https://phd.maharashtra.gov.in/",
+        "District and programme notices"
+      ],
+      [
+        "Maharashtra District Portal",
+        "https://maharashtra.gov.in/",
+        "Find local health-office recruitment"
+      ]
+    ]
+  },
+  "junior-clerk-recruitment-guide": {
+    "id": "junior-clerk-recruitment-guide",
+    "icon": "🗂️",
+    "type": "Maharashtra & India • Clerical recruitment",
+    "title": "Junior Clerk / Clerk-Typist Recruitment 2026–27",
+    "desc": "Junior Clerk is a post title used by several departments; vacancies, typing rules and applications are separate for each recruiting authority.",
+    "status": "Authority-specific • check the advertisement and exam notice",
+    "updated": "Checked 25 December 2026",
+    "overview": "Junior Clerk, Clerk-Typist, Lower Division Clerk (LDC) and Junior Secretariat Assistant (JSA) are similar-sounding but not identical recruitment titles. Maharashtra departments, municipal bodies, courts, treasuries and Central Government offices publish their own notices. A single 'Junior Clerk Bharti 2026–27' link cannot be used for every department. Candidates should identify the employer and read the exact typing, computer, education, age and selection conditions.",
+    "elig": [
+      "The basic education requirement may range from HSC to graduation depending on the recruiting department.",
+      "Marathi / English typing speed, MS-CIT / computer certification or other skill tests may be mandatory for clerk-typist roles.",
+      "Reservation, age and domicile rules are defined in the particular advertisement.",
+      "Central LDC / JSA jobs such as SSC CHSL use a different exam and post-allocation process."
+    ],
+    "steps": [
+      "Identify the recruiting authority: Maharashtra department, Zilla Parishad, Municipal Council, court, treasury or Central Government.",
+      "Open the authority's official recruitment / career page and download the detailed notification.",
+      "Check whether the post is Junior Clerk, Clerk-Typist, Junior Accountant, LDC or JSA; do not treat the labels as interchangeable.",
+      "Read typing-test standards, qualification, age, reservation, exam stages, fee and application method.",
+      "Submit the form through the exact official portal and track the admit card, skill test, result and document verification."
+    ],
+    "docs": [
+      "HSC / graduation marksheet and certificate as specified",
+      "Marathi / English typing and computer certificates where required",
+      "Age and identity proof",
+      "Maharashtra domicile / residence proof where applicable",
+      "Caste / EWS / non-creamy-layer / disability certificates if claimed",
+      "Photograph, signature and application receipt"
+    ],
+    "notes": [
+      "The Mahakosh Careers page has included Junior Accountant / accounts-cadre notices; this is not automatically a Junior Clerk advertisement.",
+      "The Bombay High Court has separate Clerk recruitment notices and stages; use the High Court recruitment page for those posts.",
+      "Never use a general private 'junior clerk apply now' link unless it points to the issuing authority's exact active advertisement."
+    ],
+    "links": [
+      [
+        "Mahakosh – Official Careers",
+        "https://mahakosh.maharashtra.gov.in/careers.php",
+        "Treasury / accounts and clerical-related notices"
+      ],
+      [
+        "Bombay High Court – Recruitment",
+        "https://bombayhighcourt.gov.in/bhc/all-notifications",
+        "Court Clerk and establishment notices"
+      ],
+      [
+        "Maharashtra Directorate of Municipal Administration",
+        "https://mahadma.maharashtra.gov.in/",
+        "Municipal services recruitment"
+      ],
+      [
+        "Staff Selection Commission",
+        "https://ssc.gov.in/",
+        "Central LDC / JSA recruitment such as CHSL"
+      ]
+    ]
+  },
+  "ssc-chsl-2026-recruitment": {
+    "id": "ssc-chsl-2026-recruitment",
+    "icon": "📝",
+    "type": "Government of India • Staff Selection Commission",
+    "title": "SSC CHSL 2026 – LDC, JSA and Data Entry Operator",
+    "desc": "The 2026 examination recruited Group C LDC / JSA and DEO posts; applications closed on 7 October 2026.",
+    "status": "Applications closed • candidates should track Tier-I / further stages",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Staff Selection Commission's Combined Higher Secondary (10+2) Level Examination 2026 is used to recruit Group C posts including Lower Division Clerk (LDC) / Junior Secretariat Assistant (JSA) and Data Entry Operator (DEO) / DEO Grade A in participating Ministries, Departments and other Government bodies. The official notice was published on 7 September 2026. Online applications ran from 7 September to 7 October 2026, and the fee deadline was 8 October 2026. The application and correction windows have closed.",
+    "elig": [
+      "Candidates must have passed Class 12 or an equivalent examination from a recognised Board by the cut-off date prescribed in the notice.",
+      "Certain DEO posts may require a specific Science / Mathematics qualification at the 12th level; check the post-specific requirement in the notice.",
+      "Age, reservation, fee exemption and document rules are set by the 2026 notification.",
+      "The selection stages include computer-based examination and applicable typing / skill test, followed by document verification and post allocation."
+    ],
+    "steps": [
+      "Open the SSC CHSL 2026 notice and confirm the post-wise eligibility and examination scheme.",
+      "For an already registered candidate, sign in to the official SSC candidate portal and check city intimation, admission certificate and examination notices.",
+      "Prepare for Tier-I / Tier-II and the LDC / JSA typing test or DEO skill test as applicable.",
+      "After the examination, check the official answer key, result, cut-off and document-verification notices.",
+      "Do not submit a new form using an expired CHSL 2026 application link."
+    ],
+    "docs": [
+      "Class 12 marksheet / certificate",
+      "Photo identity document",
+      "Category / EWS / PwBD / ex-serviceman certificate if claiming relaxation",
+      "Photograph / signature and application details already used in the form",
+      "Typing / skill-test documents if required at the applicable stage"
+    ],
+    "notes": [
+      "The official 2026 notice sets the application window at 7 September–7 October 2026 and fee payment by 8 October 2026; the correction window was 14–16 October 2026.",
+      "The exam is not a new 2026–27 open application as at 25 December 2026; registered candidates should follow examination-stage updates.",
+      "Vacancy numbers in the notification are tentative until the Commission publishes final vacancy details."
+    ],
+    "links": [
+      [
+        "SSC – Official Website",
+        "https://ssc.gov.in/",
+        "CHSL notices, candidate login and results"
+      ],
+      [
+        "SSC CHSL 2026 – Exam Page",
+        "https://ssc.gov.in/for-candidates/cgl-exam/s40d16nackd16h0",
+        "Official CHSL resources and updates"
+      ],
+      [
+        "SSC – Examination Calendar",
+        "https://ssc.gov.in/for-candidates/examination-calendar",
+        "Official examination schedule"
+      ]
+    ]
+  },
+  "army-porter-recruitment-guide": {
+    "id": "army-porter-recruitment-guide",
+    "icon": "🪖",
+    "type": "Defence-related local engagement • Porter roles",
+    "title": "Indian Army Porter Recruitment 2026 – Verify Unit-specific Notices",
+    "desc": "Porter engagements are not a regular all-India Army recruitment category; verify a specific formation / local notice before applying.",
+    "status": "No nationwide 2026 Porter application verified",
+    "updated": "Checked 25 December 2026",
+    "overview": "The supplied 'Indian Army Porter Recruitment 2026' headline should not be treated as an all-India permanent Army recruitment drive. Porter / load-carrier engagements, where required, may be arranged locally by a particular Army formation or authorised agency for a defined area and period. They are different from Agniveer / regular soldier recruitment conducted through the official Join Indian Army portal. A candidate should apply only when the issuing Army unit / Government authority publishes a verifiable local advertisement.",
+    "elig": [
+      "Age, physical fitness, residence, medical standards, work duration and rate of engagement are defined by the specific unit / local advertisement.",
+      "Porter engagements may be temporary / seasonal and should not be described as permanent soldier posts.",
+      "Agniveer / soldier eligibility rules do not automatically apply to a porter engagement."
+    ],
+    "steps": [
+      "Check the official Join Indian Army website and the notices of the relevant Army formation / district administration for a signed porter advertisement.",
+      "Verify the unit name, notice number, work location, engagement period, number of workers and selection venue.",
+      "Read the identity, residence, physical and medical conditions stated in the local notice.",
+      "Submit the form only to the officer / address named in the notice and obtain a receipt.",
+      "Do not pay any agent for recruitment, an Army joining letter or a guaranteed posting."
+    ],
+    "docs": [
+      "Identity and address proof",
+      "Local residence / domicile proof if required",
+      "Age proof",
+      "Medical fitness or physical details if prescribed",
+      "Bank details only when the official engagement notice requires them"
+    ],
+    "notes": [
+      "No nationwide open Army Porter Recruitment 2026 notice was verified on the central Join Indian Army portal during this review.",
+      "Do not confuse civilian porter work with Agniveer or regular Army soldier recruitment.",
+      "Any local engagement must be independently verified with the issuing Army formation / district administration before the applicant shares personal information."
+    ],
+    "links": [
+      [
+        "Join Indian Army – Official Recruitment",
+        "https://joinindianarmy.nic.in/",
+        "Agniveer and regular Army recruitment (not a universal porter form)"
+      ],
+      [
+        "Ministry of Defence",
+        "https://mod.gov.in/",
+        "Official defence notices and information"
+      ],
+      [
+        "Government of India Employment News",
+        "https://www.employmentnews.gov.in/",
+        "Government vacancy advertisements"
+      ]
+    ]
+  },
+  "mp-mukhyamantri-medhavi-vidyarthi-yojana": {
+    "id": "mp-mukhyamantri-medhavi-vidyarthi-yojana",
+    "icon": "🎓",
+    "type": "Madhya Pradesh • Higher education fee support",
+    "title": "Mukhyamantri Medhavi Vidyarthi Yojana (MMVY) – Madhya Pradesh",
+    "desc": "A Madhya Pradesh higher-education fee-support scheme; the common 'Meghavi Chhatra' label is not an all-India or Maharashtra scholarship.",
+    "status": "Madhya Pradesh domicile and academic criteria apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "The supplied 'Meghavi Chhatra Yojana' reference appears to refer to Madhya Pradesh's Mukhyamantri Medhavi Vidyarthi Yojana (MMVY). This State scheme supports eligible Madhya Pradesh students pursuing specified higher-education courses by meeting tuition fees / approved course costs under scheme rules. The official MP CM Helpline scheme page lists parent / guardian annual income below ₹6 lakh and qualifying Class 12 marks or entrance-rank pathways. This is not a scholarship for every girl student or every student across India.",
+    "elig": [
+      "The student must be a resident of Madhya Pradesh.",
+      "The parent / guardian's annual income must be below ₹6 lakh, as described by the official scheme information.",
+      "The official eligibility routes include at least 70% in the Madhya Pradesh Board Class 12 examination or at least 85% in CBSE / ICSE Class 12, with other entrance-based conditions for specified courses.",
+      "Engineering, law, medical and other higher-education courses have separate entrance-rank, institution and fee-support conditions; read the current scheme document."
+    ],
+    "steps": [
+      "Open the MP Scholarship Portal / MMVY application route and read the latest academic-year scheme documents.",
+      "Check MP domicile, family income, Class 12 marks and the course / entrance-based eligibility route.",
+      "Register the student and complete the application with the course and admission details.",
+      "Upload the marksheet, income / domicile proof, Aadhaar and fee / admission evidence required by the portal.",
+      "Submit the application and ensure the college / institute verifies the records.",
+      "Track the approved fee payment / scholarship status through the official portal."
+    ],
+    "docs": [
+      "Madhya Pradesh domicile / residence certificate",
+      "Class 12 marksheet",
+      "Family income certificate / accepted income proof",
+      "Aadhaar / identity details",
+      "Entrance-exam rank / counselling allotment where relevant",
+      "College admission letter and fee receipt",
+      "Bank details and other portal-specific records"
+    ],
+    "notes": [
+      "The scheme is for Madhya Pradesh residents; do not advertise it as a Maharashtra State scholarship.",
+      "The benefit is tuition-fee support for approved courses and institutions, not a fixed cash transfer of the same amount to every student.",
+      "The phrase 'Meghavi Chhatra Yojana' is ambiguous; the guide uses the verified MP scheme name and official eligibility route."
+    ],
+    "links": [
+      [
+        "MP CM Helpline – Mukhyamantri Medhavi Vidyarthi Yojana",
+        "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=878&pointvalue=0&status=BySchemeFor",
+        "Official eligibility and scheme description"
+      ],
+      [
+        "MP Scholarship Portal – MMVY",
+        "https://scholarshipportal.mp.nic.in/MedhaviChhatra/Medhavi_New/Default.aspx",
+        "Official student application"
+      ],
+      [
+        "Government of Madhya Pradesh",
+        "https://www.mp.gov.in/",
+        "State department notices"
+      ]
+    ]
+  },
+  "maharashtra-forest-guard-recruitment": {
+    "id": "maharashtra-forest-guard-recruitment",
+    "icon": "🌳",
+    "type": "Maharashtra • Forest Department recruitment",
+    "title": "Maharashtra Forest Guard Recruitment 2026–27",
+    "desc": "Use the Forest Department's official recruitment page; the last large Forest Guard advertisement located was from 2023, not a fresh 2026 form.",
+    "status": "No fresh statewide 2026–27 Forest Guard application verified",
+    "updated": "Checked 25 December 2026",
+    "overview": "Forest Guard (Vanrakshak) recruitment is conducted by Maharashtra's Forest Department through official department advertisements and recruitment instructions. The major statewide Forest Guard recruitment advertisement located during this review was the 2023 process. Search results on the current Forest Department website did not establish a fresh statewide 2026–27 Forest Guard online application. Candidates should use the official recruitment page for any new notification and avoid recycled 2023 forms or private links claiming a new 2026 vacancy.",
+    "elig": [
+      "Eligibility, age, education, physical standards, walking / endurance test, medical fitness and reservation are governed by the current recruitment rules and advertisement.",
+      "A past recruitment advertisement is useful only to understand the previous process; it is not proof that the same conditions or dates apply to a new cycle.",
+      "Forest Guard, Forester, Surveyor and other Forest Department posts are different cadres."
+    ],
+    "steps": [
+      "Open the official Maharashtra Forest Department website and locate its Recruitment / भरती section.",
+      "Search for a new Forest Guard / Vanrakshak advertisement with its current advertisement number and date.",
+      "Download the complete official PDF and check education, age, height / physical standards, test stages and application dates.",
+      "Apply only through the portal link stated in the current notice.",
+      "Track physical-test, written-exam, answer-key, document-verification and final-list updates on the department site."
+    ],
+    "docs": [
+      "SSC / HSC or other education documents specified by the current notice",
+      "Age and identity proof",
+      "Maharashtra residence / domicile details if required",
+      "Caste / validity / non-creamy-layer / EWS certificates if claimed",
+      "Physical fitness / medical evidence as prescribed",
+      "Photograph, signature and application receipt"
+    ],
+    "notes": [
+      "The Forest Guard advertisement located by this review was for the 2023 recruitment process; it must not be reused as a 2026–27 application.",
+      "A search result referring to the old Forest Guard PDF does not constitute a new vacancy notice.",
+      "Do not trust agents selling a Forest Guard application link or promising selection."
+    ],
+    "links": [
+      [
+        "Maharashtra Forest Department – Official Website",
+        "https://mahaforest.gov.in/",
+        "Official Forest Guard and other recruitment notices"
+      ],
+      [
+        "Forest Guard Recruitment 2023 – Archived Advertisement",
+        "https://mahaforest.gov.in/writereaddata/fckimagefile/Forest%20Guard_1.pdf",
+        "Past advertisement for reference only"
+      ],
+      [
+        "Maharashtra Government GR Portal",
+        "https://gr.maharashtra.gov.in/",
+        "Current recruitment rules and Government Resolutions"
+      ]
+    ]
+  },
+  "maharashtra-shetkari-mitra-selection": {
+    "id": "maharashtra-shetkari-mitra-selection",
+    "icon": "🌾",
+    "type": "Maharashtra • Agriculture Department local engagement",
+    "title": "Shetkari Mitra (Farmer Friend) Selection 2026 – Maharashtra",
+    "desc": "The official Phase 1 application window ran from 26 November to 18 December 2026; selected village-level Farmer Friends receive ₹1,500 per month.",
+    "status": "Phase 1 application closed • portal displays testing notice",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra Agriculture Department's Farmer Friend portal invited farmers to apply to become the Shetkari Mitra for their village / Sajja. The official portal listed Phase 1 opening on 26 November 2026 and closing at 12:00 AM on 18 December 2026. It describes a six-stage selection: online application, Agriculture Assistant scrutiny, village-wise submission to the Gram Vikas Samiti, committee selection of one Farmer Friend, decision upload and login creation. The prescribed undertaking states an honorarium of ₹1,500 per month (₹18,000 per year) and makes clear that the engagement does not create a claim to permanent Agriculture Department employment.",
+    "elig": [
+      "The applicant must satisfy the current portal conditions and apply for the Sajja / village area in which the applicant resides.",
+      "The portal requires Aadhaar and linked mobile authentication and either a valid Farmer ID or an accepted 7/12 land record; an education certificate is also required.",
+      "The selected Sajja cannot be changed after final submission, according to the portal declaration.",
+      "Selection is made by the Gram Vikas Samiti after Agriculture Department scrutiny; one Farmer Friend is selected for the village / area under the portal process."
+    ],
+    "steps": [
+      "Open the official Farmer Friend portal and check whether a fresh phase has been announced; the Phase 1 window ended on 18 December 2026.",
+      "For a future window, verify the applicant's mobile number, Farmer ID / 7/12 and Aadhaar OTP.",
+      "Enter the current address and select the correct district, taluka, village and Sajja; verify residence before submission.",
+      "Upload the education certificate and signed undertaking in the portal's prescribed format.",
+      "Submit the application and save the application number / acknowledgement.",
+      "Track the application; the Agriculture Assistant marks eligibility, the Gram Vikas Samiti selects the candidate, and the department uploads the decision before login creation."
+    ],
+    "docs": [
+      "Farmer ID or accepted 7/12 land record",
+      "Aadhaar and Aadhaar-linked mobile number for OTP verification",
+      "Education certificate in PDF / JPG",
+      "Current residence and village / Sajja information",
+      "Signed undertaking in the official format",
+      "Any additional documents requested by the portal"
+    ],
+    "notes": [
+      "The official portal gives the Phase 1 window as 26 November–18 December 2026; as at 25 December the window has closed, even if an old page still displays a Phase 1 / application-testing banner.",
+      "The prescribed undertaking states ₹1,500 per month / ₹18,000 per year and says the selection does not confer permanent employment or regularisation in the Agriculture Department.",
+      "Do not describe Shetkari Mitra as a permanent Government job or claim that every farmer applicant is automatically selected."
+    ],
+    "links": [
+      [
+        "Maharashtra Farmer Friend – Official Portal",
+        "https://krishi.maharashtra.gov.in/FarmerFriend/Default.aspx",
+        "Application, selection stages and status"
+      ],
+      [
+        "Farmer Friend – Applicant Identity",
+        "https://krishi.maharashtra.gov.in/FarmerFriend/Identity.aspx",
+        "Farmer ID / Aadhaar and document steps"
+      ],
+      [
+        "Farmer Friend – Track Application",
+        "https://krishi.maharashtra.gov.in/farmerFriend/Status.aspx",
+        "Application tracking"
+      ],
+      [
+        "Shetkari Mitra – Prescribed Undertaking (PDF)",
+        "https://krishi.maharashtra.gov.in/Site/Upload/Pdf/%E0%A4%B9%E0%A4%AE%E0%A5%80%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%A8%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BE.pdf",
+        "Official honorarium and service-status declaration"
+      ]
+    ]
+  },
+  "maharashtra-anganwadi-recruitment": {
+    "id": "maharashtra-anganwadi-recruitment",
+    "icon": "👩‍👧",
+    "type": "Maharashtra • Women & Child Development",
+    "title": "Anganwadi Sevika / Helper Recruitment 2026–27 – Maharashtra",
+    "desc": "Vacancies are published district-wise and project-wise by the Women & Child Development Department; there is no single statewide application.",
+    "status": "Local vacancy notices • confirm the district and project",
+    "updated": "Checked 25 December 2026",
+    "overview": "Anganwadi Sevika (Worker) and Madatnis / Helper recruitment is conducted through the Maharashtra Women and Child Development Department and local district / Integrated Child Development Services (ICDS) authorities. Eligibility, age, education, residence, merit rules and the application receiving office are determined by the specific district / project advertisement. An official Ahilyanagar notice in July 2026 invited applications for two Anganwadi Helper posts in the Jamkhed Municipal Council area, with a deadline of 12 August 2026. That example is closed and does not represent a statewide vacancy.",
+    "elig": [
+      "The applicant must be a woman and meet the age, residence and educational conditions in the district's current recruitment notice.",
+      "The prescribed residence / ward / village / project area can be important; applicants should not apply for a different local project without checking the notice.",
+      "Worker and Helper posts have distinct responsibilities and may have different eligibility / merit criteria.",
+      "Category reservation and local selection rules follow the current Government Resolution and advertisement."
+    ],
+    "steps": [
+      "Open the Maharashtra Women & Child Development Department website and the relevant district collector / Zilla Parishad / Municipal Council notice page.",
+      "Search for Anganwadi Sevika, Anganwadi Worker, Mini Worker or Helper / Madatnis for the correct ICDS project.",
+      "Download the local advertisement and check age cut-off, education, residence / ward conditions, merit list formula and application dates.",
+      "Submit the prescribed form and documents to the exact local office / online portal specified.",
+      "Keep the acknowledgement and follow provisional merit list, objections, document verification and final selection updates."
+    ],
+    "docs": [
+      "Education certificates and marksheets required by the notice",
+      "Age proof",
+      "Residence proof for the village / ward / project area",
+      "Aadhaar / identity and contact details",
+      "Caste / category certificate if a reservation is claimed",
+      "Additional local documents listed in the current notification"
+    ],
+    "notes": [
+      "The Jamkhed Municipal Council Helper advertisement listed 2 posts with an application period of 30 July–12 August 2026; this is an example of district-wise recruitment and is now closed.",
+      "Do not publish one statewide number of Anganwadi vacancies unless a current official State notification provides it.",
+      "Never pay an agent to add a name to an Anganwadi selection or merit list."
+    ],
+    "links": [
+      [
+        "Maharashtra Women & Child Development Department",
+        "https://womenchild.maharashtra.gov.in/",
+        "State department notices and ICDS information"
+      ],
+      [
+        "Ahilyanagar District – Anganwadi Helper Recruitment Notice",
+        "https://ahilyanagar.maharashtra.gov.in/en/notice/recruitment-of-anganwadi-helpers-02-posts-jamkhed-municipal-council-area/",
+        "Example district-level notice (closed)"
+      ],
+      [
+        "Maharashtra District Portal",
+        "https://maharashtra.gov.in/",
+        "Find the current district / ICDS recruitment notice"
+      ]
+    ]
+  },
+  "nmms-class-9-12-scholarship": {
+    "id": "nmms-class-9-12-scholarship",
+    "icon": "📚",
+    "type": "Government of India • National Means-cum-Merit Scholarship",
+    "title": "Class 9–12 Scholarship – National Means-cum-Merit Scholarship (NMMS)",
+    "desc": "Students are selected through a Class 8 examination; eligible awardees can receive ₹12,000 per year during Classes 9–12 subject to renewal conditions.",
+    "status": "Maharashtra 2026–27 Class 8 exam held on 20 December 2026",
+    "updated": "Checked 25 December 2026",
+    "overview": "The National Means-cum-Merit Scholarship Scheme (NMMSS / NMMS) is a Central Sector Scheme intended to help meritorious students from economically weaker families continue secondary education. Students are selected through a State / UT-level selection examination while studying in Class 8. Eligible awardees receive ₹12,000 per year (₹1,000 per month) during Classes 9–12, subject to continuation / renewal rules and study in eligible Government, Government-aided or local-body schools. For Maharashtra's 2026–27 cycle, the Class 8 selection examination was scheduled and held on 20 December 2026; fresh applications for that examination are closed.",
+    "elig": [
+      "For the Maharashtra 2026–27 Class 8 examination, the student had to be studying in a Government, Government-recognised aided or local-body school and meet the notice's regular-student condition.",
+      "Combined parental annual income had to be below ₹3.5 lakh under the Maharashtra 2026–27 information booklet.",
+      "The student had to pass Class 7 with at least 55% marks; the minimum was relaxed to 50% for SC / ST students under the State notice.",
+      "Students in unaided schools, Kendriya Vidyalayas, Jawahar Navodaya Vidyalayas, specified Government hostels / residential facilities and Sainik Schools may be ineligible for the scholarship under the notice."
+    ],
+    "steps": [
+      "For a new NMMS award, check the State examination authority's annual Class 8 notification and application schedule.",
+      "In Maharashtra, school-level online applications are submitted through the Maharashtra State Examination Council's NMMS portal / school login.",
+      "Check the student's Class 7 marks, parental-income certificate, school type and category relaxation before the school submits the application.",
+      "Appear for the State selection examination (MAT and SAT papers) on the notified date.",
+      "After selection, complete the scholarship verification / National Scholarship Portal steps for the fresh award as directed by the authority.",
+      "For Classes 10–12, continue / renew the scholarship each year under the Central scheme rules and school verification; do not apply as a fresh Class 8 examinee again."
+    ],
+    "docs": [
+      "Class 7 marksheet",
+      "Income certificate / income proof for the prescribed financial year",
+      "School enrolment / bonafide certificate for Class 8",
+      "Caste certificate where the SC / ST marks relaxation is claimed",
+      "Aadhaar / identity and bank details required for later scholarship processing",
+      "Any school / State examination form and declaration"
+    ],
+    "notes": [
+      "The scholarship amount is ₹12,000 per year, payable at ₹1,000 per month, for eligible awardees from Class 9 to Class 12; selection is through the Class 8 exam.",
+      "Maharashtra's 2026–27 notice sets the Class 8 examination date as 20 December 2026. The new application period for that exam is past as at 25 December 2026.",
+      "The 9th–12th years are renewal / continuation stages for selected students, not a fresh open scheme for every student already in those classes."
+    ],
+    "links": [
+      [
+        "Maharashtra NMMS 2026–27 – Official Portal",
+        "https://2027.mscenmms.in/",
+        "Maharashtra State Examination Council notifications and result"
+      ],
+      [
+        "Maharashtra NMMS – 2026–27 Information Booklet (PDF)",
+        "https://mscenmms.s3.ap-south-1.amazonaws.com/Information/Notification-Note-2026-27.pdf",
+        "Official eligibility, exam and scholarship information"
+      ],
+      [
+        "National Scholarship Portal",
+        "https://scholarships.gov.in/",
+        "Fresh / renewal scholarship processing where directed"
+      ],
+      [
+        "Ministry of Education – NMMSS",
+        "https://www.education.gov.in/",
+        "Central scheme and guidelines"
+      ]
+    ]
   }
 };
