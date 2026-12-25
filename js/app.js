@@ -267,14 +267,19 @@
   // without waiting for the Supabase SDK; refresh the live ticker/new services once data.js is ready.
   function refreshLiveTickerAndServices() {
     if (typeof ccLoadDB !== "function") return;
-    ccLoadDB({ settings: true, services: true, masterDocuments: false, news: false })
+    ccLoadDB({ settings: true, services: true, masterDocuments: false, news: true })
       .then(fresh => {
         const dynamicServices = (fresh.services || []).filter(service => !frozenServiceIds.has(service.id));
         services = [...frozenServices, ...dynamicServices];
+        const savedNews = Array.isArray(window.CC_INITIAL_DATA?.news) ? window.CC_INITIAL_DATA.news : [];
+        const savedNewsIds = new Set(savedNews.map(item => item.id));
+        news = [...savedNews, ...(fresh.news || []).filter(item => !savedNewsIds.has(item.id))];
         settings = { ...settings, ticker: typeof fresh.settings?.ticker === "string" ? fresh.settings.ticker : settings.ticker };
         db = { settings, services, news };
 
-        // Do not overwrite the GitHub-fixed title, contact information, address or news.
+        // Existing pages stay GitHub-backed; new admin notices are read live from Supabase.
+        const newsModalList = document.getElementById("newsModalList");
+        if (newsModalList) newsModalList.innerHTML = news.length ? news.map(newsCard).join("") : "<p>No news published yet.</p>";
         t1.textContent = settings.ticker;
         t2.textContent = settings.ticker;
         setText("statCount", services.length + "+");
