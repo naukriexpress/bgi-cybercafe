@@ -5,7 +5,7 @@
     if (!node) { node = document.createElement("meta"); node.setAttribute(kind, key); document.head.append(node); }
     node.content = String(value ?? "");
   };
-  const ogImage = "https://www.bgicybercafe.world/assets/bgi-cybercafe-og.jpg";
+  const ogImage = "https://www.bgicybercafe.world/assets/bgi-cybercafe-og.png";
   const targetList = document.getElementById("newsList");
   const targetDetail = document.getElementById("newsDetail");
   try {
