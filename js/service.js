@@ -12,7 +12,7 @@
     if (!node) { node = document.createElement("meta"); node.setAttribute(kind, key); document.head.append(node); }
     node.content = String(value ?? "");
   };
-  const ogImage = "https://www.bgicybercafe.world/assets/bgi-cybercafe-og.png";
+  const ogImage = "https://www.bgicybercafe.world/assets/bgi-cybercafe-og.svg";
 
   // Render the saved GitHub snapshot first so this page never waits on a network request.
   // The current Supabase service data is requested in the background and replaces it when ready.
@@ -41,9 +41,9 @@
     setMeta("property", "og:url", servicePageUrl);
     setMeta("property", "og:image", ogImage);
     setMeta("property", "og:image:secure_url", ogImage);
-    setMeta("property", "og:image:type", "image/png");
-    setMeta("property", "og:image:width", "600");
-    setMeta("property", "og:image:height", "315");
+    setMeta("property", "og:image:type", "image/svg+xml");
+    setMeta("property", "og:image:width", "1200");
+    setMeta("property", "og:image:height", "630");
     setMeta("property", "og:image:alt", "BGI Cybercafe Akola — Online Forms and Registration Assistance");
     setMeta("name", "twitter:card", "summary_large_image");
     setMeta("name", "twitter:title", service.title + " | BGI Cybercafe Akola");
