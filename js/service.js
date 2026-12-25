@@ -32,7 +32,7 @@
     }
     canonical.href = "https://www.bgicybercafe.world/service.html?id=" + encodeURIComponent(service.id);
     const servicePageUrl = canonical.href;
-    const serviceDescription = (service.description || service.tagline || service.title).replace(/\\s+/g, " ").slice(0, 300);
+    const serviceDescription = (service.description || service.tagline || service.title).replace(/\s+/g, " ").slice(0, 300);
     setMeta("property", "og:type", "website");
     setMeta("property", "og:site_name", "BGI Cybercafe");
     setMeta("property", "og:locale", "en_IN");
