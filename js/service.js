@@ -58,7 +58,7 @@
       "image": ogImage,
       "provider": {
         "@type": "LocalBusiness",
-        "name": settings.siteName || "BGI Cybercafe",
+        "name": "BGI Cybercafe",
         "url": "https://www.bgicybercafe.world/",
         "address": { "@type": "PostalAddress", "addressLocality": "Akola", "addressRegion": "Maharashtra", "addressCountry": "IN" }
       },
