@@ -887,28 +887,43 @@ window.GOVERNMENT_LINK_DETAILS = {
     "desc": "Find services published by central and State departments. There is no single universal central senior-citizen card application for every State.",
     "status": "Directory only • choose the relevant State",
     "updated": "Checked 25 December 2026",
-    "overview": "Senior citizens may be eligible for different services depending on State, age, income, residence, disability status and the responsible department. These may include pension schemes, travel concessions, health support, helplines, welfare cards or senior-citizen-home services. The National Government Services Portal is a directory; it is not itself a universal senior-citizen card issuer.",
+    "overview": "Senior citizens may qualify for different services depending on the State, age, income, residence, disability status and the department responsible. Services can include old-age pension, health support, travel concessions, helplines, maintenance / protection mechanisms and State-specific identity cards. The National Government Services Portal is a service directory, not a universal card issuer. Maharashtra residents should check the exact department and local-authority route for the benefit they need.",
     "elig": [
       "Eligibility differs by State and by service. Check the relevant department's conditions."
     ],
     "steps": [
-      "Open the National Government Services Portal senior-citizen listing.",
-      "Search by State and service name.",
-      "Open the responsible department's own page and confirm whether a card or application is actually available.",
-      "Use only the State / department's official route."
+      "Open the National Government Services Portal senior-citizen service listing and search by State and service name.",
+      "For pension, check the National Social Assistance Programme / State Social Justice department and confirm the live eligibility conditions.",
+      "For a senior citizen identity card, verify whether the relevant district / State or local authority currently issues one and whether the service is online.",
+      "For maintenance / protection complaints, check the official district administration / police / social justice department route rather than a third-party form.",
+      "Submit applications only on the responsible department's website or at the office identified by the official page. Keep the receipt and track the reference."
     ],
     "docs": [
-      "Age and residence proof are commonly required; income, identity or medical records may also be requested depending on the service."
+      "Age proof and residence proof are commonly required.",
+      "Income / BPL proof may be needed for pension or welfare assistance.",
+      "Identity, disability or medical documents may be required depending on the particular service.",
+      "A bank account may be required for direct-benefit payment."
     ],
     "notes": [
-      "Do not promise that one central 'Senior Citizen Card' is valid for every service across India.",
-      "A directory listing is not the same as an application form or guaranteed benefit."
+      "There is no single central 'Senior Citizen Card' application that automatically gives all concessions across India.",
+      "A directory listing is not the same as a government application form or guaranteed benefit.",
+      "Do not upload personal documents to an unrelated site claiming to issue a universal senior-citizen card."
     ],
     "links": [
       [
         "National Government Services Portal – Senior Citizen Services",
         "https://services.india.gov.in/service/listing?ln=en&cat_id=44&sort=hit_count%40desc",
         "Government service directory"
+      ],
+      [
+        "National Social Assistance Programme",
+        "https://nsap.nic.in/",
+        "Central old-age pension programme information"
+      ],
+      [
+        "Maharashtra Social Justice & Special Assistance Department",
+        "https://sjsa.maharashtra.gov.in/",
+        "State welfare / pension information"
       ]
     ],
     "ref": [
@@ -1122,17 +1137,17 @@ window.GOVERNMENT_LINK_DETAILS = {
     "desc": "PMUY beneficiaries can complete face-based Aadhaar authentication through the oil company's official app and Aadhaar FaceRD. Other customers should follow their distributor / OMC's current instructions.",
     "status": "Provider-specific process • PMUY beneficiaries must follow current instructions",
     "updated": "Checked 25 December 2026",
-    "overview": "LPG e-KYC is an identity-verification process used by oil marketing companies. The Pradhan Mantri Ujjwala Yojana portal provides a self face-based Aadhaar authentication method using the oil company's mobile app together with Aadhaar FaceRD. IndianOil's 2026 Citizen Charter also lists biometric Aadhaar authentication at cylinder delivery, at an Indane distributor showroom or through the IndianOil ONE app. Customers should verify the requirement with their own provider because the app / process differs by company.",
+    "overview": "LPG e-KYC is an identity-verification process used by oil marketing companies. The Pradhan Mantri Ujjwala Yojana portal specifically provides self face-based Aadhaar authentication using the consumer's oil-company mobile app together with Aadhaar FaceRD. IndianOil, Bharatgas and HP Gas each provide their own consumer channels. The exact requirement can depend on the connection, provider and current government / OMC instructions.",
     "elig": [
-      "PMUY beneficiaries must follow the current Aadhaar biometric e-KYC instructions issued for the scheme.",
-      "Other LPG consumers should check with their distributor / oil marketing company whether Aadhaar authentication is due for their connection."
+      "PMUY beneficiaries should follow the current Aadhaar face-authentication instructions published by the scheme and their oil company.",
+      "Other LPG customers should confirm with their own distributor / OMC whether e-KYC is required for their connection and how it should be completed."
     ],
     "steps": [
-      "Confirm whether your connection is Indane, Bharatgas or HP Gas.",
-      "Use only the official mobile app / distributor process of that provider.",
-      "For PMUY self face-based authentication, install the oil company's official app and Aadhaar FaceRD from the official app store.",
-      "Follow the app's face authentication steps yourself; check the consumer number and provider details before submitting.",
-      "Keep the successful confirmation or receipt for your records."
+      "Confirm whether the connection is Indane, Bharatgas or HP Gas and note the consumer number.",
+      "Open the official PMUY e-KYC page or your OMC's app / customer portal.",
+      "For the PMUY face-based method, install the oil company's official app and the Aadhaar FaceRD app from the official app store.",
+      "Complete the face-authentication flow yourself, following the screen prompts and ensuring the correct consumer details are displayed.",
+      "Keep the success message / confirmation for your records. If authentication fails, contact the registered distributor or OMC helpdesk rather than trying unofficial APKs."
     ],
     "docs": [
       "LPG consumer number / connection details",
@@ -1140,9 +1155,9 @@ window.GOVERNMENT_LINK_DETAILS = {
       "Mobile phone with the registered contact / app verification method"
     ],
     "notes": [
-      "Never give an Aadhaar OTP or app access to an unknown caller or agent.",
-      "Do not use unofficial e-KYC APKs or links circulated on WhatsApp.",
-      "For PMUY, the official portal specifically explains face-based authentication through the OMC app plus Aadhaar FaceRD."
+      "The PMUY official instructions say self face-based Aadhaar authentication uses the oil company's mobile app together with Aadhaar FaceRD.",
+      "The method and requirement may vary for non-PMUY connections; verify with the distributor or OMC before treating e-KYC as mandatory.",
+      "Never share Aadhaar OTP or allow a stranger to control your phone / face-authentication app."
     ],
     "links": [
       [
@@ -1173,18 +1188,18 @@ window.GOVERNMENT_LINK_DETAILS = {
     "desc": "Use EPFO Member e-Sewa or UMANG for member services and eligible online claims. Do not rely on viral 'two-minute UPI PF withdrawal' instructions until EPFO confirms the facility is live.",
     "status": "Official member portal and UMANG claims • UPI facility not yet officially launched",
     "updated": "Status checked 25 December 2026",
-    "overview": "EPFO members can use the Unified Member Portal to check account details and submit eligible online claims. The UMANG app also provides EPFO services. Reports about UPI-based PF withdrawals describe trials and a possible end-December 2026 target, but an official EPFO launch date had not been confirmed at the date this guide was checked. A UPI link or third-party app promising instant PF withdrawal should therefore not be treated as an official service.",
+    "overview": "EPFO members can use the Unified Member Portal to review account information and submit eligible online claims. The EPFO passbook service provides contribution and claim information when the member account is available. UMANG also provides EPFO-facing services. Withdrawal eligibility depends on the nature of the claim and applicable EPF rules, service history, KYC and bank verification.",
     "elig": [
       "Members with an activated UAN and verified KYC can use the member portal for the services available to their account.",
       "Withdrawal eligibility depends on the type of claim, service period, employment status, KYC, bank verification and EPF rules."
     ],
     "steps": [
-      "Open EPFO Member e-Sewa and sign in with your UAN and password.",
-      "Check that Aadhaar, PAN and bank KYC details are correct and approved.",
-      "Use the passbook / service history facility to review contributions where available.",
-      "For a permitted withdrawal or advance, choose the relevant online claim service and submit the required form / details.",
-      "Alternatively use UMANG's EPFO services and follow the official claim route.",
-      "Track the claim status on the EPFO / UMANG portal and verify the credited amount in your bank statement."
+      "Open EPFO Member e-Sewa and sign in using UAN, password and CAPTCHA.",
+      "Check the profile and KYC area to confirm that Aadhaar, PAN and bank details are correct and approved where required.",
+      "Use the passbook service to review employer-wise contributions and available balances; if passbook data is not visible, check the portal notice or account status.",
+      "For an eligible withdrawal / advance, select the appropriate online claim form and follow the portal's declaration and bank verification steps.",
+      "Alternatively open UMANG and choose EPFO services, then follow the official claim / passbook options presented for the member.",
+      "Save the claim reference and track it through EPFO. Confirm the final credit through the bank statement."
     ],
     "docs": [
       "Activated UAN and login details",
@@ -1194,15 +1209,20 @@ window.GOVERNMENT_LINK_DETAILS = {
       "Additional documents only where the portal asks for them"
     ],
     "notes": [
-      "Do not share UAN password, Aadhaar OTP, ATM PIN, UPI PIN or screen-sharing access with an agent.",
-      "The 'withdraw PF through UPI in two minutes' claim was not an officially launched general service as of 25 December 2026; reports describe trials, not a live public facility.",
-      "Use only the EPFO portal or official UMANG app for current withdrawal services."
+      "The member portal / passbook requires UAN-based sign-in. Never share UAN password, Aadhaar OTP, ATM PIN, UPI PIN or remote-screen access with an agent.",
+      "The widely circulated claim that every member can withdraw PF through UPI in two minutes should not be treated as a live facility unless EPFO publishes an official launch and enables it for the account.",
+      "EPFO itself warns that it does not call members asking them to disclose Aadhaar, PAN, bank details, OTP or to deposit money."
     ],
     "links": [
       [
         "EPFO Unified Member e-Sewa",
         "https://unifiedportal-mem.epfindia.gov.in/memberinterface/",
-        "Official member account / claim portal"
+        "Official member login and eligible claim services"
+      ],
+      [
+        "EPFO Passbook",
+        "https://passbook.epfindia.gov.in/MemberPassBook/login",
+        "Official balance and contribution statement"
       ],
       [
         "EPFO Official Website",
@@ -1212,7 +1232,7 @@ window.GOVERNMENT_LINK_DETAILS = {
       [
         "UMANG",
         "https://web.umang.gov.in/",
-        "Official government app services"
+        "Official Government of India app"
       ]
     ],
     "ref": [
@@ -1229,16 +1249,18 @@ window.GOVERNMENT_LINK_DETAILS = {
     "updated": "Checked 25 December 2026",
     "overview": "Udyam Registration is the Government of India's official MSME registration process. The Ministry's portal states that the registration filing has no fee and requires Aadhaar verification; PAN and GSTIN are also required for the applicable types of organisation under the portal rules. The certificate is generated through the government system after successful validation.",
     "elig": [
-      "Micro, Small and Medium Enterprises meeting the current investment and turnover classification may register.",
-      "The Aadhaar holder depends on the business structure: proprietor, managing partner or Karta; companies / LLPs / societies and other entities must follow the portal's PAN / GSTIN instructions."
+      "Micro, Small and Medium Enterprises meeting the Ministry's current investment and annual-turnover limits may register.",
+      "Under the classification effective from 1 April 2025, a micro enterprise has investment up to ₹2.5 crore and turnover up to ₹10 crore; a small enterprise up to ₹25 crore investment and ₹100 crore turnover; a medium enterprise up to ₹125 crore investment and ₹500 crore turnover.",
+      "Aadhaar is required. The Aadhaar holder depends on the organisation type; PAN and GSTIN are required where applicable under the portal's rules."
     ],
     "steps": [
-      "Open the official Udyam Registration portal.",
-      "Choose new-entrepreneur registration or the appropriate update / re-registration route.",
-      "Complete Aadhaar verification and the PAN validation steps.",
-      "Fill in business, activity, address, bank and employment information accurately.",
-      "Submit the form and note the Udyam Registration Number.",
-      "Download the digitally issued certificate from the official portal."
+      "Open the Ministry of MSME's official Udyam Registration page.",
+      "Choose the new-enterprise registration option if the enterprise does not already have a valid Udyam Registration Number.",
+      "Enter the Aadhaar details of the proprietor, managing partner or Karta, as applicable, and complete OTP verification.",
+      "Validate PAN and GST details where required by the type of organisation and the CGST Act.",
+      "Enter the enterprise address, activity, bank, employment and investment / turnover information as required by the form.",
+      "Submit the self-declaration. Note the Udyam Registration Number and download the certificate issued by the portal.",
+      "For an existing enterprise, use the official Udyami login to update / print / verify the registration rather than filing a second Udyam number."
     ],
     "docs": [
       "Aadhaar of proprietor / managing partner / Karta or authorised signatory as applicable",
@@ -1247,25 +1269,26 @@ window.GOVERNMENT_LINK_DETAILS = {
       "Business address, bank and activity information"
     ],
     "notes": [
-      "Udyam registration on the official Ministry portal is free of charge.",
-      "The Ministry states that no private online or offline agency is authorised to charge a government fee for the Udyam registration process.",
-      "Do not share OTP or banking credentials with an intermediary."
+      "The official portal says registration is free, paperless and based on self-declaration; no proof documents are required to be uploaded for the basic registration form.",
+      "The Ministry states that private online / offline agencies are not authorised to charge for or undertake Udyam registration. Do not pay a third party for a government registration fee.",
+      "An enterprise must not file more than one Udyam registration. Multiple activities can be recorded under one registration.",
+      "Intentionally false self-declaration or suppression of facts can attract penalties under the MSMED Act."
     ],
     "links": [
       [
-        "Udyam Registration – Official Portal",
+        "Udyam Registration – New Enterprise",
         "https://udyamregistration.gov.in/UdyamRegistration.aspx",
-        "Official new registration"
+        "Official application form"
       ],
       [
-        "Ministry of MSME – Important Udyam Information",
-        "https://www.udyamregistration.gov.in/Important.aspx",
-        "Official free-registration warning"
+        "Ministry of MSME – Important Udyam Instructions",
+        "https://udyamregistration.gov.in/Important.aspx",
+        "Free registration and Aadhaar / PAN rules"
       ],
       [
-        "Udyam Portal – Login / Print Certificate",
+        "Print / Verify Udyam Certificate",
         "https://udyamregistration.gov.in/",
-        "Official portal"
+        "Official certificate and verification tools"
       ]
     ],
     "ref": [
@@ -1280,19 +1303,19 @@ window.GOVERNMENT_LINK_DETAILS = {
     "desc": "Eligible residential electricity consumers can apply for rooftop solar through the national portal and an approved vendor. Central assistance depends on system capacity and scheme rules.",
     "status": "Official consumer portal • DISCOM and vendor verification required",
     "updated": "Checked 25 December 2026",
-    "overview": "PM Surya Ghar: Muft Bijli Yojana supports residential rooftop solar installations. Consumers register on the national portal, select their DISCOM, obtain the required feasibility approval, choose a registered vendor, install the system and complete inspection / net-metering and bank-detail steps. The central financial assistance for residential consumers is based on approved capacity and State category; for general States the published structure is ₹30,000 per kW for the first 2 kW and ₹18,000 for the next 1 kW, capped at ₹78,000 for systems of 3 kW or above.",
+    "overview": "PM Surya Ghar: Muft Bijli Yojana supports eligible residential rooftop solar installations. Consumers register on the national portal, select their DISCOM, obtain feasibility approval, choose a registered vendor, install the system and complete inspection / net-metering and bank-detail steps. For Maharashtra consumers, MSEDCL's I-SMART site links to the scheme and lists residential central assistance at ₹30,000 per kW for the first 2 kW and ₹18,000 per kW for the next 1 kW, with a maximum central subsidy of ₹78,000 for systems of 3 kW or more.",
     "elig": [
       "The applicant must be a residential electricity consumer with a valid consumer number in a participating DISCOM area.",
       "The rooftop and connection must meet the technical, metering and scheme conditions.",
       "Central assistance is for eligible residential installations; commercial / industrial connections follow different rules."
     ],
     "steps": [
-      "Register on the PM Surya Ghar consumer portal using your State, DISCOM and electricity consumer number.",
-      "Submit the rooftop solar application and wait for feasibility approval.",
-      "Choose a registered vendor from the portal and agree on the system specification and price.",
-      "Complete installation, inspection and net-metering steps through the DISCOM.",
-      "Submit the plant details, installation photographs / required records and bank account information for the CFA claim.",
-      "Track the application and subsidy status on the portal."
+      "Open the PM Surya Ghar consumer portal and register using State, DISCOM and electricity consumer number.",
+      "Submit the rooftop-solar application and wait for DISCOM feasibility approval before installation.",
+      "Choose a registered vendor through the portal and review the proposed system capacity, equipment specification and price in writing.",
+      "After installation, the vendor / consumer completes the required plant details and inspection / net-metering process with the DISCOM.",
+      "Submit the bank account details and cancelled cheque / passbook information required by the national portal for central assistance.",
+      "Track the application, inspection and subsidy status through the consumer login. Contact MSEDCL if the application is stuck at a DISCOM stage."
     ],
     "docs": [
       "Electricity consumer number / latest bill",
@@ -1301,9 +1324,9 @@ window.GOVERNMENT_LINK_DETAILS = {
       "Any technical / property details requested by the DISCOM or vendor"
     ],
     "notes": [
-      "The central subsidy is subject to scheme conditions, verified installation, eligible capacity, registered vendor and DISCOM process.",
-      "Do not pay a person promising guaranteed free installation or an instant subsidy; the consumer's vendor price and central assistance are separate.",
-      "Check the portal's current rates and vendor list before signing an agreement."
+      "For Maharashtra residential consumers, MSEDCL lists ₹30,000 per kW up to 2 kW and ₹18,000 per kW for the additional capacity up to 3 kW; the total central assistance is capped at ₹78,000 for systems of 3 kW or more.",
+      "The subsidy is subject to eligibility, scheme capacity, approved vendor, DISCOM inspection and portal processing. It is not a promise of free installation.",
+      "Do not pay anyone claiming to guarantee the subsidy; compare vendor quotes and confirm equipment / warranties before signing."
     ],
     "links": [
       [
@@ -1317,9 +1340,14 @@ window.GOVERNMENT_LINK_DETAILS = {
         "Official scheme information"
       ],
       [
-        "MNRE – Scheme Guidelines",
-        "https://www.solarrooftop.pmsuryaghar.gov.in/notification/172_notification.pdf",
-        "Official subsidy / implementation guidance"
+        "MSEDCL I-SMART – Maharashtra Rooftop Solar",
+        "https://portal.mahadiscom.in/ismart/",
+        "Maharashtra DISCOM procedure and subsidy overview"
+      ],
+      [
+        "MSEDCL Consumer / Service Website",
+        "https://www.mahadiscom.in/en/home/",
+        "Official electricity distribution company"
       ]
     ],
     "ref": [
@@ -2887,6 +2915,221 @@ window.GOVERNMENT_LINK_DETAILS = {
     "ref": [
       "MahaULB – official marriage module manual",
       "https://mahaulb.in/MahaULB/pdf/manual/marriage-registeration.pdf"
+    ]
+  },
+  "maharashtra-ration-card-member-changes": {
+    "id": "maharashtra-ration-card-member-changes",
+    "icon": "🍚",
+    "type": "Maharashtra • Food, Civil Supplies & Consumer Protection",
+    "title": "Maharashtra Ration Card – Add or Remove a Member, Correct Name or Address",
+    "desc": "Use Maharashtra's RCMS citizen portal for new ration cards, family-member additions or deletions, name correction, address changes and duplicate-card requests.",
+    "status": "Maharashtra • official RCMS portal",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Government of Maharashtra lists ration-card services through its Ration Card Management System (RCMS). The notified online services include applying for a new ration card, adding or removing a family member, correcting a name, changing the card address and requesting a duplicate copy. Applications are subject to verification by the Food, Civil Supplies and Consumer Protection Department and the competent Supply Office. The portal's current checklist should be treated as final because document requirements can differ by request type and household circumstances.",
+    "elig": [
+      "Applicants should ordinarily reside in Maharashtra and apply through the district / taluka jurisdiction relevant to the household.",
+      "For adding a family member, the person must be eligible to be included in the household under ration-card / National Food Security Act rules and should not remain on another active ration card in a way that creates a duplicate entitlement.",
+      "For a name or address correction, the applicant should be the cardholder or an authorised household member and provide reliable supporting records.",
+      "A request to remove a member may require proof of marriage / migration, death, duplicate entry or another applicable reason."
+    ],
+    "steps": [
+      "Open the official Maharashtra RCMS portal and select the citizen / public login option.",
+      "Register or sign in using the mobile and identity-verification method displayed by the portal.",
+      "Choose the relevant service: New Ration Card, Add Member, Remove Member, Name Correction, Address Change or Duplicate Ration Card.",
+      "Select the district / office details and enter the ration-card number and household information accurately.",
+      "Fill in the details requested for the member or correction. Ensure that names, dates of birth and addresses match the supporting records.",
+      "Upload the documents requested by RCMS and submit the application. Save the acknowledgement / application number.",
+      "Use the portal's application-status facility to follow scrutiny. Respond to any document query from the Supply Office.",
+      "After approval, use the official portal's available print / e-ration-card facility or follow the local office instructions if a physical copy is required."
+    ],
+    "docs": [
+      "Existing ration-card number and a clear copy of the current card, where applicable",
+      "Aadhaar or other accepted identity information for the head of family and affected member(s)",
+      "Proof of residence / address for a new card or address change",
+      "Birth certificate or other accepted age / relationship proof for a child being added",
+      "Marriage certificate, migration / deletion evidence or other relationship record where a spouse or relocated member is being added",
+      "Death certificate or other evidence where a deceased member is to be removed",
+      "Affidavit / declaration or additional records only if the portal or Supply Office asks for them"
+    ],
+    "notes": [
+      "The Maharashtra Government's service list specifically identifies adding a name, removing a name, name correction, address change and duplicate ration-card copy under RCMS.",
+      "Documents listed above are preparation examples, not a substitute for the live RCMS checklist. Upload only what the selected service asks for.",
+      "Do not keep the same person on multiple active ration cards where rules require deletion / transfer. Complete the appropriate removal or transfer procedure.",
+      "Do not pay an unofficial agent for guaranteed approval. RCMS applications are subject to department verification.",
+      "If the online application cannot proceed, use the RCMS guide published by the district Supply Office or contact the relevant Taluka Supply Office."
+    ],
+    "links": [
+      [
+        "Maharashtra RCMS – Ration Card Citizen Portal",
+        "https://rcms.mahafood.gov.in/",
+        "Official application and status portal"
+      ],
+      [
+        "Maharashtra Food, Civil Supplies & Consumer Protection Department",
+        "https://mahafood.gov.in/",
+        "Official department services and notices"
+      ],
+      [
+        "Chhatrapati Sambhajinagar District Supply Office – Service List and RCMS Guide",
+        "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/district-supply-office/",
+        "Government list of ration-card changes"
+      ],
+      [
+        "Maharashtra Government – Food Department Service List",
+        "https://mahafood.gov.in/mr/सेवा/",
+        "Official list of new card, member, correction and duplicate-copy services"
+      ]
+    ],
+    "ref": [
+      "Official Maharashtra Government RCMS service listing",
+      "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/district-supply-office/"
+    ]
+  },
+  "bank-balance-and-aadhaar-bank-seeding": {
+    "id": "bank-balance-and-aadhaar-bank-seeding",
+    "icon": "🏦",
+    "type": "Banking • Account safety and DBT mapping",
+    "title": "Bank Balance Enquiry and Aadhaar–Bank Seeding Status",
+    "desc": "Check account balance through your own bank's authorised channels, and separately verify Aadhaar–NPCI seeding for Direct Benefit Transfer using UIDAI or NPCI.",
+    "status": "No universal balance-check portal • UIDAI / NPCI provide DBT seeding status",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Bank balance enquiry and Aadhaar–bank seeding are two different services. A balance enquiry is provided by the bank that holds the account through its app, internet banking, ATM, Bank Mitra / micro-ATM, branch, phone banking or a bank-published missed-call / SMS facility. Aadhaar seeding is relevant when an eligible benefit is routed through the NPCI mapper for DBT. UIDAI provides a status link that retrieves the mapping information from NPCI; it does not display the customer's live bank balance.",
+    "elig": [
+      "The user must hold an account with the bank whose balance they want to check.",
+      "Some balance services require the mobile number to be registered with the bank or mobile / internet banking to be activated.",
+      "Any account holder who needs to check Aadhaar seeding for DBT may use the UIDAI / NPCI status route, subject to the verification method offered by those portals.",
+      "To receive DBT in a particular account, the customer must request Aadhaar seeding with that bank and provide the bank's prescribed mandate / consent."
+    ],
+    "steps": [
+      "First identify the bank that holds the account. There is no single government website that can safely show the balance of every bank account.",
+      "Use the bank's official mobile app or net-banking site, an ATM, a bank branch, Bank Mitra / micro-ATM or phone banking.",
+      "If you want to use missed-call or SMS banking, get the exact number and format from the bank's official website, passbook or branch. Use the mobile number registered with that account.",
+      "To check DBT mapping separately, open UIDAI MyAadhaar and select the Aadhaar–bank linking / seeding status service, or use NPCI BASE.",
+      "Complete the official identity verification and review the bank name / seeding status returned by the NPCI mapper.",
+      "If the account is not seeded or the mapping is incorrect, contact the bank branch and submit its Aadhaar-seeding mandate / consent form. Ask the bank to update the NPCI mapper.",
+      "Re-check the status after the bank confirms the update. If a DBT payment is still missing, contact the scheme department and bank using the official transaction / application details."
+    ],
+    "docs": [
+      "Bank account number / customer ID for use only inside the bank's official channel",
+      "Access to the mobile number registered with the bank, where OTP or missed-call banking is used",
+      "Aadhaar number and the verification method required by UIDAI MyAadhaar / NPCI for seeding status",
+      "Bank's Aadhaar-seeding mandate / consent form if a new or corrected DBT mapping is needed"
+    ],
+    "notes": [
+      "UIDAI says the bank—not UIDAI—links Aadhaar to the account after the customer submits the bank's mandate / consent form and the bank updates the NPCI mapper.",
+      "UIDAI states that seeding-status information is fetched from NPCI; UIDAI does not store the fetched data and is not responsible for its correctness.",
+      "An Aadhaar–bank seeding status page is not a bank-balance enquiry. Never enter net-banking passwords, UPI PIN, ATM PIN or CVV there.",
+      "Never share an OTP, UPI PIN, ATM PIN, CVV, full debit-card information or screen-sharing access with an agent or caller.",
+      "Use only the bank's own published number for balance enquiries; do not trust numbers shared in random WhatsApp messages."
+    ],
+    "links": [
+      [
+        "UIDAI MyAadhaar – Bank Seeding Status",
+        "https://myaadhaar.uidai.gov.in/",
+        "Official status check"
+      ],
+      [
+        "NPCI BASE – Aadhaar Seeding Status",
+        "https://base.npci.org.in/catalog/seedingRequestDetails",
+        "Official NPCI mapper status"
+      ],
+      [
+        "UIDAI – Direct Benefit Transfer Guidance",
+        "https://uidai.gov.in/hi/direct-benefit-transfer",
+        "How DBT bank seeding works"
+      ],
+      [
+        "National Payments Corporation of India",
+        "https://www.npci.org.in/",
+        "Official NPCI information"
+      ],
+      [
+        "Find your bank's official website",
+        "https://www.rbi.org.in/Scripts/BankLinks.aspx",
+        "RBI directory of regulated banks"
+      ]
+    ],
+    "ref": [
+      "UIDAI – Direct Benefit Transfer and bank-seeding guidance",
+      "https://uidai.gov.in/hi/direct-benefit-transfer"
+    ]
+  },
+  "maharashtra-construction-worker-registration": {
+    "id": "maharashtra-construction-worker-registration",
+    "icon": "🧱",
+    "type": "Maharashtra • Building & Other Construction Workers Welfare Board",
+    "title": "Maharashtra Construction Worker Registration, Renewal and Welfare Benefits",
+    "desc": "Eligible construction workers can register with the Maharashtra Welfare Board, renew their active record and apply for notified welfare schemes through IWBMS.",
+    "status": "Maharashtra • age 18–60 and 90 days of construction work in the preceding 12 months",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Maharashtra Building and Other Construction Workers Welfare Board (MBOCWWB) registers eligible construction workers and administers social-security, education, healthcare and financial assistance schemes. The Board's registration page says a worker should be aged 18–60 and have worked in recognised construction activity for more than 90 days during the preceding 12 months. Registration / renewal and welfare claims are handled through its Integrated Welfare Board Management System (IWBMS). A registration certificate alone does not mean every benefit is automatically approved; the worker's registration must remain active and each welfare scheme has its own rules.",
+    "elig": [
+      "The worker must be between 18 and 60 years of age at the time of registration, under the published Board criteria.",
+      "The worker must have performed recognised building / other construction work for more than 90 days in the preceding 12 months.",
+      "The work must fall within the construction activities recognised by the Board, such as building, roads, irrigation, drainage and related construction / maintenance work.",
+      "Only a registered construction worker with active Board registration / subscription can apply for benefits available to that worker under the current scheme rules."
+    ],
+    "steps": [
+      "Open the Maharashtra Board's official registration page and read the current eligibility and document requirements.",
+      "Use the IWBMS portal's Construction Worker Registration route or the registration link provided by the Board.",
+      "Complete the applicant's name, date of birth, address, mobile and work details exactly as supported by the documents.",
+      "Obtain a valid 90-day work certificate for construction work during the preceding 12 months. Follow the Board's prescribed certificate format / issuing-authority rules.",
+      "Upload age, residence, identity and photograph documents and submit the application.",
+      "Save the application reference and track the registration request. The Maharashtra Labour RTS page lists a 60-day service period for qualified registration applications.",
+      "Renew the worker record every year within the period shown by IWBMS. The Board's help page says an updated 90-day work certificate is required for renewal.",
+      "After registration becomes active, sign in to the profile and check which welfare schemes are available for the worker's registered details. Submit each claim separately with its scheme-specific documents."
+    ],
+    "docs": [
+      "Age proof",
+      "90-day construction-work certificate for the preceding 12 months",
+      "Residence / address proof",
+      "Identity proof such as Aadhaar, as accepted by the portal",
+      "Three recent passport-size photographs, as listed by the Board",
+      "Bank account details for eligible DBT benefits",
+      "Additional document specific to the education, social security, financial or healthcare scheme being claimed"
+    ],
+    "notes": [
+      "The Board's page lists a one-year registration validity and annual renewal. Check the current IWBMS renewal notice before relying on an older registration card.",
+      "The Board's official help page lists education, social-security, financial and healthcare assistance. Eligibility and required papers differ by scheme.",
+      "The Board's site publishes a helpline 1800-8892-816 (10:00–18:00); check the live contact page before calling.",
+      "Do not pay anyone for guaranteed registration or a guaranteed welfare payment. A claim is verified by the Board and is subject to active registration and scheme conditions.",
+      "The Labour Department's RTS listing gives 60 days for processing qualified registration and renewal applications; incomplete applications may need further action."
+    ],
+    "links": [
+      [
+        "Maharashtra Construction Worker Registration / IWBMS",
+        "https://iwbms.mahabocw.in/",
+        "Official registration, renewal and claims portal"
+      ],
+      [
+        "MBOCWWB – Worker Registration Criteria",
+        "https://mahabocw.in/en/workers-registration/",
+        "Official age, work-period and document requirements"
+      ],
+      [
+        "MBOCWWB – Welfare Schemes",
+        "https://mahabocw.in/en/welfare-schemes/",
+        "Education, social-security, health and financial assistance"
+      ],
+      [
+        "MBOCWWB – Help and FAQs",
+        "https://mahabocw.in/en/help-page/",
+        "Renewal and scheme-claim guidance"
+      ],
+      [
+        "Maharashtra Labour Department – RTS Service Timelines",
+        "https://labour.maharashtra.gov.in/en/labour-rts-services",
+        "Official registration / renewal service period"
+      ],
+      [
+        "MBOCWWB – Contact Us",
+        "https://mahabocw.in/en/contact-us/",
+        "Board offices and helpdesk"
+      ]
+    ],
+    "ref": [
+      "Maharashtra Building & Other Construction Workers Welfare Board – Registration",
+      "https://mahabocw.in/en/workers-registration/"
     ]
   }
 };
