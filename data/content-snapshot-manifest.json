@@ -10,9 +10,9 @@
     "automatic_export": "A GitHub Actions snapshot workflow can export current Supabase service/news/document data into version-controlled JSON snapshots."
   },
   "baseline_counts": {
-    "homepage_service_records": 23,
-    "full_service_detail_records": 23,
-    "master_document_labels": 119,
+    "homepage_service_records": 32,
+    "full_service_detail_records": 32,
+    "master_document_labels": 173,
     "homepage_news_snapshot": 5,
     "government_link_detail_guides": 168,
     "government_directory_resource_cards": 199
@@ -32,10 +32,9 @@
     "js/sitemap.js"
   ],
   "notes": [
-    "Verified current GitHub snapshot contains 23 service cards, 23 full service details, 119 master-document labels, 5 saved notices, 168 government/public-service detail guides and 199 directory resource cards.",
-    "The 199 fixed XML sitemap URLs include all 23 baseline services and all 168 government-link detail guides; the five saved news detail URLs and sitemap.html are also listed.",
-    "Government directory cards and their guides are GitHub-managed static data; internal guide links open government-link-detail.html?id=... and service links open service.html?id=....",
-    "New admin-created services and notices are fetched live from Supabase and merged with the GitHub snapshot; the live sitemap lists only records not already included in the static sitemap.",
-    "AdSense integration is intentionally outside the data snapshot/export workflow and is not modified by it."
+    "The GitHub snapshot was refreshed from Supabase on 2026-12-25: 32 service records, 5 notice records and 173 master-document labels.",
+    "Government directory resource cards and the 168 existing government/public-service detail guides remain version-controlled in GitHub.",
+    "The sitemap includes all exported static service/news detail URLs; sitemap-live.xml excludes those saved IDs and lists only later Supabase records.",
+    "The export does not edit AdSense scripts, publisher IDs, ads.txt or advertising configuration."
   ]
 }

@@ -1,4 +1,4 @@
-/* Frozen GitHub snapshot: full details for existing baseline services. New services load from Supabase. */
+/* GitHub snapshot of complete service details. Future admin-created services continue to load from Supabase. */
 window.CC_SERVICE_DATA = {
   "settings": {
     "siteName": "BGI Cybercafe",
@@ -108,6 +108,202 @@ window.CC_SERVICE_DATA = {
           }
         ],
         "requiredDocuments": []
+      }
+    },
+    {
+      "id": "svc-0af4ce6d-0040-4ef1-92e9-b84e064b629b",
+      "icon": "⚡",
+      "title": "MSEDCL New Electricity Connection – Maharashtra (Mahavitaran)",
+      "tagline": "Apply online for a new domestic, commercial, agricultural or other electricity connection in Maharashtra.",
+      "description": "Maharashtra State Electricity Distribution Company Limited (MSEDCL), popularly known as Mahavitaran, provides electricity connections to residential, commercial, industrial and agricultural consumers across its service areas in Maharashtra.\n\nEligible applicants can submit a new electricity connection application online, upload the required documents, pay the applicable charges and track their application status through the official portal.",
+      "youtube": "",
+      "documents": [
+        "Identity Proof",
+        "Ownership / Occupancy Proof:",
+        "Leave and Licence / Rent Agreement",
+        "Government Accommodation Allotment Letter",
+        "Mobile Number and Email Address",
+        "Authorisation Document",
+        "Industrial Registration / DIC Certificate",
+        "Load Profile",
+        "Agricultural Land Record (7/12 Extract)",
+        "Departmental NOC",
+        "Joint Ownership / Shared Land NOC:",
+        "Electrical Contractor Completion Report"
+      ],
+      "tags": [
+        "MSEDCL New Connection",
+        "Mahavitaran New Connection",
+        "Maharashtra Electricity New Connection",
+        "MSEB New Connection",
+        "New Electricity Meter Application",
+        "Domestic Electricity Connection",
+        "Commercial Electricity Connection",
+        "Online Electricity Connection",
+        "MSEDCL A1 Form",
+        "Electricity Connection Documents",
+        "Mahavitaran Application Status",
+        "Electricity Meter Installation",
+        "New Light Connection",
+        "Agricultural Electricity Connection",
+        "MSEDCL Online Apply",
+        "Maharashtra Electricity Board"
+      ],
+      "detailContent": {
+        "notes": "Aadhaar authentication is optional on the MSEDCL new connection application form; applicants can use other accepted identity proofs.\n\n\n\nElectricity connection charges are not the same for every applicant. Always verify the amount through the official MSEDCL demand note.\n\n\n\nApplications may require additional statutory permissions, electrical installation compliance or infrastructure work depending on the premises and connection category.\n\n\n\nNew industrial electricity connection applications are directed through the Maharashtra Government's MAITRI portal",
+        "points": [
+          {
+            "title": "Online Application Facility",
+            "description": "Applicants can submit a new electricity connection request through the official MSEDCL Web Self Service portal using the A-1 application form."
+          },
+          {
+            "title": "Available Connection Categories",
+            "description": "The portal provides separate application options for Domestic, Non-Domestic, Industrial, Agricultural, Bulk Connection and Electric Vehicle Charging Station (EVCS) categories."
+          },
+          {
+            "title": "Application Charges",
+            "description": "Applicable application processing fees, service connection charges, security deposits and other charges are determined according to the applicable category and requirements. The actual amount should be confirmed through the MSEDCL-generated quotation or demand note."
+          },
+          {
+            "title": "Application Verification",
+            "description": "MSEDCL may contact the applicant through the registered mobile number or email for application verification. The applicant should provide accurate and active contact details."
+          },
+          {
+            "title": "Site Inspection",
+            "description": "MSEDCL may inspect the premises and assess technical requirements, sanctioned load, meter location and any additional distribution infrastructure required."
+          },
+          {
+            "title": "New Connection Time Limit",
+            "description": "Under the MERC amendment dated 5 July 2024, the prescribed connection-release timelines after receipt of a complete application and payment of applicable charges are"
+          },
+          {
+            "title": "Incomplete Application",
+            "description": "MSEDCL must communicate application deficiencies within two days. Applicants should rectify the communicated deficiencies within 15 days to avoid rejection as an incomplete application"
+          },
+          {
+            "title": "Delay Compensation",
+            "description": "Under the 2024 MERC amendment, compensation for delay in providing supply is ₹50 per week or part thereof, subject to a maximum of twice the applicable service connection charges, where the specified compensation provisions apply"
+          }
+        ],
+        "documents": [
+          "Identity Proof",
+          "Ownership / Occupancy Proof:",
+          "Leave and Licence / Rent Agreement",
+          "Government Accommodation Allotment Letter",
+          "Mobile Number and Email Address",
+          "Authorisation Document",
+          "Industrial Registration / DIC Certificate",
+          "Load Profile",
+          "Agricultural Land Record (7/12 Extract)",
+          "Departmental NOC",
+          "Joint Ownership / Shared Land NOC:",
+          "Electrical Contractor Completion Report"
+        ],
+        "extraTitle": "New Electricity Connection Application Process and Verification",
+        "guidelines": [
+          "Applicants must provide correct personal details, complete premises information and the appropriate electricity connection category.",
+          "The applicant should provide valid ownership or occupancy proof and the required identity documents",
+          "Save the application/request ID after submission to track the application, upload documents and make payments.",
+          "Complete the required payment and comply with MSEDCL's inspection, technical and statutory requirements before connection release"
+        ],
+        "quickLinks": [
+          {
+            "url": "https://wss.mahadiscom.in/wss/wss?L",
+            "name": "Apply for New Electricity Connectio",
+            "color": "green"
+          },
+          {
+            "url": "https://css.mahadiscom.in/UI/PAYNC/SearchApplication.aspx?utm_source=chatgpt.com",
+            "name": "Upload Documents",
+            "color": "red"
+          },
+          {
+            "url": "https://wss.mahadiscom.in/wss/images/DocumentsRequiredForNewConnectionChangeLoadDemand.pdf?utm_source=chatgpt.com",
+            "name": "Required Documents PDF",
+            "color": "purple"
+          },
+          {
+            "url": "https://new.merc.gov.in/wp-content/uploads/2022/07/Supply-Code-Regulations-2021-English.pdf?utm_source=chatgpt.com",
+            "name": "MERC Electricity Supply Code",
+            "color": "purple"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "Online Registration and Application",
+            "description": "Visit the official MSEDCL Web Self Service portal and select New Connection Request. Choose the appropriate category and complete the A-1 application with personal details, premises address and requested electrical load."
+          },
+          {
+            "title": "Application Acknowledgement",
+            "description": "After successful submission, note the generated application/request ID. MSEDCL uses this reference for application tracking and further communication."
+          },
+          {
+            "title": "Document Verification",
+            "description": "Upload the required identity, premises ownership or occupancy documents and other applicable category-specific documents. Check the application status regularly for any deficiency or verification request."
+          },
+          {
+            "title": "ite Inspection and Technical Assessment",
+            "description": "An authorised MSEDCL representative may inspect the premises after receiving a complete application. The representative assesses the technical requirements and informs the applicant about any additional work necessary for providing electricity supply"
+          },
+          {
+            "title": "Demand Note and Payment",
+            "description": "After the applicable assessment, check the generated quotation or demand note through the official application-status portal. Pay the specified charges using the available official payment facility and retain the receipt"
+          },
+          {
+            "title": "Customer Support and Assistance",
+            "description": "For queries regarding new electricity connection applications, applicants can contact MSEDCL customer care through the following channels:\n- Customer Care: 1912\n- Toll-Free Number: 1800-233-3435\n- Toll-Free Number: 1800-212-3435\n- Email: customercare@mahadiscom.in"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "Identity Proof",
+            "description": "Submit any one accepted identity document of the applicant, such as Voter ID Card, Aadhaar Card, PAN Card, Driving Licence, Passport or Government-authorised Photo ID."
+          },
+          {
+            "title": "Ownership / Occupancy Proof",
+            "description": "Submit one applicable document, such as Occupancy Certificate, ownership document, Form 8, 7/12 extract or property tax document issued by the relevant authority."
+          },
+          {
+            "title": "Leave and Licence / Rent Agreement",
+            "description": "Tenants should provide an applicable registered or valid Leave and Licence / Lease Agreement along with the property owner's NOC, as specified in the MSEDCL document checklist."
+          },
+          {
+            "title": "Government Accommodation Allotment Letter",
+            "description": "Required when electricity supply is requested for premises allotted by a government department or authority."
+          },
+          {
+            "title": "Mobile Number and Email Address",
+            "description": "MSEDCL requires the applicant's mobile number and email address in its online A-1 application for communication and verification."
+          },
+          {
+            "title": "Authorisation Document",
+            "description": "Required where the application is submitted by or on behalf of a firm or company instead of an individual applicant."
+          },
+          {
+            "title": "Industrial Registration / DIC Certificate",
+            "description": "Applicable additional documentation for industrial electricity connection applications, as specified in the MSEDCL checklist."
+          },
+          {
+            "title": "Load Profile",
+            "description": "A separate load profile is specified by MSEDCL for industrial connection applications."
+          },
+          {
+            "title": "Agricultural Land Record (7/12 Extract)",
+            "description": "Required for agricultural electricity connections. The well or borewell should be mentioned in the land record where applicable."
+          },
+          {
+            "title": "Departmental NOC",
+            "description": "Required for agricultural connections in applicable restricted or dark watershed areas."
+          },
+          {
+            "title": "Joint Ownership / Shared Land NOC",
+            "description": "Required where agricultural land, well or water pump is shared with other shareholders."
+          },
+          {
+            "title": "Electrical Contractor Completion Report",
+            "description": "gricultural applications require the applicable electrical contractor's completion report (Form D-1) to be submitted separately, as specified in the MSEDCL checklist."
+          }
+        ]
       }
     },
     {
@@ -273,6 +469,313 @@ window.CC_SERVICE_DATA = {
           {
             "title": "Other Original Documents Declared in the Application",
             "description": "- Bring all original documents referred to in the submitted application and requested by the Council."
+          }
+        ]
+      }
+    },
+    {
+      "id": "svc-e9a828c0-7bd4-4d64-9637-6e6830d94404",
+      "icon": "🪪",
+      "title": "New Voter ID Card Registration – Election Commission of India (EPIC)",
+      "tagline": "Apply online for a new Election Card (Voter ID) and get registered in the Indian Electoral Roll.",
+      "description": "The Election Commission of India (ECI) provides online and offline facilities for eligible Indian citizens to register as new voters and obtain an Electoral Photo Identity Card (EPIC).\n\nApplicants aged 18 years or above on the applicable qualifying date can submit Form 6 with the required age proof, residence proof and photograph.",
+      "youtube": "",
+      "documents": [
+        "Birth Certificate issued by the competent authority.",
+        "Aadhaar Card",
+        "PAN Card",
+        "Driving Licence",
+        "Class 10th or 12th certificate issued by CBSE, ICSE or State Education Board, if it contains the date of birth",
+        "Indian Passport"
+      ],
+      "tags": [
+        "New Election Card",
+        "New Voter ID Card",
+        "New Voter Registration",
+        "Election Card Apply Online",
+        "Voter ID Apply Online",
+        "EPIC Card Registration",
+        "Form 6 Voter Registration",
+        "Election Commission of India",
+        "ECI Voter Registration",
+        "Maharashtra Voter ID",
+        "Maharashtra New Election Card",
+        "Voter Card Documents",
+        "New Voter Application",
+        "Online Voter Registration",
+        "Electoral Roll Registration",
+        "First Time Voter Registration",
+        "Nagpur Voter ID"
+      ],
+      "detailContent": {
+        "notes": "Applicants must check whether their name is already present in the electoral roll before applying for a new registration.\n\n\n\nAadhaar is optional and applicants without Aadhaar can declare their inability to provide the number.\n\n\n\nIf an applicant already has a voter registration but needs a replacement card, address change or correction, Form 8 should be used instead of Form 6.\n\n\n\nProviding false information in the application declaration is punishable under Section 31 of the Representation of the People Act, 1950.",
+        "points": [
+          {
+            "title": "Eligibility Criteria",
+            "description": "Indian citizens who are at least 18 years old on the applicable qualifying date can apply for registration, subject to ordinary residence and other eligibility conditions."
+          },
+          {
+            "title": "Four Qualifying Dates",
+            "description": "The Election Commission recognises four qualifying dates every year: 1 January, 1 April, 1 July and 1 October. Eligible prospective voters can apply in advance during the notified registration period."
+          },
+          {
+            "title": "Form 6 Application",
+            "description": "Form 6 is the prescribed application form for first-time registration as a general elector. It is available through the official ECI Voters' Services Portal."
+          },
+          {
+            "title": "Online Application Facility",
+            "description": "Applicants can register through the official portal at https://voters.eci.gov.in/ or use the Voter Helpline mobile application."
+          },
+          {
+            "title": "Offline Application Facility",
+            "description": "Applicants can submit Form 6 to the Electoral Registration Officer (ERO), Assistant Electoral Registration Officer (AERO) or Booth Level Officer (BLO) of the relevant polling area."
+          },
+          {
+            "title": "Application Verification",
+            "description": "After submission, the application may be assigned for verification by the concerned election officials. A Booth Level Officer may visit the applicant's residence for field verification."
+          },
+          {
+            "title": "Application Status",
+            "description": "Applicants can use their acknowledgement or reference number to check the progress of their application through the official portal."
+          },
+          {
+            "title": "Voter ID Card and Electoral Roll",
+            "description": "ter successful registration, the applicant's name is included in the electoral roll. An eligible registered voter can access the digital E-EPIC facility through the official portal."
+          }
+        ],
+        "documents": [
+          "Birth Certificate issued by the competent authority.",
+          "Aadhaar Card",
+          "PAN Card",
+          "Driving Licence",
+          "Class 10th or 12th certificate issued by CBSE, ICSE or State Education Board, if it contains the date of birth",
+          "Indian Passport"
+        ],
+        "extraTitle": "Voter Registration Process and Application Verification",
+        "guidelines": [
+          "The applicant must be an Indian citizen, ordinarily resident in the relevant constituency and not otherwise disqualified from voter registration.",
+          "Applicants must have attained 18 years of age on one of the applicable qualifying dates: 1 January, 1 April, 1 July or 1 October.",
+          "Submit Form 6 with accurate personal details, photograph, age proof and residence proof through the official ECI portal or designated election officer.",
+          "Applicants must provide truthful information and should not apply for registration at multiple constituencies."
+        ],
+        "quickLinks": [
+          {
+            "url": "https://voters.eci.gov.in/?utm_sour",
+            "name": "Apply for New Voter ID",
+            "color": "orange"
+          },
+          {
+            "url": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf?utm_source=chatgpt.com",
+            "name": "Download Form 6",
+            "color": "gold"
+          },
+          {
+            "url": "https://voters.eci.gov.in/?utm_source=chatgpt.com",
+            "name": "Track Voter Registration Applicatio",
+            "color": "purple"
+          },
+          {
+            "url": "https://voters.eci.gov.in/?utm_source=chatgpt.com",
+            "name": "Search Name in Electoral Roll",
+            "color": "purple"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "Online Application Process",
+            "description": "Visit the ECI Voters' Services Portal at https://voters.eci.gov.in/ and create an account or log in. Select New Voter Registration (Form 6), enter the applicant's personal details, date of birth and ordinary residence, and complete the declaration."
+          },
+          {
+            "title": "Document Upload and Submission",
+            "description": "Upload the required age proof, residence proof and recent passport-size photograph. Review all entered information carefully before submitting the application and note the generated acknowledgement/reference number."
+          },
+          {
+            "title": "Offline Registration",
+            "description": "Applicants who cannot apply online can obtain Form 6 free of cost from the Electoral Registration Officer, Assistant Electoral Registration Officer or Booth Level Officer and submit the completed application with supporting documents."
+          },
+          {
+            "title": "Verification and Approval",
+            "description": "The concerned electoral authority examines the submitted application and supporting documents. A Booth Level Officer may conduct field verification where required. Registration is completed after approval by the competent Electoral Registration Officer."
+          },
+          {
+            "title": "Download Voter ID Card",
+            "description": "After successful registration and generation of the EPIC, eligible applicants can access the digital version of their Voter ID card (E-EPIC) through the official ECI portal"
+          },
+          {
+            "title": "Maharashtra Voter Assistance:",
+            "description": "For Maharashtra applicants, the following official contact facilities are available:\n- Election Commission Voter Helpline: 1950\n- Maharashtra Toll-Free Helpline: 1800-22-1950\n- Email: ceo_maharashtra@eci.gov.in\n- Official Website: https://ceoelection.maharashtra.gov.in/"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "Recent Passport Size Photograph",
+            "description": "One recent, unsigned colour passport-size photograph measuring 4.5 cm × 3.5 cm, showing the full frontal view of the face against a white background"
+          },
+          {
+            "title": "Family Member Voter ID Details (If Applicable)",
+            "description": "EPIC number and relationship details of a family member already registered at the same address, if applicable."
+          },
+          {
+            "title": "Aadhaar Details (Optional)",
+            "description": "Applicants can provide their Aadhaar number or declare that they do not have an Aadhaar number. Aadhaar is not compulsory."
+          },
+          {
+            "title": "Important",
+            "description": "If the applicant does not possess the listed age or residence documents, other supporting evidence may be submitted as permitted by Form 6. Where prescribed residence proof is unavailable, field verification by the Electoral Registration Officer is required"
+          }
+        ]
+      }
+    },
+    {
+      "id": "svc-aceec74e-0421-480c-a3fc-3bf9e7f73d85",
+      "icon": "🎓",
+      "title": "MahaDBT 2.0 Scholarship Application Form: OBC, SC, ST, Open and EWS Students",
+      "tagline": "Apply online for eligible Maharashtra scholarship and fee reimbursement schemes.",
+      "description": "MahaDBT is the Government of Maharashtra’s portal for applying to a range of scholarship and benefit schemes. Students must select a scheme that matches their category, course, admission route and other eligibility conditions.\nFor Academic Year 2026–27, the official MahaDBT notice says fresh and renewal applications are accepted through MahaDBT 2.0.",
+      "youtube": "https://youtu.be/2yuziY3oizU?si=WenuAUMUM-D7lOkx",
+      "documents": [
+        "Caste certificate",
+        "Income certificate",
+        "Previous examination marksheet",
+        "Maharashtra domicile certificate",
+        "Caste validity certificate",
+        "CAP admission or allotment document:",
+        "Hostel certificate or warden letter",
+        "Aadhaar and bank details"
+      ],
+      "tags": [
+        "MahaDBT 2.0 scholarship",
+        "Maharashtra scholarship form",
+        "MahaDBT student application",
+        "OBC scholarship Maharashtra",
+        "SC post matric scholarship",
+        "ST post matric scholarship",
+        "Open category scholarship Maharashtra",
+        "EWS fee scholarship",
+        "scholarship renewal",
+        "Maharashtra fee reimbursement"
+      ],
+      "detailContent": {
+        "notes": "Do not assume that every scheme accepts every course or category.\nDocuments and income limits can differ between schemes, even within the same category.\nUpload current, readable documents and follow the portal’s instructions for corrections or renewal.\nUse the current MahaDBT 2.0 portal for 2026–27 applications, as directed by the official notice.",
+        "points": [
+          {
+            "title": "Different categories have different schemes",
+            "description": "The official scheme catalogue includes separate options for SC, ST and OBC students, alongside schemes for Open/EWS students."
+          },
+          {
+            "title": "OBC post-matric eligibility",
+            "description": "The listed OBC post-matric scheme specifies Maharashtra residence, an approved post-matric course and family income up to ₹2.5 lakh. Other OBC fee schemes have their own criteria."
+          },
+          {
+            "title": "SC post-matric eligibility",
+            "description": "The listed Government of India post-matric scheme is for eligible SC/Neo-Buddhist students and states an annual family income limit of ₹2.5 lakh."
+          },
+          {
+            "title": "ST post-matric eligibility",
+            "description": "The listed Tribal Development post-matric scheme is for ST students and states an annual family income limit of ₹2.5 lakh."
+          },
+          {
+            "title": "Open/EWS support is scheme-specific",
+            "description": "“Open” or “EWS” does not refer to one universal scholarship. For example, the Rajarshi Chhatrapati Shahu Maharaj scheme for certain technical and professional courses lists an income ceiling of ₹8 lakh and CAP admission conditions."
+          },
+          {
+            "title": "Application deadline",
+            "description": "A 2026–27 deadline was not verified in the official information reviewed. Check the live portal and current notices for the applicable date."
+          }
+        ],
+        "documents": [
+          "Caste certificate",
+          "Income certificate",
+          "Previous examination marksheet",
+          "Maharashtra domicile certificate",
+          "Caste validity certificate",
+          "CAP admission or allotment document:",
+          "Hostel certificate or warden letter",
+          "Aadhaar and bank details"
+        ],
+        "extraTitle": "Application Process and Scheme Selection",
+        "guidelines": [
+          "Choose the scheme that matches your category and course; a category alone does not establish eligibility.",
+          "Check income limits, domicile rules, admission method and course conditions for the specific scheme.",
+          "Enter profile and education details accurately, upload the requested documents and submit the application through the portal.",
+          "Track the application and respond to any institute or department correction request through the official portal."
+        ],
+        "quickLinks": [
+          {
+            "url": "https://mahadbt2.maharashtra.gov.in",
+            "name": "Home",
+            "color": "purple"
+          },
+          {
+            "url": "https://mahadbt.maharashtra.gov.in/Home/Index",
+            "name": "Official MahaDBT Scheme List and De",
+            "color": "green"
+          },
+          {
+            "url": "https://mahadbt.maharashtra.gov.in/home/faq",
+            "name": "Official MahaDBT FAQs and Notices",
+            "color": "teal"
+          },
+          {
+            "url": "https://mahadbt.maharashtra.gov.in/home/flow",
+            "name": "Official MahaDBT Application Help a",
+            "color": "gold"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "Register and complete your profile",
+            "description": "Use the official MahaDBT 2.0 portal and enter the requested personal, domicile, income, caste and course information."
+          },
+          {
+            "title": "Review suggested schemes",
+            "description": "The portal’s official help material describes using the completed profile to view eligible or suggested schemes. Confirm that the chosen scheme fits your circumstances"
+          },
+          {
+            "title": "Submit to the relevant institute",
+            "description": "After submission, monitor the application status and check for any institute or department request for changes."
+          },
+          {
+            "title": "Check payment details",
+            "description": "MahaDBT benefits are transferred through DBT. Keep the bank details accurate and follow any Aadhaar seeding instructions applicable to the scheme."
+          },
+          {
+            "title": "Verify current rules before applying:",
+            "description": "The linked scheme pages provide useful category-specific information, but applicants should rely on the current scheme instructions displayed in MahaDBT 2.0 for their application."
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "Caste certificate",
+            "description": "For schemes restricted to OBC, SC or ST students, the relevant category certificate may be required. The official scheme details list caste certificates for OBC and ST post-matric schemes. OBC scheme details · ST scheme details"
+          },
+          {
+            "title": "Income certificate",
+            "description": "Required for schemes with family income conditions. The income limit differs by scheme; for example, the official SC post-matric and OBC post-matric scheme pages state an annual family income limit of ₹2.5 lakh. SC scheme details · OBC scheme details"
+          },
+          {
+            "title": "Previous examination marksheet",
+            "description": "May be required for post-matric applications or renewal, depending on the selected scheme."
+          },
+          {
+            "title": "Maharashtra domicile certificate",
+            "description": "Required for schemes whose eligibility rules specify Maharashtra domicile. The EBC/EWS technical education scheme, for example, lists domicile and income documents among its requirements."
+          },
+          {
+            "title": "Caste validity certificate",
+            "description": "Conditional. The portal’s SC freeship scheme lists it; the ST scheme page says it is mandatory for selected professional courses. Confirm the requirement for the exact scheme and course."
+          },
+          {
+            "title": "CAP admission or allotment document",
+            "description": "Conditional. Some professional-course schemes require admission through CAP and may ask for a CAP document."
+          },
+          {
+            "title": "Hostel certificate or warden letter",
+            "description": "Conditional, when applying for a benefit that depends on hostel residence."
+          },
+          {
+            "title": "Aadhaar and bank details",
+            "description": "Enter or verify details requested in the portal. Aadhaar-linked bank account requirements can affect DBT payment; follow the scheme’s current instructions."
           }
         ]
       }
@@ -629,6 +1132,221 @@ window.CC_SERVICE_DATA = {
       }
     },
     {
+      "id": "svc-103fcddb-8327-4e81-9315-4ebc3c9e2b42",
+      "icon": "🎓",
+      "title": "MahaDBT 2.0 Scholarship 2026–2027 – Maharashtra Government Scholarships and Freeship Schemes",
+      "tagline": "Apply online for Maharashtra Government scholarships, tuition fee reimbursement and other eligible educational benefits through the MahaDBT 2.0 portal.",
+      "description": "MahaDBT 2.0 is the Maharashtra Government's online Direct Benefit Transfer portal for accessing various government welfare and educational schemes. Eligible students can apply for Fresh and Renewal scholarships, freeship and fee reimbursement schemes for the Academic Year 2026–27.",
+      "youtube": "https://youtu.be/GKjF4GAUFLM?si=HweGi2ZJo9zln5Ct",
+      "documents": [
+        "Aadhaar Card / Aadhaar Details",
+        "Maharashtra Domicile Certificate",
+        "Income Certificate",
+        "Caste Certificate / Category Certificate",
+        "Caste Validity Certificate",
+        "Non-Creamy Layer Certificate",
+        "Previous Examination Marksheet",
+        "Current Admission Receipt / Fee Receipt",
+        "CAP Allotment Letter / Admission Confirmation",
+        "Student Bank Passbook / Bank Account Details",
+        "Leaving Certificate / Transfer Certificate",
+        "Gap Certificate",
+        "Disability Certificate",
+        "Hostel Certificate / Accommodation Proof",
+        "Student Photograph and Signature",
+        "Additional Supporting Documents"
+      ],
+      "tags": [
+        "MahaDBT 2.0 Scholarship 2026-27",
+        "MahaDBT Scholarship 2026",
+        "Maharashtra Scholarship 2026-27",
+        "MahaDBT Online Apply",
+        "MahaDBT New Registration",
+        "MahaDBT Fresh Application",
+        "MahaDBT Renewal Application",
+        "Maharashtra Government Scholarship",
+        "MahaDBT Freeship",
+        "Post Matric Scholarship Maharashtra",
+        "Tuition Fee Reimbursement",
+        "Fee Reimbursement Scheme",
+        "SC Scholarship Maharashtra",
+        "ST Scholarship Maharashtra",
+        "OBC Scholarship Maharashtra",
+        "VJNT Scholarship Maharashtra",
+        "SBC Scholarship Maharashtra",
+        "EBC Scholarship Maharashtra",
+        "SEBC Scholarship Maharashtra",
+        "EWS Scholarship Maharashtra"
+      ],
+      "detailContent": {
+        "notes": "1. There is no single universal eligibility criterion or document checklist for all MahaDBT scholarships. Always follow the requirements of the specific scheme.\n\n2. The Government-wide last date for all AY 2026–27 MahaDBT applications could not be verified from an accessible official government notification as of 25 December 2026. Check the live portal and your institution's submission instructions.\n\n3. Different colleges have published different internal submission dates. A college's deadline should not automatically be treated as the Government's final portal deadline.\n\n4. Do not assume that saving an application as a draft means it has been successfully submitted. Check the final submission confirmation and retain the Application Reference Number.",
+        "points": [
+          {
+            "title": "Application Start Date:",
+            "description": "The migration instructions specify that applications for the relevant schemes would be accepted through MahaDBT 2.0 from 1 June 2026. The AY 2026–27 Fresh and Renewal process is now handled through the new portal."
+          },
+          {
+            "title": "Academic Year 2026–27",
+            "description": "Students applying for the current academic year must select 2026–27 and complete the application using the MahaDBT 2.0 system."
+          },
+          {
+            "title": "Fresh Application",
+            "description": "tudents applying for a scholarship or freeship scheme for the first time under the applicable academic year can select the Fresh Application option, subject to scheme rules."
+          },
+          {
+            "title": "Renewal Application",
+            "description": "Students who previously received a scholarship may apply for renewal when eligible. Previous academic results, current admission details and scheme-specific renewal conditions may be checked."
+          },
+          {
+            "title": "Different Government Departments",
+            "description": "MahaDBT includes schemes managed by departments such as Social Justice and Special Assistance, Tribal Development, Higher Education, Technical Education, OBC/SEBC/VJNT/SBC Welfare, Medical Education and Minority Development."
+          },
+          {
+            "title": "Scheme-wise Eligibility",
+            "description": "Not every student is eligible for every scholarship. Eligibility may depend on caste category, income, academic merit, course, admission type, domicile and other conditions specified in the individual Government Resolution"
+          },
+          {
+            "title": "Application Verification",
+            "description": "Applications are subject to the applicable institute and government department scrutiny and approval process. Submission does not automatically mean that a scholarship has been sanctioned."
+          },
+          {
+            "title": "Application Status and Grievance",
+            "description": "Students should regularly check their dashboard for application progress. Where the application is returned for correction or an issue occurs, follow the remarks and use the available grievance facility."
+          }
+        ],
+        "documents": [
+          "Aadhaar Card / Aadhaar Details",
+          "Maharashtra Domicile Certificate",
+          "Income Certificate",
+          "Caste Certificate / Category Certificate",
+          "Caste Validity Certificate",
+          "Non-Creamy Layer Certificate",
+          "Previous Examination Marksheet",
+          "Current Admission Receipt / Fee Receipt",
+          "CAP Allotment Letter / Admission Confirmation",
+          "Student Bank Passbook / Bank Account Details",
+          "Leaving Certificate / Transfer Certificate",
+          "Gap Certificate",
+          "Disability Certificate",
+          "Hostel Certificate / Accommodation Proof",
+          "Student Photograph and Signature",
+          "Additional Supporting Documents"
+        ],
+        "extraTitle": "MahaDBT 2.0 Registration, Scholarship Application and Verification Process",
+        "guidelines": [
+          "Fresh and Renewal applications for Academic Year 2026–27 must be submitted through the official MahaDBT 2.0 portal.",
+          "Before applying, check your category, family income, domicile, educational qualification, course and institute eligibility.",
+          "Enter accurate information and upload clear documents in the format requested by the portal. Verify automatically populated information before submission.",
+          "After submitting the application, save your Application Reference Number and regularly check the application status."
+        ],
+        "quickLinks": [
+          {
+            "url": "https://mahadbt2.maharashtra.gov.in/?utm_source=chatgpt.com",
+            "name": "Apply Online – MahaDBT 2.0 Portal",
+            "color": "purple"
+          },
+          {
+            "url": "https://mahadbt.maharashtra.gov.in/Error/ErrorPage?aspxerrorpath=/Login/Login",
+            "name": "Government MahaDBT Portal – Previou",
+            "color": "purple"
+          },
+          {
+            "url": "https://tirpude.edu.in/wp-content/uploads/2026/10/MAHADBT2.0_USER_MANUALS.pdf?utm_source=chatgpt.com",
+            "name": "MahaDBT 2.0 Citizen User Manual – 2",
+            "color": "purple"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "MahaDBT 2.0 Registration",
+            "description": "Visit the official MahaDBT 2.0 portal and select the Registration option. Follow the Aadhaar authentication and OTP verification instructions to create your MahaID, where required. Keep your registration details secure for future login."
+          },
+          {
+            "title": "Login to MahaDBT 2.0",
+            "description": "After registration, access the Citizen Login facility using the available MahaID or Aadhaar authentication method. Complete the required OTP verification"
+          },
+          {
+            "title": "Find Eligible Scholarship Schemes",
+            "description": "After logging in, check the available schemes according to your personal information, caste category, family income, domicile, educational qualification, course and institute. Review the eligibility criteria and applicable Government Resolution before selecting a scheme."
+          },
+          {
+            "title": "Complete the Online Application",
+            "description": "Select the appropriate scholarship or freeship scheme, choose Academic Year 2026–27, fill in the required application details and upload the supporting documents requested by the portal. Review the complete application before submitting it."
+          },
+          {
+            "title": "Institute and Department Verification",
+            "description": "After successful submission, the application proceeds through the applicable verification and scrutiny process. The concerned institute and government department examine the application according to the scheme's rules."
+          },
+          {
+            "title": "Application Tracking and Grievance",
+            "description": "Use the My Applications or application tracking facility to monitor the current status. In case of a returned application, check the scrutiny remarks and make the required corrections. Use the grievance facility for unresolved application or payment-related issues."
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "Aadhaar Card / Aadhaar Details",
+            "description": "Used for identity verification and registration-related authentication on MahaDBT 2.0. Aadhaar-linked mobile access may be needed for OTP verification."
+          },
+          {
+            "title": "Maharashtra Domicile Certificate",
+            "description": "Required for schemes that specify Maharashtra domicile or residence eligibility. Some schemes may allow other prescribed residence-related proof."
+          },
+          {
+            "title": "Income Certificate",
+            "description": "Issued by the competent authority to establish the applicant's family income. Required when the selected scholarship has an income-related eligibility condition."
+          },
+          {
+            "title": "Caste Certificate / Category Certificate",
+            "description": "Required for applicable category-based schemes such as SC, ST, OBC, VJNT, SBC or other eligible categories."
+          },
+          {
+            "title": "Caste Validity Certificate",
+            "description": "Required only for schemes or courses where caste validity is specifically prescribed. Professional courses may have additional caste validity requirements."
+          },
+          {
+            "title": "Non-Creamy Layer Certificate",
+            "description": "Required where the selected scheme or category rules prescribe it, such as applicable OBC, VJNT or other categories."
+          },
+          {
+            "title": "Previous Examination Marksheet",
+            "description": "Used to verify educational qualifications, previous academic performance and renewal eligibility."
+          },
+          {
+            "title": "Current Admission Receipt / Fee Receipt",
+            "description": "Used to verify admission and fees paid to the educational institution."
+          },
+          {
+            "title": "CAP Allotment Letter / Admission Confirmation",
+            "description": "Required for applicable professional courses or admissions made through the Centralised Admission Process (CAP)."
+          },
+          {
+            "title": "Student Bank Passbook / Bank Account Details",
+            "description": "Used to provide the account information required for scholarship or fee-related benefit disbursement. Ensure that the account details are accurate and the applicable DBT banking requirements are satisfied."
+          },
+          {
+            "title": "Leaving Certificate / Transfer Certificate",
+            "description": "Required where the selected scheme or application form asks for previous educational or admission records."
+          },
+          {
+            "title": "Gap Certificate",
+            "description": "Required only when the applicant has an educational gap and the particular scheme requires supporting evidence."
+          },
+          {
+            "title": "Disability Certificate",
+            "description": "Required for schemes specifically intended for students with disabilities or where disability is part of the eligibility criteria."
+          },
+          {
+            "title": "Hostel Certificate / Accommodation Proof",
+            "description": "Required for applicable hostel maintenance allowance or accommodation-related schemes."
+          },
+          {
+            "title": "Student Photograph and Signature",
+            "description": "Upload these when requested by the application form and according to the portal's file requirements."
+          }
+        ]
+      }
+    },
+    {
       "id": "svc-5fa2dba9-0c27-4218-b7e3-6124de88d002",
       "icon": "🏪",
       "title": "Shop Act Registration – Maharashtra (Shop and Establishment)",
@@ -786,6 +1504,159 @@ window.CC_SERVICE_DATA = {
       }
     },
     {
+      "id": "svc-3a4fe153-9263-4c44-a38f-fef977b4f9dd",
+      "icon": "🌾",
+      "title": "AgriStack Farmer ID Registration 2026 – Maharashtra Farmer Registry",
+      "tagline": "Create your unique digital Farmer ID to access Maharashtra Government agricultural schemes and services.",
+      "description": "AgriStack Farmer ID is a digital identity assigned to farmers under the Government of India's AgriStack initiative. It connects a farmer's Aadhaar-based identity with agricultural land records to simplify identification, verification and delivery of government agricultural services.\n\nIn Maharashtra, Farmer ID is mandatory for accessing benefits under Agriculture Department schemes from 15 April 2025.",
+      "youtube": "",
+      "documents": [
+        "Aadhaar Card",
+        "Aadhaar-Linked Mobile Number",
+        "7/12 Extract (Satbara Utara):",
+        "Land Record Details (Survey Number / Sub-Survey Number)",
+        "Additional Land Records for Other Villages"
+      ],
+      "tags": [
+        "AgriStack Farmer ID Registration 2026",
+        "Farmer ID Maharashtra",
+        "Maharashtra Farmer Registry",
+        "AgriStack Registration Online",
+        "Farmer ID Online Apply",
+        "Farmer ID Create",
+        "Farmer ID Download",
+        "Farmer ID Check Status",
+        "AgriStack Maharashtra",
+        "Shetkari ID Registration",
+        "Shetkari Farmer ID",
+        "Maharashtra Farmer ID Login",
+        "Aadhaar Based Farmer Registration",
+        "7/12 Farmer ID",
+        "Satbara Farmer ID",
+        "CSC Farmer ID Registration",
+        "Aaple Sarkar Seva Kendra Farmer ID",
+        "Agriculture Department Maharashtra",
+        "Farmer Registry Online",
+        "AgriStack Portal Maharashtra"
+      ],
+      "detailContent": {
+        "notes": "The Maharashtra Agriculture Department's official information identifies Aadhaar, Aadhaar-linked mobile number and 7/12 extract as documents needed for Farmer ID registration assistance.\n\nFor online self-registration, some land information may be verified electronically through integrated government land records.\n\nThe following are not verified as universally mandatory for Farmer ID registration:\n- PAN Card\n- Bank Passbook\n- Income Certificate\n- Caste Certificate\n- Non-Creamy Layer Certificate\n- Educational Certificates\n- Affidavit\nDo not display these as compulsory documents for every applicant",
+        "points": [
+          {
+            "title": "Farmer ID Mandatory for Maharashtra Agriculture Schemes",
+            "description": "According to Maharashtra Government Resolution dated 11 April 2025, Farmer ID was made mandatory from 15 April 2025 for benefits under schemes implemented by the Maharashtra Agriculture Department."
+          },
+          {
+            "title": "Two Registration Methods",
+            "description": "Farmers can complete registration through online self-registration or by visiting a nearby Common Service Centre (CSC). The Maharashtra Agriculture Department officially confirms both methods."
+          },
+          {
+            "title": "Aadhaar-Based Verification",
+            "description": "Aadhaar authentication is used to establish the farmer's identity. An OTP is sent to the registered mobile number when OTP-based verification is used."
+          },
+          {
+            "title": "Land Record Verification",
+            "description": "Agricultural land information is linked with the farmer's identity through government land records. The farmer must select and claim the correct land records during the applicable registration process."
+          },
+          {
+            "title": "Single Farmer ID for Multiple Villages",
+            "description": "A farmer who owns agricultural land in different villages can link those land records to the Farmer ID created during the first registration. The process can be completed at any CSC, irrespective of the village where the land is situated."
+          },
+          {
+            "title": "Enrollment ID and Approval",
+            "description": "After submitting the land claim and consent, an Enrollment ID may be generated. The claim proceeds through the applicable verification and approval process. A final Farmer ID is assigned after approval."
+          },
+          {
+            "title": "No Separate Physical Farmer ID Card",
+            "description": "According to the Maharashtra Agriculture Department's official information video, the Government does not issue a separate physical card for this registration. The Farmer ID is a digital identification number."
+          },
+          {
+            "title": "Farmer ID and Farm ID Are Different",
+            "description": "Farmer ID identifies an individual farmer, whereas Farm ID identifies a particular agricultural landholding or ownership parcel. They are related but are not interchangeable."
+          }
+        ],
+        "documents": [
+          "Aadhaar Card",
+          "Aadhaar-Linked Mobile Number",
+          "7/12 Extract (Satbara Utara):",
+          "Land Record Details (Survey Number / Sub-Survey Number)",
+          "Additional Land Records for Other Villages"
+        ],
+        "extraTitle": "Farmer ID Registration Process, Land Verification and Approval",
+        "guidelines": [
+          "Farmer ID registration can be completed through the official AgriStack portal or with assistance from a nearby Common Service Centre (CSC)",
+          "Aadhaar details and agricultural land records must be entered or verified correctly. Ensure that the land claimed belongs to the relevant applicant according to official records",
+          "Farmers with agricultural land in multiple villages must link all relevant land records to their existing Farmer ID rather than create separate IDs for each village",
+          "Keep the registration acknowledgement and Enrollment ID safely until the Farmer ID is approved. Check the registration status through the official portal"
+        ],
+        "quickLinks": [
+          {
+            "url": "https://mhfr.agristack.gov.in/farmer-registry-mh/?utm_source=chatgpt.com#/",
+            "name": "Farmer ID Registration – Official A",
+            "color": "purple"
+          },
+          {
+            "url": "https://mhfr.agristack.gov.in/farmer-registry-mh/#/checkEnrolmentStatus",
+            "name": "Check Farmer ID Registration Status",
+            "color": "blue"
+          },
+          {
+            "url": "https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin?utm_source=chatgpt.com",
+            "name": "Know Your Farmer ID – MahaDBT Porta",
+            "color": "green"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "Online Self-Registration",
+            "description": "Visit the official Maharashtra AgriStack Farmer Registry Portal. Select the farmer registration option and follow the available instructions for Aadhaar authentication, land identification, land claiming and consent. The exact steps displayed may depend on the portal's current workflow."
+          },
+          {
+            "title": "CSC Centre Registration",
+            "description": "Farmers who need assistance can visit their nearest Common Service Centre (CSC) or Aaple Sarkar Seva Kendra. Carry the Aadhaar card, Aadhaar-linked mobile number and 7/12 extract. The CSC operator can assist with registration and land record verification."
+          },
+          {
+            "title": "Land Record Linking",
+            "description": "During the land-claim process, the farmer's land records are identified using the available village and survey details. The applicant selects the appropriate landholding and verifies the ownership information against the official Record of Rights. Consent is provided through the applicable e-sign process."
+          },
+          {
+            "title": "Enrollment Status and Farmer ID Approval",
+            "description": "After submitting the registration and land claim, keep the Enrollment ID for tracking. Visit the Check Enrollment Status page and check the status using the available Enrollment ID, Farmer ID or Aadhaar Number option.\n\nThe claim may require verification and approval from the concerned government revenue authorities before the final Farmer ID is generated."
+          },
+          {
+            "title": "Linking Land in Multiple Villages",
+            "description": "Farmers owning agricultural land in multiple villages should ensure that all relevant land records are linked to their existing Farmer ID. Maharashtra's MahaDBT Farmer Portal specifically instructs farmers to link land in all villages using the Farmer ID created during the first registration. This process can be completed through any CSC."
+          },
+          {
+            "title": "Farmer ID Login and Verification",
+            "description": "After approval, farmers can use their Farmer ID to access applicable agricultural services. The MahaDBT Farmer Portal provides Farmer ID login and a Know Your Farmer ID option.\n\nIf OTP is not received, check whether the Farmer ID is approved. Pending approval can prevent OTP generation for Farmer ID login."
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "Aadhaar Card",
+            "description": "Required for farmer identity verification and Aadhaar-based eKYC during Farmer ID registration.\n\nRequirement: Keep your valid Aadhaar number available for authentication."
+          },
+          {
+            "title": "Aadhaar-Linked Mobile Number",
+            "description": "Required to receive OTP during Aadhaar authentication and complete the applicable online verification process.\n\nRequirement: Carry the mobile number linked with Aadhaar and ensure that it can receive OTP messages."
+          },
+          {
+            "title": "7/12 Extract (Satbara Utara)",
+            "description": "Used to verify agricultural land ownership and identify the relevant land records during Farmer Registry registration.\n\nRequirement: Keep the latest available 7/12 extract or relevant land record details ready, especially for CSC-assisted registration."
+          },
+          {
+            "title": "Land Record Details (Survey Number / Sub-Survey Number)",
+            "description": "These details help identify the agricultural land and match the farmer's claim with the Maharashtra Revenue Department's Record of Rights (RoR).\n\nRequirement: Keep the relevant village, survey number and sub-survey number details available."
+          },
+          {
+            "title": "Additional Land Records for Other Villages",
+            "description": "Required when the farmer owns agricultural land in multiple villages and needs to link all such land records to the same Farmer ID.\n\nRequirement: Keep the relevant land details for each village available."
+          }
+        ]
+      }
+    },
+    {
       "id": "svc-914d5948-646b-4d57-acd5-b09432393bf4",
       "icon": "🏭",
       "title": "Udyam Registration (MSME Certificate)",
@@ -935,6 +1806,306 @@ window.CC_SERVICE_DATA = {
           {
             "title": "Important document rule",
             "description": "The official registration process is paperless and does not generally require uploading supporting documents or certificates. Information is verified through Aadhaar authentication and applicable government databases."
+          }
+        ]
+      }
+    },
+    {
+      "id": "svc-3d258f9a-47f7-48c7-91ec-8bcf10cc3845",
+      "icon": "📄",
+      "title": "Aaple Sarkar Certificate Services 2026 – Maharashtra Government Online Certificates",
+      "tagline": "Apply online for important Maharashtra Government certificates through the official Aaple Sarkar citizen services portal.",
+      "description": "Aaple Sarkar is the Government of Maharashtra's online citizen services portal, providing access to various government certificates and public services under the Maharashtra Right to Public Services Act, 2015.\n\nCitizens can use the portal to apply for Income, Domicile, Age and Nationality, Non-Creamy Layer, Caste, Senior Citizen and Agriculturist certificates, subject to the availability and applicable requirements of each service.",
+      "youtube": "",
+      "documents": [
+        "Income Certificate",
+        "Age, Nationality and Domicile Certificate",
+        "Non-Creamy Layer Certificate",
+        "Caste Certificate",
+        "Senior Citizen Certificate",
+        "Agriculturist Certificate"
+      ],
+      "tags": [
+        "Aaple Sarkar Certificate Services",
+        "Aaple Sarkar Online Apply 2026",
+        "Maharashtra Government Certificate",
+        "Aaple Sarkar Portal",
+        "Income Certificate Maharashtra",
+        "Domicile Certificate Maharashtra",
+        "Age and Nationality Certificate",
+        "Age Nationality Domicile Certificate",
+        "Non Creamy Layer Certificate",
+        "NCL Certificate Maharashtra",
+        "Caste Certificate Maharashtra",
+        "Senior Citizen Certificate Maharashtra",
+        "Agriculturist Certificate Maharashtra",
+        "Farmer Certificate Maharashtra",
+        "Maharashtra Online Certificate Apply",
+        "Aaple Sarkar Registration",
+        "Aaple Sarkar Login",
+        "Aaple Sarkar Application Status",
+        "Aaple Sarkar Certificate Download",
+        "Maharashtra RTS Services"
+      ],
+      "detailContent": {
+        "notes": "",
+        "points": [
+          {
+            "title": "Aaple Sarkar New User Registration",
+            "description": "Visit the official Aaple Sarkar portal. Select New User Registration and follow the available registration method. The portal's published application instructions describe Aadhaar-based verification or profile creation using mobile OTP verification.\n\nComplete the registration details and create your login credentials"
+          },
+          {
+            "title": "Select the Required Certificate",
+            "description": "Log in and open the Revenue Department section. Select the appropriate certificate, such as Income, Age Nationality Domicile, Caste, Non-Creamy Layer, Senior Citizen or Agriculturist Certificate.\n\nRead the relevant checklist before proceeding."
+          },
+          {
+            "title": "Fill in the Application Form",
+            "description": "Enter the applicant's personal information, address, family details and other information required for the selected certificate. Upload the necessary supporting documents, accept the declaration and complete the payment process."
+          },
+          {
+            "title": "Application Verification",
+            "description": "The application is processed by the designated Revenue Department officer. The concerned office may examine the documents and request corrections or additional supporting evidence where required.\n\nThe application may be approved or rejected according to the applicable requirements."
+          },
+          {
+            "title": "Certificate Download and Authentication",
+            "description": "After successful approval, access the certificate through the applicable portal facility. The Aaple Sarkar portal provides a certificate authentication facility using the 18-digit barcode printed on the authenticated certificate."
+          },
+          {
+            "title": "Application Status and Grievance",
+            "description": "Use the Aaple Sarkar application tracking facility to check your application using the Application ID.\n\nFor notified services that are delayed or rejected without proper grounds, applicants can approach the departmental appellate authorities. Further appeal can be made to the Maharashtra State Commission for Right to Public Services.\n\nOfficial Citizen Support:\n\nAaple Sarkar 24×7 Citizen Call Centre: 1800 120 8040 (Toll-Free)."
+          }
+        ],
+        "documents": [
+          "Income Certificate",
+          "Age, Nationality and Domicile Certificate",
+          "Non-Creamy Layer Certificate",
+          "Caste Certificate",
+          "Senior Citizen Certificate",
+          "Agriculturist Certificate"
+        ],
+        "extraTitle": "Online Application, Certificate Verification and RTS Appeal Process",
+        "guidelines": [
+          "- Aadhaar Card is not established as a universal mandatory document for all seven certificate services.",
+          "- Income Certificate and Non-Creamy Layer Certificate have different document requirements.",
+          "- Caste Validity Certificate should not be confused with Caste Certificate.",
+          "- Agriculturist Certificate and Small Land Holder Certificate are separate services.",
+          "- The final document requirements displayed by the selected service must be followed."
+        ],
+        "quickLinks": [
+          {
+            "url": "https://aaplesarkar.mahaonline.gov.in/?utm_source=chatgpt.com",
+            "name": "Aaple Sarkar Official Portal",
+            "color": "purple"
+          },
+          {
+            "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices?utm_source=chatgpt.com",
+            "name": "Aaple Sarkar Citizen Services – All",
+            "color": "pink"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "Maharashtra Right to Public Services Act, 2015:",
+            "description": "These notified services operate under the Maharashtra Right to Public Services framework, which provides citizens with time-bound public services and an appeal mechanism in cases of delay or unjustified rejection"
+          },
+          {
+            "title": "Income Certificate – 15 Days",
+            "description": "The official service directory specifies 15 days for Income Certificate issuance. The designated officer is the Nayab Tahsildar"
+          },
+          {
+            "title": "Age, Nationality and Domicile – 15 Days",
+            "description": "The combined Age, Nationality and Domicile Certificate has a notified time limit of 15 days. The designated officer is the Tahsildar"
+          },
+          {
+            "title": "Non-Creamy Layer Certificate – 21 Days",
+            "description": "The official service directory specifies 21 days. The designated officer is the Sub-Divisional Officer."
+          },
+          {
+            "title": "Caste Certificate – Service Timeline",
+            "description": "The current detailed Citizen Services directory lists 45 days, while another official RTS Revenue summary and an older notification show 21 days. The applicable current timeline should be confirmed with the designated authority."
+          },
+          {
+            "title": "Senior Citizen Certificate – 7 Days",
+            "description": "The Revenue Department service directory lists a notified period of 7 days, with the Tahsildar as the designated officer"
+          },
+          {
+            "title": "Agriculturist Certificate – 15 Days",
+            "description": "The notified service list identifies the Agriculturist Certificate, also described in the detailed service directory as proof of being a farmer. The designated officer is the Tahsildar, with a 15-day timeline."
+          },
+          {
+            "title": "Application Appeals",
+            "description": "In case of delay or rejection without proper grounds, applicants can use the applicable first and second departmental appeal procedures and, subsequently, approach the Maharashtra State Commission for Right to Public Services"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "Income Certificate",
+            "description": "Proof of Identity: Any one acceptable identity document, such as Aadhaar Card, PAN Card, Passport, Voter ID or Driving Licence.\n\nProof of Address: Any one acceptable address document, such as Aadhaar Card, Ration Card, Electricity Bill, Water Bill, Passport or Voter ID.\n\nIncome Supporting Documents: Supporting evidence relevant to the applicant's family income and its source.\n\nAge Proof (Conditional): Required when the applicant is a minor. The published checklist includes Birth Certificate, School Leaving Certificate and Bonafide Certificate as options.\n\nSelf-Declaration: Listed in the official checklist."
+          },
+          {
+            "title": "Age, Nationality and Domicile Certificate",
+            "description": "Proof of Identity: Any one acceptable identity document, such as Aadhaar Card, PAN Card, Passport, Voter ID or Driving Licence.\n\nProof of Address: Any one acceptable address document, such as Aadhaar Card, Passport, Ration Card or Voter ID.\n\nResidence Proof: Depending on the application, residence evidence issued by the Talathi, Gram Sevak or Bill Collector.\n\nAge Proof (Conditional): For minor applicants, the official checklist includes Birth Certificate, School Leaving Certificate, Bonafide Certificate and other listed alternatives.\n\nAdditional Residence Documents: Electricity Bill, Water Bill, Rent Receipt, Marriage Certificate or relevant property documents, depending on the circumstances.\n\nSelf-Declaration: Listed in the official checklist."
+          },
+          {
+            "title": "Non-Creamy Layer Certificate",
+            "description": "Proof of Identity: Any one acceptable document, such as Aadhaar Card, PAN Card, Passport, Voter ID or Driving Licence.\n\nProof of Address: Any one acceptable document, such as Aadhaar Card, Passport, Ration Card, Electricity Bill, Property Tax Receipt or 7/12 Extract.\n\nIncome Proof: Mandatory according to the official Aaple Sarkar checklist.\n\nCaste Certificate: Mandatory according to the official Aaple Sarkar checklist."
+          },
+          {
+            "title": "Caste Certificate",
+            "description": "Proof of Identity: Any one acceptable document, such as PAN Card, Passport, MNREGA Job Card, Driving Licence or government-issued identity card.\n\nProof of Address: Any one acceptable document, such as Aadhaar Card, Passport, Voter ID, Ration Card, Electricity Bill or 7/12 Extract.\n\nCaste Supporting Evidence: Documents establishing the applicant's caste and relevant family or ancestral records.\n\nThe official checklist includes the following supporting records, depending on the applicant's circumstances:\n- School Leaving Certificate of applicant, father or grandfather.\n- Father's or relative's Caste Certificate.\n- Caste Validity Certificate of father or relative, if available.\n- Old revenue records, village records or Kotwal Book extracts.\n- Affidavit and other relevant documentary evidence.\nThese are supporting-document options, not a requirement to submit every listed record."
+          },
+          {
+            "title": "Senior Citizen Certificate",
+            "description": "Identity Proof: Required to establish the applicant's identity according to the applicable service instructions.\n\nAge Proof: Relevant evidence establishing the applicant's date of birth.\n\nResidence Proof: Supporting evidence establishing the applicant's residence, where requested.\n\nDocument Checklist Limitation: A current, complete standalone official document checklist for this particular service could not be verified. Follow the live Aaple Sarkar application instructions."
+          },
+          {
+            "title": "Agriculturist Certificate",
+            "description": "Agricultural Status Evidence: Supporting documents establishing the applicant's status as an agriculturist, as requested by the Revenue Department.\n\nLand Records (Where Applicable): Relevant 7/12 Extract, 8A Extract or other revenue records may be relevant to the application.\n\nIdentity and Residence Proof: Documents requested to establish the applicant's identity and address.\n\nDocument Checklist Limitation: A current standalone official checklist identifying every mandatory document for this certificate could not be verified. Confirm the requirements on the portal before submitting."
+          }
+        ]
+      }
+    },
+    {
+      "id": "svc-089f87c1-3bc1-405e-b537-9941f09d0ccf",
+      "icon": "🪪",
+      "title": "Maharashtra Ration Card Online Services 2026 – New Ration Card, Correction and Modification",
+      "tagline": "Apply online for a new ration card, add or remove family members, correct details, change address and obtain a duplicate ration card.",
+      "description": "The Maharashtra Food, Civil Supplies and Consumer Protection Department provides online ration card services through its Ration Card Management System (RCMS).\n\nCitizens can apply for a new ration card, add or remove family members, correct names, update addresses and request duplicate ration cards through the official portal",
+      "youtube": "",
+      "documents": [
+        "Documents depend on the type of ration card application and the reason for modification. The Maharashtra Food Department's published service documentation provides the following checklists. Confirm the latest requirements on RCMS before submitting."
+      ],
+      "tags": [
+        "Maharashtra Ration Card Online Apply",
+        "Ration Card 2026",
+        "New Ration Card Maharashtra",
+        "Ration Card Registration",
+        "Add Member in Ration Card",
+        "Remove Member from Ration Card",
+        "Ration Card Name Correction",
+        "Ration Card Address Change",
+        "Duplicate Ration Card",
+        "Ration Card Download",
+        "RCMS Maharashtra",
+        "RCMS Login",
+        "Ration Card Status Check",
+        "Maharashtra Food Department",
+        "Ration Card Form 1",
+        "Ration Card Form 8",
+        "Ration Card Form 9",
+        "Ration Card Form 14",
+        "Ration Card Form 15",
+        "Maharashtra Ration Card Modification"
+      ],
+      "detailContent": {
+        "notes": "1. Do not submit Form 15 for a normal ration card correction. Select Form 14 for applicable modifications.\n2. For adding or removing a member, check whether a previous ration card deletion certificate or other supporting evidence is required.\n3. The department's published service documentation contains older fee and timeline schedules. Current payable fees should be checked on RCMS before making payment.\n4. An application acknowledgement does not mean that the ration card has been approved. Wait for the official verification and approval process.",
+        "points": [
+          {
+            "title": "New Ration Card Application",
+            "description": "Citizens can apply for a new ration card through RCMS by completing Form 1 and providing the required residential information and supporting documents."
+          },
+          {
+            "title": "Addition of Family Members",
+            "description": "Use Form 8 to increase the number of members recorded on the ration card. The published checklist specifies a Birth Certificate for adding children below 16 years. Additional requirements depend on the applicant's circumstances."
+          },
+          {
+            "title": "Removal of Family Members",
+            "description": "Use Form 9 to remove a member from an existing ration card. The department's published checklist specifies physical presence of the cardholder and the member being removed, with proper identity proof."
+          },
+          {
+            "title": "Name Correction and Address Change",
+            "description": "Form 14 is the prescribed form listed for ration card changes other than name addition. It covers name correction and residential address modification."
+          },
+          {
+            "title": "Duplicate Ration Card",
+            "description": "Form 15 is used for duplicate ration card requests in both lost-card and damaged-card cases. Supporting documents differ according to the reason"
+          },
+          {
+            "title": "Application Processing Timeline",
+            "description": "The RCMS service dashboard dated 21 December 2026 lists a notified timeline of 30 days for new ration card issuance, ration card modification and duplicate-copy services"
+          },
+          {
+            "title": "Government Department Verification",
+            "description": "Applications are examined by the designated Food Distribution/Rationing authorities. Verification requirements can vary according to the application type and supporting documents."
+          }
+        ],
+        "documents": [
+          "Documents depend on the type of ration card application and the reason for modification. The Maharashtra Food Department's published service documentation provides the following checklists. Confirm the latest requirements on RCMS before submitting."
+        ],
+        "extraTitle": "Ration Card Online Application, Modification and Approval Process",
+        "guidelines": [
+          "Apply through the official Maharashtra RCMS portal and select the correct service according to your requirement.",
+          "Use the appropriate application form: Form 1, 8, 9, 14 or 15, depending on the requested modification",
+          "Enter family member details and address information correctly, and upload the relevant supporting documents",
+          "Save the application acknowledgement and regularly check the status through the RCMS portal"
+        ],
+        "quickLinks": [
+          {
+            "url": "https://mahafood.gov.in/en/forms/?utm_source=chatgpt.com",
+            "name": "Apply for New Ration Card – Form 1",
+            "color": "red"
+          },
+          {
+            "url": "https://www.rcms.mahafood.gov.in/?utm_source=chatgpt.com",
+            "name": "Know Your Ration Card",
+            "color": "blue"
+          },
+          {
+            "url": "https://rcms.mahafood.gov.in/?utm_source=chatgpt.com",
+            "name": "Maharashtra Ration Card Official Po",
+            "color": "green"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "RCMS New User Registration",
+            "description": "Visit the official RCMS portal and create your user profile using the registration facility. The portal's public registration form requests personal details, Aadhaar information, mobile number, email address and other specified details."
+          },
+          {
+            "title": "New Ration Card Application",
+            "description": "Log in to RCMS, select New Ration Card, complete Form 1 and provide the requested residential and family information. Upload the required documents and submit the application."
+          },
+          {
+            "title": "Family Member Addition and Removal",
+            "description": "Select Form 8 to add an eligible family member or Form 9 to remove a member. Provide the appropriate supporting evidence and complete the applicable verification procedure"
+          },
+          {
+            "title": "Correction and Address Modification",
+            "description": "Select Form 14 to request corrections or a change of residential address. Upload the relevant name or residence proof and submit the application for departmental verification."
+          },
+          {
+            "title": "Duplicate Ration Card Application",
+            "description": "Select Form 15 if the original ration card is lost, damaged or torn. Provide the applicable supporting documents, such as police NC report and affidavit in lost-card cases, or the original damaged card in damaged-card cases"
+          },
+          {
+            "title": "Application Tracking and Assistance",
+            "description": "Check the current application progress using the RCMS service dashboard and available tracking facilities.\n\nOfficial Helpdesk:\n- Maharashtra Ration Card Helpline: 1800-22-4950 / 1967\n- Email: helpline.mhpds@gov.in"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "New Ration Card",
+            "description": "Residence Proof: Used to establish the applicant's residential address.\n\nThe published department checklist includes:\n- House Rent Receipt\n- Maintenance Charge Receipt\n- Registered Leave and Licence Agreement\n- Electricity Bill\n- Telephone Bill, where applicable\nOptional Identity Documents:\n- Voter ID Card\n- Aadhaar Card\n- Driving Licence\n- Bank Passbook\nApplication Form: Form 1 – New Ration Card Application."
+          },
+          {
+            "title": "Add Family Member",
+            "description": "For Children Below 16 Years:\n- Birth Certificate – listed as a mandatory document.\n- School Bonafide Certificate – optional supporting document.\n- School Leaving Certificate – optional supporting document.\n- Aadhaar Card – optional according to the published checklist.\nFor a Member Already Listed on Another Ration Card:\n- Original Name Deletion Certificate issued by the respective Rationing Office, Zonal Office, Food Distribution Office or Tahsil Office.\n- Photocopy of the existing ration card.\nApplication Form: Form 8 – Increase in Ration Card Units."
+          },
+          {
+            "title": "Remove Family Member",
+            "description": "Identity Verification: The published department checklist specifies physical presence of both the ration cardholder and the person whose name is to be deleted, with proper identity proof.\n\nAdditional Supporting Documents (Where Applicable):\n- Affidavit\n- Marriage Certificate\n- Voter ID\n- Aadhaar Card\nApplication Form: Form 9 – Decrease in Ration Card Units."
+          },
+          {
+            "title": "Name Correction in Ration Card",
+            "description": "Proof of Correct Name: The official checklist specifies the following, depending on the reason for correction:\n- Gazette Notification for Name Change.\n- Birth Certificate, wherever applicable.\nAdditional Supporting Documents:\n- Self-Declaration\n- Marriage Certificate\n- Voter ID\n- Aadhaar Card\nApplication Form: Form 14 – Change in Ration Card."
+          },
+          {
+            "title": "Address Change in Ration Card",
+            "description": "Residence Proof: The official published checklist includes:\n- House Rent Receipt\n- Maintenance Charge Receipt\n- Registered Leave and Licence Agreement\n- Electricity Bill\nAdditional Supporting Documents:\n- Voter ID\n- Aadhaar Card\n- Driving Licence\n- Bank Passbook\nApplication Form: Form 14 – Change in Ration Card."
+          },
+          {
+            "title": "Duplicate Ration Card",
+            "description": "A. Duplicate Ration Card for Lost Card:\n- Xerox copy of the lost ration card, if available.\n- Non-Cognizable (NC) Report from the Police Station.\n- Affidavit by the ration cardholder.\n- Any two applicable residential proofs, such as rent receipt, maintenance receipt, registered Leave and Licence Agreement, sale deed or electricity bill.\nB. Duplicate Ration Card for Torn or Damaged Card:\n- Original damaged or torn ration card.\n- Any two applicable residential proofs, such as rent receipt, maintenance receipt, registered Leave and Licence Agreement or electricity bill.\nApplication Form: Form 15 – Duplicate Ration Card Application."
           }
         ]
       }
@@ -1263,6 +2434,348 @@ window.CC_SERVICE_DATA = {
           {
             "title": "Important clarification",
             "description": "The official FAQ lists documents for different circumstances. Not every applicant needs all the legal documents listed above. Follow the checklist applicable to the individual case and the latest portal instructions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "svc-4af25c2e-72d9-48e2-b690-7656dfba3062",
+      "icon": "🗳️",
+      "title": "Voter ID Card Online Services 2026 – New Voter Registration, Correction, Deletion and E-EPIC Download",
+      "tagline": "Register as a new voter, correct voter details, update your address and download your digital Voter ID card online",
+      "description": "The Election Commission of India (ECI) provides online voter registration and electoral roll services through the official Voters' Services Portal.\n\nCitizens can submit Form 6 for new voter registration, Form 8 for corrections and address changes, Form 7 for deletion or objections, download E-EPIC and check their electoral roll details.",
+      "youtube": "",
+      "documents": [
+        "Proof of Age / Date of Birth",
+        "Proof of Ordinary Residence",
+        "Photograph"
+      ],
+      "tags": [
+        "Voter ID Online Apply 2026",
+        "New Voter Registration",
+        "Voter ID Card Maharashtra",
+        "Form 6 Online Apply",
+        "Voter ID Correction Form 8",
+        "Voter ID Deletion Form 7",
+        "E-EPIC Download",
+        "Digital Voter ID Card",
+        "Voter List Search",
+        "Electoral Roll Search Maharashtra",
+        "Voter Application Status",
+        "Voter ID Address Change",
+        "Voter ID Name Correction",
+        "Election Commission of India",
+        "Voters Services Portal",
+        "Voter Registration Maharashtra",
+        "New Voter ID Card",
+        "Duplicate Voter ID",
+        "EPIC Card Download",
+        "Maharashtra SIR 2026"
+      ],
+      "detailContent": {
+        "notes": "1. Having a physical Voter ID card does not by itself establish that your name is currently present in the electoral roll. Check your electoral roll entry before an election.\n2. Do not submit Form 6 if your name is already registered in another constituency without first following the applicable correction or shifting procedure.\n3. Aadhaar details are voluntary in Form 6 and Form 8; the official forms provide an option for applicants who cannot furnish Aadhaar.\n4. SIR 2026 is a separate electoral roll revision process. Applicants receiving an official SIR notice should follow its specific instructions and deadlines.",
+        "points": [
+          {
+            "title": "New Voter Registration – Form 6",
+            "description": "Indian citizens who are at least 18 years old on the applicable qualifying date and ordinarily reside in the relevant constituency can apply for new voter registration through Form 6.\n\nThe general qualifying dates are 1 January, 1 April, 1 July and 1 October."
+          },
+          {
+            "title": "Voter Correction – Form 8",
+            "description": "Existing voters can use Form 8 to correct personal details, shift their ordinary residence, request replacement of EPIC or update disability-related information."
+          },
+          {
+            "title": "Voter Deletion – Form 7",
+            "description": "Form 7 is used for objections to proposed inclusion or deletion of an existing electoral roll entry. An individual applicant must already be registered in the relevant constituency to submit an objection under the applicable rules."
+          },
+          {
+            "title": "E-EPIC Download",
+            "description": "Eligible registered electors can download the electronic version of their Elector Photo Identity Card through the Voters' Services Portal"
+          },
+          {
+            "title": "Electoral Roll Search",
+            "description": "Citizens can search their names in the electoral roll using personal information or EPIC Number and check their polling station and BLO details."
+          },
+          {
+            "title": "Application Status",
+            "description": "The Election Commission provides an online facility to track submitted voter registration, correction and deletion applications"
+          },
+          {
+            "title": "Maharashtra Special Intensive Revision (SIR) 2026",
+            "description": "The Election Commission's SIR 2026 process applies to Maharashtra. The latest revised schedule, issued on 16 December 2026, specifies:\n- Distribution of Enumeration Forms: Up to 31 December 2026.\n- Disposal of Enumeration Forms: By 15 January 2027.\n- Final publication: 1 February 2027.\nThe SIR process has dedicated services on the Election Commission portal."
+          },
+          {
+            "title": "Voter Helpline",
+            "description": "The Election Commission provides assistance through its voter helpline number 1950"
+          }
+        ],
+        "documents": [
+          "Proof of Age / Date of Birth",
+          "Proof of Ordinary Residence",
+          "Photograph"
+        ],
+        "extraTitle": "Voter Registration, Correction, E-EPIC and Electoral Roll Verification",
+        "guidelines": [
+          "1. New voters must use Form 6, while existing voters should use Form 8 for corrections, address shifting and replacement EPIC.",
+          "2. Form 7 should be used for deletion or objections against proposed inclusion, in accordance with Election Commission rules.",
+          "3. Enter the correct Assembly Constituency and ordinary residence details, and submit valid supporting documents.",
+          "4. After submission, save the acknowledgement number and check the application status through the official Election Commission portal."
+        ],
+        "quickLinks": [
+          {
+            "url": "https://voters.eci.gov.in/?utm_source=chatgpt.com",
+            "name": "Election Commission Voters' Service",
+            "color": "purple"
+          },
+          {
+            "url": "https://voters.eci.gov.in/?utm_source=chatgpt.com",
+            "name": "New Voter Registration – Form 6",
+            "color": "blue"
+          },
+          {
+            "url": "https://voters.eci.gov.in/?utm_source=chatgpt.com",
+            "name": "Voter Deletion or Objection – Form",
+            "color": "green"
+          },
+          {
+            "url": "https://voters.eci.gov.in/?utm_source=chatgpt.com",
+            "name": "Voter Correction and Address Change",
+            "color": "teal"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "New Voter Registration",
+            "description": "Visit the ECI Voters' Services Portal, create an account or log in, select Form 6 and enter the required personal and residential information. Upload age proof, residence proof and photograph according to the form instructions."
+          },
+          {
+            "title": "Voter ID Correction and Address Change",
+            "description": "Log in to the portal and select Form 8. Choose the relevant reason, such as correction of personal details, shifting of residence, replacement EPIC or disability marking. Provide supporting evidence and submit the application."
+          },
+          {
+            "title": "Deletion of Voter Name",
+            "description": "Select Form 7 for deletion or objection. Enter the details of the elector concerned and provide the relevant reason and supporting evidence. The competent Electoral Registration Officer examines the application"
+          },
+          {
+            "title": "E-EPIC Download",
+            "description": "Visit the official portal, log in and select E-EPIC Download. Follow the available verification steps and download the digital voter identity document when eligible"
+          },
+          {
+            "title": "Search Electoral Roll and Track Application",
+            "description": "Use Electoral Roll Search to check your voter registration and polling details. Use the application tracking service on the Voters' Services Portal to monitor submitted forms."
+          },
+          {
+            "title": "Maharashtra SIR 2026",
+            "description": "Visit the Maharashtra Chief Electoral Officer website or ECI SIR portal for enumeration forms, draft electoral roll searches, notices, claims and objections and revised schedules.\n\nOfficial Contact:\n\nElection Commission of India Voter Helpline: 1950."
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "New Voter Registration – Form 6",
+            "description": "Proof of Age / Date of Birth:\n\nAny one of the following documents listed in Form 6:\n- Birth Certificate issued by the competent local authority.\n- Aadhaar Card.\n- PAN Card.\n- Driving Licence.\n- Class 10 or Class 12 Certificate containing Date of Birth.\n- Indian Passport.\nProof of Ordinary Residence:\n\nAny one of the listed documents:\n- Water, Electricity or Gas Connection Bill for the address (at least one year).\n- Aadhaar Card.\n- Current Passbook of a Nationalised/Scheduled Bank or Post Office.\n- Indian Passport.\n- Revenue Department Land Ownership Records, including KisanBahi.\n- Registered Rent/Lease Deed for tenants.\n- Registered Sale Deed for own-house residents.\nPhotograph:\n\nRecent passport-size colour photograph with a white background, according to Form 6 specifications.\n\nAdditional Information:\n\nApplicant's personal details, ordinary residence, relative's details and declaration."
+          },
+          {
+            "title": "Voter Correction and Address Change – Form 8",
+            "description": "Existing Voter Details:\n- EPIC Number, where available.\n- Correct personal information.\n- Relevant supporting documentary evidence for the requested correction.\nFor Address Shifting:\n- Supporting proof of the new ordinary residence.\n- Complete new residential address.\nFor Replacement EPIC:\n\n- Existing EPIC details and the applicable reason for replacement.\n\nFor Disability Marking:\n\n- Relevant disability information and certificate, where applicable."
+          },
+          {
+            "title": "Voter Deletion / Objection – Form 7",
+            "description": "Applicant Information:\n- Applicant's name.\n- Applicant's EPIC Number.\n- Mobile number of self or relative, as applicable.\nDetails of the Person Concerned:\n- Name and surname.\n- EPIC Number, if available.\n- Residential address.\nSupporting Evidence:\n\nEvidence supporting the reason for deletion or objection, such as a Death Certificate in applicable cases."
+          },
+          {
+            "title": "E-EPIC Download",
+            "description": "Required Information:\n- EPIC Number or other available registration details.\n- Access to the registered mobile number for applicable OTP authentication.\n- Voter portal login credentials, as requested by the portal."
+          },
+          {
+            "title": "Electoral Roll Search and Application Status",
+            "description": "Information Required:\n- Name and personal details, or\n- EPIC Number, or\n- Application Reference Number for application tracking.\nThe specific information requested depends on the selected portal facility."
+          }
+        ]
+      }
+    },
+    {
+      "id": "svc-8c690059-40d8-49e9-87b4-51a9055a53d9",
+      "icon": "👷",
+      "title": "Maharashtra Construction Worker Registration 2026 – Bandhkam Kamgar Registration, Renewal and Welfare Schemes",
+      "tagline": "Register as a construction worker in Maharashtra and access eligible government welfare, educational and financial assistance schemes.",
+      "description": "The Maharashtra Building and Other Construction Workers Welfare Board (MBOCWWB) provides registration and welfare services to eligible construction workers in Maharashtra.\n\nRegistered workers with active membership can apply for eligible educational assistance, healthcare, social security and financial assistance schemes through the official Board portal.",
+      "youtube": "",
+      "documents": [
+        "Age Proof",
+        "90 Days Work Certificate",
+        "Residence Proof",
+        "Identity Proof",
+        "Passport-Size Photographs",
+        "Registration Application – Form V"
+      ],
+      "tags": [
+        "Maharashtra Construction Worker Registration 2026",
+        "Bandhkam Kamgar Registration",
+        "Bandhkam Kamgar Online Apply",
+        "Construction Worker ID Card",
+        "Maharashtra Labour Card",
+        "Bandhkam Kamgar Renewal",
+        "Construction Worker Renewal Maharashtra",
+        "Bandhkam Kamgar Profile Update",
+        "Construction Worker Welfare Scheme",
+        "Bandhkam Kamgar Education Scheme",
+        "Construction Worker Educational Assistance",
+        "Bandhkam Kamgar 90 Days Certificate",
+        "90 Days Work Certificate",
+        "Maharashtra Building and Other Construction Workers Welfare Board",
+        "MBOCWWB Registration",
+        "IWBMS Login",
+        "Construction Worker Benefits",
+        "Bandhkam Kamgar Application Status",
+        "Maharashtra Labour Department",
+        "Construction Worker Financial Assistance"
+      ],
+      "detailContent": {
+        "notes": "1. Completing registration does not automatically guarantee approval of every welfare scheme. Each benefit has independent eligibility conditions.\n2. Renewal is important because the Board specifies one-year registration validity. An expired or inactive membership can affect access to benefits.\n3. The 90 Days Work Certificate must relate to the applicable preceding 12-month period, not an unrelated earlier year.\n4. Aadhaar, work proof and other records should contain accurate information. Check the official portal for any additional requirements before final submission.",
+        "points": [
+          {
+            "title": "Age Eligibility",
+            "description": "he Board's published registration criteria specify that a construction worker must be between 18 and 60 years of age. The applicant must satisfy the applicable statutory age conditions."
+          },
+          {
+            "title": "90 Days Construction Work",
+            "description": "The worker must have been engaged in eligible construction work for more than 90 days during the preceding 12 months according to the Board's published registration page."
+          },
+          {
+            "title": "Eligible Construction Activities",
+            "description": "The Board includes different activities such as building construction, road work, plumbing, electrical work, carpentry, painting, tile work and other recognised construction activities."
+          },
+          {
+            "title": "Registration Fees",
+            "description": "The Board's published registration information displays a registration fee of ₹1 and an annual subscription of ₹1. Confirm the amount displayed by the live portal before payment."
+          },
+          {
+            "title": "Registration Validity",
+            "description": "The Board's FAQ states that construction worker registration is valid for one year and requires annual renewal."
+          },
+          {
+            "title": "Renewal Eligibility",
+            "description": "A 90 Days Work Certificate for the preceding year is required with the online renewal application according to the Board's FAQ."
+          },
+          {
+            "title": "Educational Assistance",
+            "description": "The Board provides educational assistance for eligible registered workers' children and certain other eligible family members. Specific benefits have separate eligibility and document conditions."
+          },
+          {
+            "title": "Registration and Renewal Processing Time",
+            "description": "The Maharashtra Labour Department's current RTS service listing provides a 60-day processing period for qualified construction worker registration applications and renewal applications"
+          }
+        ],
+        "documents": [
+          "Age Proof",
+          "90 Days Work Certificate",
+          "Residence Proof",
+          "Identity Proof",
+          "Passport-Size Photographs",
+          "Registration Application – Form V"
+        ],
+        "extraTitle": "Construction Worker Registration, Renewal and Welfare Benefit Application Process",
+        "guidelines": [
+          "The applicant must satisfy the prescribed construction worker age and work-duration eligibility conditions.",
+          "Submit the registration application with Form V and the supporting documents specified by the Board",
+          "3. Complete renewal within the applicable registration period and submit the required 90-day work certificate.",
+          "Only registered workers with active membership are eligible to receive the Board's applicable welfare benefits"
+        ],
+        "quickLinks": [
+          {
+            "url": "https://mahabocw.in/en/workers-registration/?utm_source=chatgpt.com",
+            "name": "Maharashtra Construction Worker Reg",
+            "color": "purple"
+          },
+          {
+            "url": "https://iwbms.mahabocw.in/?utm_source=chatgpt.com",
+            "name": "Online Registration and Renewal – I",
+            "color": "blue"
+          },
+          {
+            "url": "https://iwbms.mahabocw.in/?utm_source=chatgpt.com",
+            "name": "Construction Worker Renewal",
+            "color": "green"
+          },
+          {
+            "url": "https://mahabocw.in/en/welfare-schemes/?utm_source=chatgpt.com",
+            "name": "Construction Worker Welfare Schemes",
+            "color": "orange"
+          }
+        ],
+        "extraSections": [
+          {
+            "title": "New Construction Worker Registration",
+            "description": "Visit the official Maharashtra Construction Worker Board website. Check the eligibility criteria and complete the online registration through the linked IWBMS portal.\n\nFill in Form V, enter the required personal and construction work information and upload the specified documents."
+          },
+          {
+            "title": "90 Days Work Certificate",
+            "description": "Obtain the prescribed certificate establishing your construction work during the preceding 12 months. Submit it with your registration or renewal application as applicable."
+          },
+          {
+            "title": "Construction Worker Renewal",
+            "description": "Visit the IWBMS portal and select the registration and renewal section. Choose the renewal facility, enter your existing registration details and upload the required 90-day work certificate."
+          },
+          {
+            "title": "Profile Update",
+            "description": "Log in to the available worker account and check the profile or correction facility. Update personal information according to the options provided. Where online editing is unavailable, contact the relevant Worker Facilitation Centre or Board helpdesk.\n\nA separate universally available profile-update service and its complete document checklist could not be verified."
+          },
+          {
+            "title": "Welfare Scheme Application",
+            "description": "After successful registration, visit the official Welfare Schemes page. Select the applicable educational, health, financial or social security benefit and check the prescribed eligibility requirements and supporting documents."
+          },
+          {
+            "title": "Educational Assistance",
+            "description": "Eligible registered construction workers can apply for applicable educational benefits for their children. The Board publishes different assistance categories for school education, degree courses, professional education and approved diploma courses.\n\nThe application requires supporting educational documents according to the selected scheme.\n\nOfficial Support:\n- Construction Worker Board Helpline: 1800-8892-816\n- Additional Information: 7400012262\n- Email: support@mahabocw.in\n- Official Registration: Maharashtra Construction Worker Board"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "title": "Resources",
+            "description": "- Form V – Construction Worker Registration Form (linked from the registration process).\n- 90 Days Work Certificate – Supporting certificate for registration and renewal.\n- Scheme-wise Application Forms – Available in the Board's official downloads section."
+          },
+          {
+            "title": "Age Proof",
+            "description": "Used to verify that the applicant satisfies the prescribed age criteria"
+          },
+          {
+            "title": "90 Days Work Certificate",
+            "description": "Required to establish that the applicant has worked in eligible building or construction activities for the prescribed period during the preceding 12 months"
+          },
+          {
+            "title": "Residence Proof",
+            "description": "Used to verify the applicant's residential details"
+          },
+          {
+            "title": "Identity Proof",
+            "description": "Used to establish the applicant's identity. The Board's FAQ specifically mentions Aadhaar Card"
+          },
+          {
+            "title": "Passport-Size Photographs",
+            "description": "The Board's registration checklist specifies three passport-size photographs"
+          },
+          {
+            "title": "Registration Application – Form V",
+            "description": "The Board specifies Form V for construction worker registration"
+          },
+          {
+            "title": "Construction Worker Renewal",
+            "description": "90 Days Work Certificate:\n\nRequired to establish continued construction work during the year preceding the renewal application"
+          },
+          {
+            "title": "Renewal Application",
+            "description": "Complete the online renewal/subscription process using the official IWBMS portal"
+          },
+          {
+            "title": "Profile Update",
+            "description": "Keep your existing registration number and registered login details available."
+          },
+          {
+            "title": "Educational Assistance",
+            "description": "Documents vary according to the educational benefit being requested.\n\nThe Board's official scheme information lists examples such as:\n- School Attendance Certificate.\n- Previous Examination Marksheet.\n- Current Academic Year Bonafide Certificate.\n- Admission Acknowledgement.\n- MS-CIT Passing Certificate and Fee Receipt."
+          },
+          {
+            "title": "Other Welfare Scheme Applications",
+            "description": "Additional documents depend on the selected benefit, such as marriage assistance, medical assistance, disability assistance, accident assistance or housing assistance.\n\nDo not submit every welfare document for general construction worker registration. Scheme-specific requirements must be checked separately."
           }
         ]
       }

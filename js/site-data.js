@@ -1,4 +1,4 @@
-/* Frozen GitHub snapshot: existing site settings, news, and baseline service cards. New services load from Supabase. */
+/* GitHub snapshot of current site settings, service cards and notices. Future admin additions also remain live in Supabase. */
 window.CC_INITIAL_DATA = {
   "news": [
     {
@@ -74,6 +74,46 @@ window.CC_INITIAL_DATA = {
       ]
     },
     {
+      "id": "svc-0af4ce6d-0040-4ef1-92e9-b84e064b629b",
+      "icon": "⚡",
+      "title": "MSEDCL New Electricity Connection – Maharashtra (Mahavitaran)",
+      "tagline": "Apply online for a new domestic, commercial, agricultural or other electricity connection in Maharashtra.",
+      "description": "Maharashtra State Electricity Distribution Company Limited (MSEDCL), popularly known as Mahavitaran, provides electricity connections to residential, commercial, industrial and agricultural consumers across its service areas in Maharashtra.\n\nEligible applicants can submit a new electricity connection application online, upload the required documents, pay the applicable charges and track their application status through the official portal.",
+      "youtube": "",
+      "documents": [
+        "Identity Proof",
+        "Ownership / Occupancy Proof:",
+        "Leave and Licence / Rent Agreement",
+        "Government Accommodation Allotment Letter",
+        "Mobile Number and Email Address",
+        "Authorisation Document",
+        "Industrial Registration / DIC Certificate",
+        "Load Profile",
+        "Agricultural Land Record (7/12 Extract)",
+        "Departmental NOC",
+        "Joint Ownership / Shared Land NOC:",
+        "Electrical Contractor Completion Report"
+      ],
+      "tags": [
+        "MSEDCL New Connection",
+        "Mahavitaran New Connection",
+        "Maharashtra Electricity New Connection",
+        "MSEB New Connection",
+        "New Electricity Meter Application",
+        "Domestic Electricity Connection",
+        "Commercial Electricity Connection",
+        "Online Electricity Connection",
+        "MSEDCL A1 Form",
+        "Electricity Connection Documents",
+        "Mahavitaran Application Status",
+        "Electricity Meter Installation",
+        "New Light Connection",
+        "Agricultural Electricity Connection",
+        "MSEDCL Online Apply",
+        "Maharashtra Electricity Board"
+      ]
+    },
+    {
       "id": "svc-d4cc55a2-cf35-4e6e-b572-837c351320a4",
       "icon": "🏥",
       "title": "Maharashtra Paramedical Council (Verification of Certficate / Permanent Registraion)",
@@ -110,6 +150,71 @@ window.CC_INITIAL_DATA = {
         "MPC User Manual",
         "Paramedical Registration Fees",
         "Mumbai Paramedical Council"
+      ]
+    },
+    {
+      "id": "svc-e9a828c0-7bd4-4d64-9637-6e6830d94404",
+      "icon": "🪪",
+      "title": "New Voter ID Card Registration – Election Commission of India (EPIC)",
+      "tagline": "Apply online for a new Election Card (Voter ID) and get registered in the Indian Electoral Roll.",
+      "description": "The Election Commission of India (ECI) provides online and offline facilities for eligible Indian citizens to register as new voters and obtain an Electoral Photo Identity Card (EPIC).\n\nApplicants aged 18 years or above on the applicable qualifying date can submit Form 6 with the required age proof, residence proof and photograph.",
+      "youtube": "",
+      "documents": [
+        "Birth Certificate issued by the competent authority.",
+        "Aadhaar Card",
+        "PAN Card",
+        "Driving Licence",
+        "Class 10th or 12th certificate issued by CBSE, ICSE or State Education Board, if it contains the date of birth",
+        "Indian Passport"
+      ],
+      "tags": [
+        "New Election Card",
+        "New Voter ID Card",
+        "New Voter Registration",
+        "Election Card Apply Online",
+        "Voter ID Apply Online",
+        "EPIC Card Registration",
+        "Form 6 Voter Registration",
+        "Election Commission of India",
+        "ECI Voter Registration",
+        "Maharashtra Voter ID",
+        "Maharashtra New Election Card",
+        "Voter Card Documents",
+        "New Voter Application",
+        "Online Voter Registration",
+        "Electoral Roll Registration",
+        "First Time Voter Registration",
+        "Nagpur Voter ID"
+      ]
+    },
+    {
+      "id": "svc-aceec74e-0421-480c-a3fc-3bf9e7f73d85",
+      "icon": "🎓",
+      "title": "MahaDBT 2.0 Scholarship Application Form: OBC, SC, ST, Open and EWS Students",
+      "tagline": "Apply online for eligible Maharashtra scholarship and fee reimbursement schemes.",
+      "description": "MahaDBT is the Government of Maharashtra’s portal for applying to a range of scholarship and benefit schemes. Students must select a scheme that matches their category, course, admission route and other eligibility conditions.\nFor Academic Year 2026–27, the official MahaDBT notice says fresh and renewal applications are accepted through MahaDBT 2.0.",
+      "youtube": "https://youtu.be/2yuziY3oizU?si=WenuAUMUM-D7lOkx",
+      "documents": [
+        "Caste certificate",
+        "Income certificate",
+        "Previous examination marksheet",
+        "Maharashtra domicile certificate",
+        "Caste validity certificate",
+        "CAP admission or allotment document:",
+        "Hostel certificate or warden letter",
+        "Aadhaar and bank details"
+      ],
+      "tags": [
+        "MahaDBT 2.0 scholarship",
+        "Maharashtra scholarship form",
+        "MahaDBT student application",
+        "OBC scholarship Maharashtra",
+        "SC post matric scholarship",
+        "ST post matric scholarship",
+        "Open category scholarship Maharashtra",
+        "EWS fee scholarship",
+        "scholarship renewal",
+        "Maharashtra fee reimbursement"
       ]
     },
     {
@@ -192,6 +297,54 @@ window.CC_INITIAL_DATA = {
       ]
     },
     {
+      "id": "svc-103fcddb-8327-4e81-9315-4ebc3c9e2b42",
+      "icon": "🎓",
+      "title": "MahaDBT 2.0 Scholarship 2026–2027 – Maharashtra Government Scholarships and Freeship Schemes",
+      "tagline": "Apply online for Maharashtra Government scholarships, tuition fee reimbursement and other eligible educational benefits through the MahaDBT 2.0 portal.",
+      "description": "MahaDBT 2.0 is the Maharashtra Government's online Direct Benefit Transfer portal for accessing various government welfare and educational schemes. Eligible students can apply for Fresh and Renewal scholarships, freeship and fee reimbursement schemes for the Academic Year 2026–27.",
+      "youtube": "https://youtu.be/GKjF4GAUFLM?si=HweGi2ZJo9zln5Ct",
+      "documents": [
+        "Aadhaar Card / Aadhaar Details",
+        "Maharashtra Domicile Certificate",
+        "Income Certificate",
+        "Caste Certificate / Category Certificate",
+        "Caste Validity Certificate",
+        "Non-Creamy Layer Certificate",
+        "Previous Examination Marksheet",
+        "Current Admission Receipt / Fee Receipt",
+        "CAP Allotment Letter / Admission Confirmation",
+        "Student Bank Passbook / Bank Account Details",
+        "Leaving Certificate / Transfer Certificate",
+        "Gap Certificate",
+        "Disability Certificate",
+        "Hostel Certificate / Accommodation Proof",
+        "Student Photograph and Signature",
+        "Additional Supporting Documents"
+      ],
+      "tags": [
+        "MahaDBT 2.0 Scholarship 2026-27",
+        "MahaDBT Scholarship 2026",
+        "Maharashtra Scholarship 2026-27",
+        "MahaDBT Online Apply",
+        "MahaDBT New Registration",
+        "MahaDBT Fresh Application",
+        "MahaDBT Renewal Application",
+        "Maharashtra Government Scholarship",
+        "MahaDBT Freeship",
+        "Post Matric Scholarship Maharashtra",
+        "Tuition Fee Reimbursement",
+        "Fee Reimbursement Scheme",
+        "SC Scholarship Maharashtra",
+        "ST Scholarship Maharashtra",
+        "OBC Scholarship Maharashtra",
+        "VJNT Scholarship Maharashtra",
+        "SBC Scholarship Maharashtra",
+        "EBC Scholarship Maharashtra",
+        "SEBC Scholarship Maharashtra",
+        "EWS Scholarship Maharashtra"
+      ]
+    },
+    {
       "id": "svc-5fa2dba9-0c27-4218-b7e3-6124de88d002",
       "icon": "🏪",
       "title": "Shop Act Registration – Maharashtra (Shop and Establishment)",
@@ -225,6 +378,43 @@ window.CC_INITIAL_DATA = {
       ]
     },
     {
+      "id": "svc-3a4fe153-9263-4c44-a38f-fef977b4f9dd",
+      "icon": "🌾",
+      "title": "AgriStack Farmer ID Registration 2026 – Maharashtra Farmer Registry",
+      "tagline": "Create your unique digital Farmer ID to access Maharashtra Government agricultural schemes and services.",
+      "description": "AgriStack Farmer ID is a digital identity assigned to farmers under the Government of India's AgriStack initiative. It connects a farmer's Aadhaar-based identity with agricultural land records to simplify identification, verification and delivery of government agricultural services.\n\nIn Maharashtra, Farmer ID is mandatory for accessing benefits under Agriculture Department schemes from 15 April 2025.",
+      "youtube": "",
+      "documents": [
+        "Aadhaar Card",
+        "Aadhaar-Linked Mobile Number",
+        "7/12 Extract (Satbara Utara):",
+        "Land Record Details (Survey Number / Sub-Survey Number)",
+        "Additional Land Records for Other Villages"
+      ],
+      "tags": [
+        "AgriStack Farmer ID Registration 2026",
+        "Farmer ID Maharashtra",
+        "Maharashtra Farmer Registry",
+        "AgriStack Registration Online",
+        "Farmer ID Online Apply",
+        "Farmer ID Create",
+        "Farmer ID Download",
+        "Farmer ID Check Status",
+        "AgriStack Maharashtra",
+        "Shetkari ID Registration",
+        "Shetkari Farmer ID",
+        "Maharashtra Farmer ID Login",
+        "Aadhaar Based Farmer Registration",
+        "7/12 Farmer ID",
+        "Satbara Farmer ID",
+        "CSC Farmer ID Registration",
+        "Aaple Sarkar Seva Kendra Farmer ID",
+        "Agriculture Department Maharashtra",
+        "Farmer Registry Online",
+        "AgriStack Portal Maharashtra"
+      ]
+    },
+    {
       "id": "svc-914d5948-646b-4d57-acd5-b09432393bf4",
       "icon": "🏭",
       "title": "Udyam Registration (MSME Certificate)",
@@ -255,6 +445,77 @@ window.CC_INITIAL_DATA = {
         "MSME Registration Maharashtra",
         "Udyam Registration Status",
         "Udyam Certificate Print"
+      ]
+    },
+    {
+      "id": "svc-3d258f9a-47f7-48c7-91ec-8bcf10cc3845",
+      "icon": "📄",
+      "title": "Aaple Sarkar Certificate Services 2026 – Maharashtra Government Online Certificates",
+      "tagline": "Apply online for important Maharashtra Government certificates through the official Aaple Sarkar citizen services portal.",
+      "description": "Aaple Sarkar is the Government of Maharashtra's online citizen services portal, providing access to various government certificates and public services under the Maharashtra Right to Public Services Act, 2015.\n\nCitizens can use the portal to apply for Income, Domicile, Age and Nationality, Non-Creamy Layer, Caste, Senior Citizen and Agriculturist certificates, subject to the availability and applicable requirements of each service.",
+      "youtube": "",
+      "documents": [
+        "Income Certificate",
+        "Age, Nationality and Domicile Certificate",
+        "Non-Creamy Layer Certificate",
+        "Caste Certificate",
+        "Senior Citizen Certificate",
+        "Agriculturist Certificate"
+      ],
+      "tags": [
+        "Aaple Sarkar Certificate Services",
+        "Aaple Sarkar Online Apply 2026",
+        "Maharashtra Government Certificate",
+        "Aaple Sarkar Portal",
+        "Income Certificate Maharashtra",
+        "Domicile Certificate Maharashtra",
+        "Age and Nationality Certificate",
+        "Age Nationality Domicile Certificate",
+        "Non Creamy Layer Certificate",
+        "NCL Certificate Maharashtra",
+        "Caste Certificate Maharashtra",
+        "Senior Citizen Certificate Maharashtra",
+        "Agriculturist Certificate Maharashtra",
+        "Farmer Certificate Maharashtra",
+        "Maharashtra Online Certificate Apply",
+        "Aaple Sarkar Registration",
+        "Aaple Sarkar Login",
+        "Aaple Sarkar Application Status",
+        "Aaple Sarkar Certificate Download",
+        "Maharashtra RTS Services"
+      ]
+    },
+    {
+      "id": "svc-089f87c1-3bc1-405e-b537-9941f09d0ccf",
+      "icon": "🪪",
+      "title": "Maharashtra Ration Card Online Services 2026 – New Ration Card, Correction and Modification",
+      "tagline": "Apply online for a new ration card, add or remove family members, correct details, change address and obtain a duplicate ration card.",
+      "description": "The Maharashtra Food, Civil Supplies and Consumer Protection Department provides online ration card services through its Ration Card Management System (RCMS).\n\nCitizens can apply for a new ration card, add or remove family members, correct names, update addresses and request duplicate ration cards through the official portal",
+      "youtube": "",
+      "documents": [
+        "Documents depend on the type of ration card application and the reason for modification. The Maharashtra Food Department's published service documentation provides the following checklists. Confirm the latest requirements on RCMS before submitting."
+      ],
+      "tags": [
+        "Maharashtra Ration Card Online Apply",
+        "Ration Card 2026",
+        "New Ration Card Maharashtra",
+        "Ration Card Registration",
+        "Add Member in Ration Card",
+        "Remove Member from Ration Card",
+        "Ration Card Name Correction",
+        "Ration Card Address Change",
+        "Duplicate Ration Card",
+        "Ration Card Download",
+        "RCMS Maharashtra",
+        "RCMS Login",
+        "Ration Card Status Check",
+        "Maharashtra Food Department",
+        "Ration Card Form 1",
+        "Ration Card Form 8",
+        "Ration Card Form 9",
+        "Ration Card Form 14",
+        "Ration Card Form 15",
+        "Maharashtra Ration Card Modification"
       ]
     },
     {
@@ -320,6 +581,79 @@ window.CC_INITIAL_DATA = {
         "Gazette Name Change Fees",
         "Minor Name Change Gazette",
         "Maharashtra Name Change Process"
+      ]
+    },
+    {
+      "id": "svc-4af25c2e-72d9-48e2-b690-7656dfba3062",
+      "icon": "🗳️",
+      "title": "Voter ID Card Online Services 2026 – New Voter Registration, Correction, Deletion and E-EPIC Download",
+      "tagline": "Register as a new voter, correct voter details, update your address and download your digital Voter ID card online",
+      "description": "The Election Commission of India (ECI) provides online voter registration and electoral roll services through the official Voters' Services Portal.\n\nCitizens can submit Form 6 for new voter registration, Form 8 for corrections and address changes, Form 7 for deletion or objections, download E-EPIC and check their electoral roll details.",
+      "youtube": "",
+      "documents": [
+        "Proof of Age / Date of Birth",
+        "Proof of Ordinary Residence",
+        "Photograph"
+      ],
+      "tags": [
+        "Voter ID Online Apply 2026",
+        "New Voter Registration",
+        "Voter ID Card Maharashtra",
+        "Form 6 Online Apply",
+        "Voter ID Correction Form 8",
+        "Voter ID Deletion Form 7",
+        "E-EPIC Download",
+        "Digital Voter ID Card",
+        "Voter List Search",
+        "Electoral Roll Search Maharashtra",
+        "Voter Application Status",
+        "Voter ID Address Change",
+        "Voter ID Name Correction",
+        "Election Commission of India",
+        "Voters Services Portal",
+        "Voter Registration Maharashtra",
+        "New Voter ID Card",
+        "Duplicate Voter ID",
+        "EPIC Card Download",
+        "Maharashtra SIR 2026"
+      ]
+    },
+    {
+      "id": "svc-8c690059-40d8-49e9-87b4-51a9055a53d9",
+      "icon": "👷",
+      "title": "Maharashtra Construction Worker Registration 2026 – Bandhkam Kamgar Registration, Renewal and Welfare Schemes",
+      "tagline": "Register as a construction worker in Maharashtra and access eligible government welfare, educational and financial assistance schemes.",
+      "description": "The Maharashtra Building and Other Construction Workers Welfare Board (MBOCWWB) provides registration and welfare services to eligible construction workers in Maharashtra.\n\nRegistered workers with active membership can apply for eligible educational assistance, healthcare, social security and financial assistance schemes through the official Board portal.",
+      "youtube": "",
+      "documents": [
+        "Age Proof",
+        "90 Days Work Certificate",
+        "Residence Proof",
+        "Identity Proof",
+        "Passport-Size Photographs",
+        "Registration Application – Form V"
+      ],
+      "tags": [
+        "Maharashtra Construction Worker Registration 2026",
+        "Bandhkam Kamgar Registration",
+        "Bandhkam Kamgar Online Apply",
+        "Construction Worker ID Card",
+        "Maharashtra Labour Card",
+        "Bandhkam Kamgar Renewal",
+        "Construction Worker Renewal Maharashtra",
+        "Bandhkam Kamgar Profile Update",
+        "Construction Worker Welfare Scheme",
+        "Bandhkam Kamgar Education Scheme",
+        "Construction Worker Educational Assistance",
+        "Bandhkam Kamgar 90 Days Certificate",
+        "90 Days Work Certificate",
+        "Maharashtra Building and Other Construction Workers Welfare Board",
+        "MBOCWWB Registration",
+        "IWBMS Login",
+        "Construction Worker Benefits",
+        "Bandhkam Kamgar Application Status",
+        "Maharashtra Labour Department",
+        "Construction Worker Financial Assistance"
       ]
     },
     {
