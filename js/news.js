@@ -5,7 +5,7 @@
     if (!node) { node = document.createElement("meta"); node.setAttribute(kind, key); document.head.append(node); }
     node.content = String(value ?? "");
   };
-  const ogImage = "https://www.bgicybercafe.world/assets/bgi-cybercafe-og.png";
+  const ogImage = "https://www.bgicybercafe.world/assets/bgi-cybercafe-og.svg";
   const targetList = document.getElementById("newsList");
   const targetDetail = document.getElementById("newsDetail");
   try {
@@ -31,8 +31,8 @@
       setMeta("property", "og:description", newsDescription);
       setMeta("property", "og:url", newsPageUrl);
       setMeta("property", "og:image", ogImage);
-      setMeta("property", "og:image:width", "600");
-      setMeta("property", "og:image:height", "315");
+      setMeta("property", "og:image:width", "1200");
+      setMeta("property", "og:image:height", "630");
       setMeta("name", "twitter:card", "summary_large_image");
       setMeta("name", "twitter:title", item.title + " | BGI Cybercafe");
       setMeta("name", "twitter:description", newsDescription);
