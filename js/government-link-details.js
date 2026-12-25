@@ -4275,5 +4275,2109 @@ window.GOVERNMENT_LINK_DETAILS = {
         "UAN, EPF membership and contribution information"
       ]
     ]
+  },
+  "bocw-marriage-assistance": {
+    "id": "bocw-marriage-assistance",
+    "icon": "💍",
+    "type": "Maharashtra • Registered construction workers",
+    "title": "Maharashtra Construction Worker Marriage Assistance – ₹30,000 / ₹51,000",
+    "desc": "The Board lists ₹30,000 for an eligible worker's first marriage and a separate ₹51,000 benefit for the marriage of one daughter of a registered worker.",
+    "status": "Active Board registration and scheme-specific verification required",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Maharashtra Building and Other Construction Workers Welfare Board publishes two distinct marriage-related benefits. One is reimbursement of up to ₹30,000 for the first marriage of a registered construction worker. The other is financial assistance of ₹51,000 for the marriage of one daughter of a registered construction worker. These are not the same claim and must not be combined into a single ₹81,000 entitlement. The worker's registration must be active and the Board must approve the claim under its current rules.",
+    "elig": [
+      "The applicant must be a registered construction worker with the Maharashtra Welfare Board and meet the current active-registration / renewal conditions.",
+      "The ₹30,000 claim is for the worker's first marriage; the Board lists a marriage certificate and an affidavit confirming first marriage.",
+      "The ₹51,000 claim is for the marriage of one daughter of the registered worker; the Board lists the daughter's marriage certificate, ration card, Aadhaar and birth certificate / school-leaving certificate.",
+      "The claim is subject to the Board's current welfare rules, verification and available process."
+    ],
+    "steps": [
+      "Open the Board's official Welfare Schemes page and read the relevant marriage benefit entry and prescribed form.",
+      "Check the worker's registration number and renewal / subscription status in IWBMS before starting the claim.",
+      "Choose the correct benefit: the worker's own first marriage reimbursement or the one-daughter marriage assistance.",
+      "Collect the marriage certificate and the supporting documents listed for that specific benefit.",
+      "Use the Board's current IWBMS claim route or contact the District Worker Facilitation Centre if the online option is not available.",
+      "Submit the claim, retain the acknowledgement and respond to any verification request from the Board."
+    ],
+    "docs": [
+      "Active Maharashtra construction-worker registration details / identity card",
+      "For ₹30,000: marriage registration certificate and prescribed first-marriage affidavit",
+      "For ₹51,000: daughter's marriage certificate, ration card, daughter's Aadhaar and daughter's birth certificate or school-leaving certificate",
+      "Bank details and any additional declaration requested by the Board"
+    ],
+    "notes": [
+      "₹30,000 and ₹51,000 are separate benefits with different beneficiary events and document lists.",
+      "Do not promise approval based only on possession of a labour card. Active Board registration and claim verification are necessary.",
+      "Check the latest Board circular and IWBMS status before quoting a processing period or payment date."
+    ],
+    "links": [
+      [
+        "MBOCWWB – Welfare Schemes",
+        "https://mahabocw.in/en/welfare-schemes/",
+        "Official benefit descriptions and forms"
+      ],
+      [
+        "Maharashtra Construction Worker IWBMS",
+        "https://iwbms.mahabocw.in/",
+        "Registration, renewal and welfare claim portal"
+      ],
+      [
+        "MBOCWWB – Help and Contact",
+        "https://mahabocw.in/en/contact-us/",
+        "Board assistance and district contacts"
+      ]
+    ]
+  },
+  "maha-aawas-gharkul-explained": {
+    "id": "maha-aawas-gharkul-explained",
+    "icon": "🏠",
+    "type": "Maharashtra • Rural housing",
+    "title": "Maha Awas Abhiyan – Gharkul Assistance and the ₹3 Lakh Claim Explained",
+    "desc": "The ₹3 lakh headline is not a universal single grant; eligible support is assembled from separately approved housing, sanitation and wage components.",
+    "status": "Beneficiary-list and component approval required",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maha Awas Abhiyan is a Maharashtra rural-housing implementation initiative that works alongside Central and State housing programmes. A claim that every applicant automatically receives ₹3 lakh is inaccurate. PMAY-G's standard unit assistance is ₹1.20 lakh in plain areas and ₹1.30 lakh in notified hill / North-Eastern categories. Eligible PMAY-G households may also receive a separate ₹12,000 toilet incentive through SBM-G and prescribed unskilled wage employment through MGNREGS / the applicable rural-employment framework. Any Maharashtra top-up or special component must be supported by the specific Government Resolution, approved beneficiary list and sanction; it is not an across-the-board entitlement.",
+    "elig": [
+      "The household must be selected / sanctioned under PMAY-G or the applicable State rural-housing component.",
+      "Rural location, housing deprivation, approved beneficiary-list status and the scheme's exclusion rules are considered.",
+      "Separate sanitation or wage components have their own eligibility, work and verification requirements.",
+      "A private headline or an informal survey entry does not itself create a sanctioned housing benefit."
+    ],
+    "steps": [
+      "Check the household's name and status with the Gram Panchayat / Block Development Office and on the official PMAY-G portal.",
+      "Confirm the scheme name, sanction order, unit-assistance amount and any Maharashtra top-up shown in the beneficiary record.",
+      "Ask the local authority whether a separate toilet incentive or wage-employment convergence is available for the sanctioned household.",
+      "Complete the required geo-tagging, construction-stage inspections and bank-detail verification as instructed.",
+      "Keep each component's sanction / payment record separately; do not assume that all converged components are paid as one amount."
+    ],
+    "docs": [
+      "Aadhaar and household details as requested by the scheme",
+      "PMAY-G beneficiary / sanction number",
+      "Rural residence and Gram Panchayat details",
+      "Bank account details for DBT",
+      "Construction-stage photographs / geo-tagging and land or site details requested by the implementing authority",
+      "Separate toilet or wage-related documents if those components are claimed"
+    ],
+    "notes": [
+      "The standard PMAY-G unit assistance is ₹1.20 lakh in plain areas and ₹1.30 lakh in notified hill / North-Eastern areas; ₹12,000 toilet assistance is a separate SBM-G component, not part of one universal ₹3 lakh cash grant.",
+      "MGNREGS wage support depends on approved person-days actually worked and applicable wage rates; it is not a lump-sum house subsidy.",
+      "Any additional Maharashtra top-up must be checked against its exact GR, beneficiary year and local sanction. The supplied ₹3 lakh headline must not be advertised as guaranteed."
+    ],
+    "links": [
+      [
+        "PMAY-G – Official Portal",
+        "https://pmayg.nic.in/",
+        "Beneficiary and housing programme information"
+      ],
+      [
+        "Ministry of Rural Development – PMAY-G",
+        "https://pmayg.dord.gov.in/",
+        "Guidelines, reports and official notices"
+      ],
+      [
+        "SBM-G – Rural Toilet Guidelines",
+        "https://swachhbharatmission.ddws.gov.in/",
+        "Separate sanitation incentive information"
+      ],
+      [
+        "Maharashtra Rural Development Department",
+        "https://rdd.maharashtra.gov.in/",
+        "State rural-housing notices and GRs"
+      ]
+    ]
+  },
+  "inter-caste-marriage-maharashtra": {
+    "id": "inter-caste-marriage-maharashtra",
+    "icon": "🤝",
+    "type": "Maharashtra • Social Justice",
+    "title": "Inter-Caste Marriage Incentive – Maharashtra ₹50,000 and Dr Ambedkar Scheme Clarification",
+    "desc": "Maharashtra has a separate ₹50,000 State incentive for eligible couples; the old direct Dr Ambedkar Foundation ₹2.5 lakh route was merged into a Central scheme in 2023.",
+    "status": "Maharashtra State application is district-office based",
+    "updated": "Checked 25 December 2026",
+    "overview": "Two different schemes are often confused in online posts. The Maharashtra Social Justice Department lists an inter-caste marriage incentive of ₹50,000 for eligible Maharashtra-resident couples where one spouse belongs to SC, ST, VJNT or SBC and the other spouse belongs to the specified communities. Separately, the Union Government stated in Parliament in August 2026 that the Dr Ambedkar Foundation's inter-caste marriage scheme was merged with the Department of Social Justice and Empowerment's Centrally Sponsored Scheme with effect from 31 March 2023. Therefore, an old ₹2.5 lakh Dr Ambedkar Foundation article should not be presented as a currently open universal online application.",
+    "elig": [
+      "For the Maharashtra State incentive, the couple must be permanent residents of Maharashtra.",
+      "One spouse must belong to SC, ST, VJNT / NT or SBC and provide the required caste certificate; the other spouse must meet the community definition in the State scheme.",
+      "At the time of marriage, the groom must be at least 21 and the bride at least 18 years old.",
+      "A registered marriage certificate, joint photograph and recommendation letters listed by the Department are required."
+    ],
+    "steps": [
+      "Read the Maharashtra Social Justice Department's current inter-caste marriage scheme page.",
+      "Obtain the prescribed application form from the District Social Welfare Officer, Zilla Parishad; Mumbai applicants should follow the designated Mumbai Social Welfare office route.",
+      "Prepare the marriage registration certificate, caste certificate and other documents exactly as listed.",
+      "Submit the form and self-attested documents in person to the competent district office.",
+      "Keep the acknowledgement and follow up with the District Social Welfare Officer; the amount is subject to eligibility and scrutiny.",
+      "For a claim specifically referring to the former Dr Ambedkar Foundation scheme, ask the Department which current Centrally Sponsored Scheme route applies instead of using an old private form."
+    ],
+    "docs": [
+      "Marriage registration certificate",
+      "Caste certificate of the eligible spouse",
+      "Bride's and groom's school-leaving certificates / age proof",
+      "Two recommendation letters from the persons specified by the State scheme",
+      "Joint photograph of the couple",
+      "Maharashtra residence evidence and application form"
+    ],
+    "notes": [
+      "The Maharashtra State incentive currently listed is ₹50,000 as a joint-name draft; it is not ₹2.5 lakh.",
+      "The Dr Ambedkar Foundation scheme was merged with the Centrally Sponsored Scheme effective 31 March 2023; do not promise the old Foundation amount through an obsolete portal.",
+      "Applications for the Maharashtra State incentive are handled by the District Social Welfare Officer, not by an unofficial private website."
+    ],
+    "links": [
+      [
+        "Maharashtra SJSA – Inter-Caste Marriage Incentive",
+        "https://sjsa.maharashtra.gov.in/en/scheme/incentive-given-to-encourage-inter-caste-marriages/",
+        "Official State criteria and application route"
+      ],
+      [
+        "Zilla Parishad Nagpur – Inter-Caste Marriage Grant",
+        "https://zpnagpur.maharashtra.gov.in/en/scheme/incentive-grant-to-inter-caste-married-couples/",
+        "District implementation details"
+      ],
+      [
+        "PIB – Dr Ambedkar Foundation Scheme Merger",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296603&lang=1&reg=48",
+        "Central Government clarification dated 8 August 2026"
+      ]
+    ]
+  },
+  "pm-ujjwala-new-connection": {
+    "id": "pm-ujjwala-new-connection",
+    "icon": "🔥",
+    "type": "Government of India • LPG connection",
+    "title": "Pradhan Mantri Ujjwala Yojana – New LPG Connection (PMUY 2.0)",
+    "desc": "Apply for an eligible woman in a poor household; no separately verified new PMUY 3.0 application route was found.",
+    "status": "Official PMUY 2.0 process • household conditions apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "The official Ujjwala portal currently publishes the PMUY 2.0 new-connection route. The supplied 'Ujjwala 3.0' wording is not supported by a separate official application process in the verified portal material. PMUY gives an eligible adult woman from a poor household a deposit-free LPG connection, subject to there being no other LPG connection in the household and to the prescribed deprivation declaration. Eligible beneficiaries also receive the first refill and stove / hotplate support described by the official scheme.",
+    "elig": [
+      "The applicant must be a woman aged 18 years or above.",
+      "The household must qualify under the prescribed poor-household / deprivation declaration and eligible category conditions.",
+      "There must be no existing LPG connection from an Oil Marketing Company in the household as defined by the scheme documents.",
+      "The applicant must satisfy the KYC and family-composition requirements."
+    ],
+    "steps": [
+      "Open the official PMUY 2.0 page and choose the new-connection application route.",
+      "Select an LPG provider and submit the KYC form through the online route or at the chosen distributor.",
+      "Enter the applicant and adult family-member details and upload the ration-card / State family-composition proof or permitted migrant self-declaration.",
+      "Provide Aadhaar and bank details and complete the deprivation declaration.",
+      "Submit the request and follow distributor verification; keep the application / consumer reference.",
+      "After approval, verify the connection and free first-refill / stove benefits on the official receipt."
+    ],
+    "docs": [
+      "Applicant Aadhaar",
+      "Ration card or State Government family-composition document; permitted migrant self-declaration where applicable",
+      "Aadhaar copies of adult family members listed in the family-composition document",
+      "Bank passbook / cancelled cheque",
+      "KYC form and prescribed deprivation declaration",
+      "Current address proof if Aadhaar address differs"
+    ],
+    "notes": [
+      "PMUY connection support is not a general free LPG connection for every household; the poverty / household eligibility rules apply.",
+      "The PMUY website and MyScheme describe the published scheme as Ujjwala / Ujjwala 2.0; do not call an unverified private link 'Ujjwala 3.0'.",
+      "The exact cylinder size and connection support should be checked on the live OMC application."
+    ],
+    "links": [
+      [
+        "PMUY 2.0 – New Connection",
+        "https://pmuy.gov.in/ujjwala2.html",
+        "Official online application and eligibility"
+      ],
+      [
+        "PMUY – Official FAQs",
+        "https://www.pmuy.gov.in/faq.html",
+        "Household, document and benefit rules"
+      ],
+      [
+        "MyScheme – PMUY 2.0",
+        "https://www.myscheme.gov.in/schemes/pmuy2",
+        "Government scheme summary"
+      ]
+    ]
+  },
+  "rajmata-jijau-shikshanvrutti": {
+    "id": "rajmata-jijau-shikshanvrutti",
+    "icon": "🎓",
+    "type": "Maharashtra • Maratha girls' education",
+    "title": "Rajmata Jijau Shikshanvrutti – Maharashtra Scholarship for Girls",
+    "desc": "The Maharashtra Cabinet approved this scholarship for Maratha girls in Classes 5–10; wait for the Education Department's implementation notice before treating applications as open.",
+    "status": "Cabinet approval dated 1 December 2026 • application instructions to be confirmed",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Maharashtra Cabinet decision dated 1 December 2026 approves the Rajmata Jijau Shikshanvrutti for girls from the Maratha community studying in Classes 5–7 and 8–10 in specified recognised Maharashtra schools. The announced annual support is ₹2,500 for Classes 5–7 and ₹3,000 for Classes 8–10, calculated for ten months. This is a newly approved policy; the Cabinet note is not itself a live application form. The scheme's operational GR, school verification and application calendar should be checked before applications are advertised.",
+    "elig": [
+      "The student must be a girl from the Maratha community and study in the specified Classes 5–7 or 8–10.",
+      "Parents' annual income must be below ₹8 lakh under the Cabinet announcement.",
+      "Parents must have been resident in Maharashtra for at least 15 years.",
+      "The school must fall within the recognised / aided / partially aided / local-body school types listed in the Cabinet decision.",
+      "At least 75% attendance is required and the benefit is limited to two children in a family, as specified in the announcement."
+    ],
+    "steps": [
+      "Read the Maharashtra Cabinet decision dated 1 December 2026 to understand the approved scheme scope.",
+      "Ask the student's school whether the Education Department has issued the implementation GR and opened the application / verification process.",
+      "Keep the student's community, school enrolment, attendance and parental income / residence records ready.",
+      "Submit the form only through the school or official portal named in the final implementation circular.",
+      "Retain the application acknowledgement and check the school's verification / sanction status."
+    ],
+    "docs": [
+      "Student's school enrolment and attendance record",
+      "Community proof as required by the final Government Resolution",
+      "Parents' income certificate / accepted income proof",
+      "Maharashtra residence evidence showing the required period",
+      "Student and parent identity / bank details only as required by the final form"
+    ],
+    "notes": [
+      "The Cabinet decision announces ₹2,500 per year for Classes 5–7 and ₹3,000 per year for Classes 8–10; do not show it as a monthly payment.",
+      "As at 25 December 2026, a complete public application timetable / operational checklist was not verified. Do not promise that an online form is open.",
+      "Do not confuse this education scholarship with the separate Rajmata Jijau Mother and Child Health Mission."
+    ],
+    "links": [
+      [
+        "Maharashtra Cabinet Decision – 1 December 2026",
+        "https://maharashtra.gov.in/Upload/PDF/Cabinet-Decisions-01122026-Meeting-No-46.pdf",
+        "Official Cabinet approval and eligibility summary"
+      ],
+      [
+        "Maharashtra School Education Department",
+        "https://education.maharashtra.gov.in/",
+        "Implementation circulars and school instructions"
+      ],
+      [
+        "Maharashtra Government GR Portal",
+        "https://gr.maharashtra.gov.in/",
+        "Search the final Government Resolution"
+      ]
+    ]
+  },
+  "cm-kamal-up-women": {
+    "id": "cm-kamal-up-women",
+    "icon": "👩‍💼",
+    "type": "Uttar Pradesh • Women's entrepreneurship",
+    "title": "CM KAMAL Yojana – Uttar Pradesh Women's Entrepreneurship Support",
+    "desc": "A UP women entrepreneurship initiative launched in December 2026; grant and loan support depend on the phase, selection and verification.",
+    "status": "Uttar Pradesh only • check official portal for live intake",
+    "updated": "Checked 25 December 2026",
+    "overview": "Chief Minister Karmashil Atmanirbhar Mahila Labh Yojana (CM KAMAL) is a Government of Uttar Pradesh programme launched in December 2026 to support women-led livelihood and enterprise activity. The scheme portal describes staged financial assistance and an optional business-loan support route. These are not unconditional payments to every woman: registration, group / business selection, training, verification and the lender's approval conditions apply. The portal is the authoritative source for the current phase and application instructions.",
+    "elig": [
+      "The programme is for eligible women and women-led livelihood / enterprise groups in Uttar Pradesh under the current State instructions.",
+      "Applicants must satisfy the portal's identity, residence and group / business requirements for the selected support route.",
+      "Any bank-financed enterprise support remains subject to the bank's assessment and scheme sanction."
+    ],
+    "steps": [
+      "Open the official CM KAMAL portal and read the current phase / target group notice.",
+      "Register only through the portal's official application route and complete mobile / identity verification.",
+      "Enter group, bank, business and member information accurately; use the required SHG / livelihood records if applicable.",
+      "Complete any training, selection or business-plan process requested by the programme.",
+      "For a loan-linked route, follow the bank's separate assessment; do not treat the loan ceiling as a cash grant.",
+      "Save the application reference and track the department's sanction and payment stage."
+    ],
+    "docs": [
+      "Aadhaar / identity and Uttar Pradesh residence details",
+      "Bank account information",
+      "SHG / group registration and member records, if applying as a group",
+      "Business / livelihood plan and relevant training records",
+      "Additional records shown on the live official application"
+    ],
+    "notes": [
+      "The programme was launched in December 2026; use the portal for the currently active phase and the precise benefit conditions.",
+      "A grant component and a bank loan are different forms of support. The ₹5–10 lakh loan route is not a free cash payment.",
+      "Do not trust a forwarded registration form or pay anyone promising selection."
+    ],
+    "links": [
+      [
+        "CM KAMAL – Official UP Portal",
+        "https://cmkamal.up.gov.in/",
+        "Official programme and application information"
+      ],
+      [
+        "UMANG – CM KAMAL Scheme",
+        "https://web.umang.gov.in/landing/scheme/detail/cm-kamal.html",
+        "Government scheme information"
+      ],
+      [
+        "Government of Uttar Pradesh",
+        "https://up.gov.in/",
+        "State notices and department information"
+      ]
+    ]
+  },
+  "mudra-pmmy-loan": {
+    "id": "mudra-pmmy-loan",
+    "icon": "💼",
+    "type": "Government of India • Micro-enterprise credit",
+    "title": "Pradhan Mantri MUDRA Yojana – Shishu, Kishor, Tarun and Tarun Plus",
+    "desc": "Collateral-free institutional credit for eligible micro-enterprises; loan sanction and repayment terms are decided by the lending institution.",
+    "status": "Bank / NBFC / MFI assessment required",
+    "updated": "Checked 25 December 2026",
+    "overview": "Pradhan Mantri MUDRA Yojana (PMMY) supports income-generating micro-enterprises through Member Lending Institutions. The official Department of Financial Services lists Shishu loans up to ₹50,000, Kishor above ₹50,000 up to ₹5 lakh, Tarun above ₹5 lakh up to ₹10 lakh and Tarun Plus above ₹10 lakh up to ₹20 lakh. Tarun Plus is for entrepreneurs who have successfully repaid an earlier Tarun-category loan. MUDRA is a loan programme, not a grant or direct cash subsidy.",
+    "elig": [
+      "The applicant must propose a viable micro-enterprise in manufacturing, trading, services or an eligible allied-agriculture activity such as dairy, poultry or beekeeping.",
+      "The applicant's credit history, repayment ability, business plan and bank's lending policy are assessed.",
+      "Tarun Plus requires successful repayment of a previous Tarun-category MUDRA loan, as stated by the Department of Financial Services."
+    ],
+    "steps": [
+      "Prepare a business plan showing the activity, estimated cost, working capital and expected cash flow.",
+      "Approach a bank, small finance bank, NBFC or MFI participating in PMMY.",
+      "Choose the loan category based on the amount and prior-loan eligibility.",
+      "Submit the lender's application and KYC / business documents.",
+      "Respond to the lender's appraisal and verification. The lender decides sanction, amount, interest rate and repayment schedule.",
+      "Use the funds for the sanctioned enterprise purpose and repay according to the agreement."
+    ],
+    "docs": [
+      "Applicant KYC and address proof",
+      "Business / project description and estimated cost",
+      "Bank statements and existing loan information, as requested",
+      "Business registration / licence / quotation or other supporting records relevant to the activity",
+      "Caste / category or training certificate only where relevant to a particular lender's programme"
+    ],
+    "notes": [
+      "MUDRA is credit, not a guaranteed government grant. The applicant must repay the sanctioned loan.",
+      "No collateral is required under PMMY as stated by the Department, but lenders still assess the borrower and business.",
+      "Tarun Plus is not automatically available to every first-time applicant."
+    ],
+    "links": [
+      [
+        "Department of Financial Services – PMMY",
+        "https://www.financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+        "Official loan categories and terms"
+      ],
+      [
+        "MUDRA – Official Website",
+        "https://www.mudra.org.in/",
+        "Scheme and lending-institution information"
+      ],
+      [
+        "Udyami Mitra – Loan application information",
+        "https://www.udyamimitra.in/",
+        "Lending and enterprise-support access"
+      ]
+    ]
+  },
+  "cm-vayoshri-maharashtra": {
+    "id": "cm-vayoshri-maharashtra",
+    "icon": "🧓",
+    "type": "Maharashtra • Senior citizens",
+    "title": "Mukhyamantri Vayoshri Yojana – ₹3,000 One-Time Assistance",
+    "desc": "Eligible Maharashtra residents aged 65+ with annual family income up to ₹2 lakh may receive one-time DBT assistance subject to scheme rules.",
+    "status": "District Social Welfare Office process • eligibility check required",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra's Chief Minister Vayoshri Scheme supports senior citizens who need assistance for medical aids, rehabilitation and related well-being services. The Social Justice Department describes a one-time ₹3,000 DBT benefit for eligible residents aged 65 years and above, with annual family income not exceeding ₹2 lakh. The benefit is not a monthly pension. The department's page directs applicants to the Assistant Commissioner of Social Welfare of the district for the application process.",
+    "elig": [
+      "The applicant must be a permanent resident of Maharashtra and meet the scheme's age requirement of 65 years or above.",
+      "Annual family income must not exceed ₹2 lakh.",
+      "The applicant must provide the prescribed proof such as a district-officer certificate, BPL ration card or eligible pension / NSAP proof.",
+      "The scheme excludes a beneficiary who has already received the specified equipment free of cost from a Government or Government-recognised institution within the prohibited period."
+    ],
+    "steps": [
+      "Open the Social Justice Department's official Vayoshri scheme page and confirm the current district process.",
+      "Contact the Assistant Commissioner, Social Welfare in the district where the applicant resides.",
+      "Obtain the current application form and document checklist; the published route is offline through the district office.",
+      "Submit the form with identity, income / eligibility and bank records.",
+      "Keep the acknowledgement and ask the district office to confirm verification and DBT status."
+    ],
+    "docs": [
+      "Aadhaar card and ration card",
+      "Bank passbook / account details accepted for DBT",
+      "Two passport-size photographs",
+      "Self-declaration and income proof",
+      "BPL / NSAP / pension record or district-officer eligibility certificate, as applicable",
+      "Any medical-aid or other scheme-specific details requested by the district office"
+    ],
+    "notes": [
+      "The published benefit is a one-time ₹3,000 assistance, not ₹3,000 every month.",
+      "The scheme page describes district-office / offline application; do not use a private online form as if it were the official application.",
+      "Confirm the current age-reference date and local intake instructions with the district office before submitting."
+    ],
+    "links": [
+      [
+        "Maharashtra SJSA – Chief Minister Vayoshri Scheme",
+        "https://sjsa.maharashtra.gov.in/en/scheme/chief-minister-vayoshree-scheme/",
+        "Official eligibility and ₹3,000 benefit"
+      ],
+      [
+        "Maharashtra Social Welfare Department",
+        "https://socialwelfare.maharashtra.gov.in/",
+        "District contacts and scheme updates"
+      ],
+      [
+        "CM Vayoshri Portal",
+        "https://cmvayoshree.mahait.org/",
+        "State scheme portal / information"
+      ]
+    ]
+  },
+  "swadhar-scheme-maharashtra": {
+    "id": "swadhar-scheme-maharashtra",
+    "icon": "🎒",
+    "type": "Maharashtra • SC / Neo-Buddhist students",
+    "title": "Dr Babasaheb Ambedkar Swadhar Yojana 2026–27 – Student Allowance",
+    "desc": "A hostel-alternative support scheme for eligible SC and Neo-Buddhist students who qualify for a government hostel but are not admitted.",
+    "status": "District application and merit selection • cycle-specific deadline",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Bharat Ratna Dr. Babasaheb Ambedkar Swadhar Scheme supports eligible Scheduled Caste and Neo-Buddhist students who qualify for a government hostel but are not admitted / accommodated and pursue notified education away from their local residence. The State publishes location-based annual allowances for food, accommodation and maintenance. For Mumbai, Pune, Nagpur and certain other major urban locations, the published amount totals ₹60,000 per year, with additional educational-material support depending on the course. This is not a universal scholarship for all students.",
+    "elig": [
+      "The applicant must belong to the SC or Neo-Buddhist category and be a Maharashtra resident.",
+      "The student must be eligible for a Government hostel but not have obtained hostel admission / accommodation under the scheme conditions.",
+      "The student must meet the 50% marks requirement for the qualifying stage / recognised course and be selected on merit.",
+      "Family income and local-resident / course-duration conditions apply under the current scheme rules."
+    ],
+    "steps": [
+      "Read the official Social Welfare Department scheme page and current district circular for the 2026–27 cycle.",
+      "Apply to the Assistant Commissioner of Social Welfare in the district where the student is studying, not necessarily the district of permanent residence.",
+      "Submit the prescribed form with caste, income, marks, admission and bank records.",
+      "Complete document scrutiny and merit selection as instructed by the district office.",
+      "Track the application with the district office and provide any requested correction before the notified deadline."
+    ],
+    "docs": [
+      "Maharashtra residence proof",
+      "SC / Neo-Buddhist caste certificate",
+      "Income certificate / proof within the scheme limit",
+      "Previous qualifying examination marksheet showing the required marks",
+      "Current admission / bonafide certificate and course details",
+      "Bank account and Aadhaar details as required by the department",
+      "Hostel eligibility / non-admission evidence and other district checklist documents"
+    ],
+    "notes": [
+      "Annual assistance varies by study location: the official page lists ₹60,000 for Mumbai, Navi Mumbai, Thane, Pune, Pimpri-Chinchwad and Nagpur; ₹51,000 for specified other cities; and ₹43,000 for other districts, plus course-specific material allowance.",
+      "The ₹60,000 is an annual allowance breakdown, not a single universal payment for every applicant.",
+      "Use the current district notice for the application window; don't advertise a 2026–27 last date unless the district has published it."
+    ],
+    "links": [
+      [
+        "Maharashtra Social Welfare – Swadhar Scheme",
+        "https://socialwelfare.maharashtra.gov.in/en/scheme/bharat-ratna-dr-babasaheb-ambedkar-swadhar-scheme/",
+        "Official eligibility and allowance rates"
+      ],
+      [
+        "Swadhar / Hostel Management Portal",
+        "https://hmas.mahait.org/",
+        "Online application / student hostel services"
+      ],
+      [
+        "Maharashtra Social Justice Department",
+        "https://sjsa.maharashtra.gov.in/",
+        "Department notices"
+      ]
+    ]
+  },
+  "agriculture-infrastructure-fund": {
+    "id": "agriculture-infrastructure-fund",
+    "icon": "🚜",
+    "type": "Government of India • Agriculture finance",
+    "title": "Agriculture Infrastructure Fund – Loan Interest Support",
+    "desc": "Credit-linked support for eligible post-harvest and community-farming infrastructure; the interest benefit is not a direct grant.",
+    "status": "Bank appraisal and eligible project approval required",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Agriculture Infrastructure Fund (AIF) is a financing facility designed to improve post-harvest management infrastructure and community farming assets. Eligible borrowers may receive a 3% annual interest subvention on loans up to ₹2 crore for the prescribed period, subject to the scheme's project and lender conditions. The fund is not a cash grant to every farmer and does not replace the bank's project appraisal.",
+    "elig": [
+      "Eligible applicants can include farmers, Farmer Producer Organisations, cooperatives, Self Help Groups, agri-entrepreneurs, start-ups, primary agricultural credit societies and other entities named in the current guidelines.",
+      "The project must relate to eligible post-harvest management infrastructure or community farming assets.",
+      "The loan must be sanctioned by an eligible lending institution and meet the scheme's conditions, guarantee rules and timeline."
+    ],
+    "steps": [
+      "Identify the proposed agriculture-infrastructure project and estimate the capital cost and operating model.",
+      "Read the current AIF guideline and confirm that the project is an eligible asset / activity.",
+      "Register on the official AIF portal and complete the applicant / project details, where required.",
+      "Approach a participating bank or financial institution for appraisal and loan sanction.",
+      "Submit the lender's approved project and required documents through the official AIF process.",
+      "Track the loan, interest-subvention and credit-guarantee status through the lending institution and portal."
+    ],
+    "docs": [
+      "Applicant identity and entity registration documents",
+      "Project report / Detailed Project Report and quotations",
+      "Land / lease / site records for the proposed asset",
+      "Bank statements, financial projections and repayment plan",
+      "FPO / SHG / cooperative registration and resolutions, where applicable",
+      "Environmental / local permissions and licences required for the project"
+    ],
+    "notes": [
+      "The commonly published support is 3% annual interest subvention on eligible loans up to ₹2 crore, for a maximum period prescribed by the guidelines; it is not a 3% cash grant.",
+      "Credit guarantee coverage, project eligibility and borrower categories are governed by current AIF guidelines.",
+      "The lender still decides the loan sanction, interest rate, security requirements and repayment schedule."
+    ],
+    "links": [
+      [
+        "Agriculture Infrastructure Fund – Official Portal",
+        "https://agriinfra.dac.gov.in/",
+        "Project registration and scheme information"
+      ],
+      [
+        "Department of Agriculture & Farmers Welfare",
+        "https://agriwelfare.gov.in/",
+        "Official AIF guidelines and notices"
+      ],
+      [
+        "AIF Beneficiary Registration",
+        "https://agriinfra.dac.gov.in/Home/BeneficiaryRegistration",
+        "Portal registration route"
+      ]
+    ]
+  },
+  "sukanya-samriddhi-account": {
+    "id": "sukanya-samriddhi-account",
+    "icon": "👧",
+    "type": "Government of India • Small savings",
+    "title": "Sukanya Samriddhi Yojana – Open an Account for a Girl Child",
+    "desc": "A long-term government small-savings account for a girl under 10; the interest rate is revised quarterly.",
+    "status": "Post Office / authorised bank • deposits and age conditions apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "Sukanya Samriddhi Account (SSA) is a Government of India small-savings scheme opened by a parent or legal guardian in the name of an eligible girl child. The account may be opened before the girl completes 10 years of age. Deposits are subject to the annual minimum and maximum limits, and the account earns the rate notified by the Government for each quarter. It is a long-term savings product, not a monthly cash benefit.",
+    "elig": [
+      "The account is opened by a parent or legal guardian in the name of a girl child below 10 years of age.",
+      "One account may be opened for a girl child; the family can generally open accounts for up to two girls, with specified multiple-birth exceptions.",
+      "The account may be opened at a Post Office or an authorised bank."
+    ],
+    "steps": [
+      "Visit an authorised Post Office or bank branch and request the Sukanya Samriddhi Account opening form.",
+      "Submit the girl's birth certificate and the guardian's KYC documents.",
+      "Make the initial deposit of at least ₹250 and obtain the passbook / account number.",
+      "Continue deposits within the annual minimum of ₹250 and maximum of ₹1.5 lakh.",
+      "Use the account for eligible partial withdrawal for education and close it at maturity under the scheme rules."
+    ],
+    "docs": [
+      "Girl child's birth certificate",
+      "Parent / legal guardian identity and address proof",
+      "Guardian photograph and KYC records",
+      "Initial deposit and account-opening form"
+    ],
+    "notes": [
+      "The annual deposit range is ₹250 to ₹1.5 lakh. The deposit period and account maturity are governed by the scheme rules.",
+      "The interest rate changes by quarter. The 8.2% rate displayed for 1 October–31 December 2026 should not be presented as a permanent rate.",
+      "A guardian should check the current Government small-savings notification before quoting the applicable rate."
+    ],
+    "links": [
+      [
+        "India Post – Small Savings Schemes",
+        "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Schemes.aspx",
+        "Official account opening / savings information"
+      ],
+      [
+        "National Savings Institute",
+        "https://www.nsiindia.gov.in/",
+        "Quarterly small-savings interest rate notifications"
+      ],
+      [
+        "Authorised bank – Sukanya account guidance",
+        "https://www.centralbank.bank.in/en/Sukanya",
+        "Account rules and current rate published by a bank"
+      ]
+    ]
+  },
+  "maharashtra-rural-livestock-entrepreneurship": {
+    "id": "maharashtra-rural-livestock-entrepreneurship",
+    "icon": "🐄",
+    "type": "Maharashtra • Animal Husbandry",
+    "title": "Mukhyamantri Gramin Pashudhan Udyamita Yojana – Livestock Enterprise Support",
+    "desc": "Maharashtra's livestock enterprise components support eligible cattle, goat/sheep and poultry projects; subsidy depends on unit, category and selection.",
+    "status": "MahaDBT / district target and component availability must be checked",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra's Animal Husbandry Department publishes rural livestock-enterprise support components for eligible cattle / buffalo, goat and sheep, and poultry units, along with related interest-support provisions. The project cost, subsidy ceiling and beneficiary share differ by component and applicant category. Applications are processed against the available district / State targets and current MahaDBT component notices. A headline showing one subsidy amount for every farmer is misleading.",
+    "elig": [
+      "The applicant must meet the selected livestock component's residence, age, training / experience and other department conditions.",
+      "Category-based subsidy rates may differ for general and SC / ST beneficiaries.",
+      "The selected unit may require sufficient land / shed or a registered lease, and specific poultry components may require prior experience or training.",
+      "Final selection depends on the scheme component, district target, online scrutiny and sanction."
+    ],
+    "steps": [
+      "Open the Maharashtra Animal Husbandry Department site and read the current Gramin Pashudhan Udyamita scheme notices.",
+      "Sign in to MahaDBT using the farmer / applicant method currently required.",
+      "Select the exact livestock component (cattle / buffalo, goat / sheep, poultry or other listed unit).",
+      "Check the project cost, beneficiary contribution, category subsidy and pre-sanction requirements before buying animals or building a shed.",
+      "Submit the application and wait for selection / pre-sanction and any field verification.",
+      "Purchase livestock or equipment only in the sequence approved by the department; upload bills and evidence when requested."
+    ],
+    "docs": [
+      "Aadhaar / Farmer ID and mobile authentication",
+      "7/12, 8A or accepted land / lease evidence",
+      "Caste certificate where claiming a category-specific rate",
+      "Bank details",
+      "Project-site and livestock-shed details",
+      "Training or experience proof if required for the selected unit",
+      "Quotation / project report and any prescribed declarations"
+    ],
+    "notes": [
+      "Official State component pages show different project costs and subsidy ceilings; for example, a 50+5 goat / sheep unit has separate general and SC/ST rates. Do not copy a single figure across all livestock schemes.",
+      "The State's notice published fresh application information from 21 December 2026, but the live MahaDBT component and district target control whether an individual can apply.",
+      "Do not purchase animals or build infrastructure before checking the component's pre-sanction conditions."
+    ],
+    "links": [
+      [
+        "Maharashtra Animal Husbandry Department",
+        "https://dahd.maharashtra.gov.in/",
+        "Official livestock scheme notices"
+      ],
+      [
+        "MahaDBT Farmer Portal",
+        "https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin",
+        "Component application and status"
+      ],
+      [
+        "Maharashtra Animal Husbandry – Scheme Information",
+        "https://dahd.maharashtra.gov.in/scheme/",
+        "Official scheme descriptions and updates"
+      ]
+    ]
+  },
+  "rajmata-jijau-women-shg-land": {
+    "id": "rajmata-jijau-women-shg-land",
+    "icon": "🌿",
+    "type": "Maharashtra • Women SHGs / Revenue land",
+    "title": "Rajmata Jijau Mahila Sashaktikaran – Women SHG Land-Lease Initiative",
+    "desc": "A group-oriented initiative involving government land for fodder or bamboo cultivation; it is not a blanket individual ₹1 lakh cash grant.",
+    "status": "Government Resolution dated 19 June 2026 • local implementation required",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Rajmata Jijau Mahila Sashaktikaran initiative described in Maharashtra's Revenue Department policy concerns leasing eligible government land to women-led groups for fodder / bamboo cultivation and livelihood activity. It is not the same as a universal direct cash benefit for every woman. The land category, permitted use, group structure, lease terms, area and local verification must be checked in the Government Resolution and subsequent corrigendum. The 1 July 2026 corrigendum refers to the original Government Resolution dated 19 June 2026.",
+    "elig": [
+      "The intended beneficiaries are eligible women-led groups such as recognised Self Help Groups or federations / cooperatives named in the policy.",
+      "The group must meet the required membership, registration and operational conditions in the Government Resolution.",
+      "The government land must be available and suitable for the permitted fodder / bamboo purpose and must be approved by the competent Revenue authority."
+    ],
+    "steps": [
+      "Obtain the original GR dated 19 June 2026 and the corrigendum dated 1 July 2026 from the Maharashtra Government GR portal.",
+      "Ask the Tahsildar / Sub-Divisional Officer and the local women-development agency whether the village has land available under this policy.",
+      "Prepare the group's registration, membership resolution, proposed cultivation plan and land-use details.",
+      "Submit the proposal to the competent Revenue authority as directed by the district.",
+      "Read the written lease order for rent, permitted crop, term, maintenance and cancellation conditions before starting cultivation."
+    ],
+    "docs": [
+      "SHG / federation / cooperative registration and member list",
+      "Resolution authorising the application",
+      "Members' identity and residence documents",
+      "Cultivation / livelihood proposal for fodder or bamboo",
+      "Land-location details and supporting village-level records",
+      "Additional documents listed in the district notice"
+    ],
+    "notes": [
+      "This is a group and land-lease livelihood route, not a ₹1 lakh unconditional grant to an individual woman.",
+      "Area, lease rent and eligible group type must be read from the operative GR and district order; do not use figures copied from a third-party summary without checking the original GR.",
+      "No universal self-service application page was verified; confirm the district process before publishing an 'Apply Now' link."
+    ],
+    "links": [
+      [
+        "Maharashtra Government – GR Search",
+        "https://gr.maharashtra.gov.in/",
+        "Search Revenue Department GR dated 19 June 2026 and corrigendum 1 July 2026"
+      ],
+      [
+        "Maharashtra Revenue Department",
+        "https://maharashtra.gov.in/",
+        "Official land-policy notices"
+      ],
+      [
+        "MAVIM – Mahila Arthik Vikas Mahamandal",
+        "https://mavimindia.org/",
+        "Women SHG support and district network"
+      ]
+    ]
+  },
+  "mahila-swayamsiddhi-obc-shg": {
+    "id": "mahila-swayamsiddhi-obc-shg",
+    "icon": "👩‍👩‍👧‍👧",
+    "type": "Maharashtra • OBC women's SHGs",
+    "title": "Mahila Swayamsiddhi Yojana – OBC Women's Self-Help Group Loan Support",
+    "desc": "The Maharashtra OBC Finance Corporation lists loans up to ₹10 lakh with interest reimbursement up to 12% for eligible OBC women's SHGs.",
+    "status": "Scheme-specific loan and current intake must be confirmed with district office",
+    "updated": "Checked 25 December 2026",
+    "overview": "Mahila Swayamsiddhi is a loan-linked programme of the Maharashtra State OBC Finance & Development Corporation for eligible women's Self-Help Groups from the OBC category. The official portal describes loans up to ₹10 lakh and interest reimbursement up to 12%, with preference for women's SHGs registered through CMRC. This is not a direct grant of ₹10 lakh: the group obtains a loan and the interest reimbursement is subject to the corporation's conditions and current intake notice.",
+    "elig": [
+      "The applicant group must be a women's Self-Help Group from the OBC category under the scheme's conditions.",
+      "The portal gives priority to groups registered through CMRC.",
+      "The group's business activity, bank loan, repayment and documentation must meet the Corporation's current guidelines."
+    ],
+    "steps": [
+      "Open the official Mahila Swayamsiddhi portal and check the latest scheme notice and application availability.",
+      "Contact the District OBC Finance Corporation office to confirm whether a fresh intake is open and which CMRC registration is required.",
+      "Prepare group registration, member details, business proposal and bank-loan documents.",
+      "Submit the prescribed application through the official portal / district office process.",
+      "After loan sanction, maintain repayments and submit interest-reimbursement claims in the manner specified by the Corporation."
+    ],
+    "docs": [
+      "OBC category proof / documents of eligible members as requested",
+      "SHG / CMRC registration certificate and member resolution",
+      "Group bank account and loan sanction letter",
+      "Business / income-generation project proposal",
+      "Repayment statement and interest certificate from the lending bank",
+      "Additional forms in the current Corporation guideline"
+    ],
+    "notes": [
+      "The portal currently describes loan support up to ₹10 lakh and interest reimbursement up to 12%; this is not a ₹10 lakh free subsidy.",
+      "A portal notice may remain visible after an earlier deadline. Confirm a new application window with the district office before accepting applications.",
+      "Benefits are limited to the OBC women's SHG scheme; it is not an all-category women's loan."
+    ],
+    "links": [
+      [
+        "Mahila Swayamsiddhi – Official Portal",
+        "https://mahila.msobcfdc.in/",
+        "Scheme details and application status"
+      ],
+      [
+        "Maharashtra State OBC Finance & Development Corporation",
+        "https://msobcfdc.in/",
+        "District offices and other schemes"
+      ],
+      [
+        "Maharashtra Government GR Portal",
+        "https://gr.maharashtra.gov.in/",
+        "Current scheme GR / circular"
+      ]
+    ]
+  },
+  "sbi-asha-scholarship-2026": {
+    "id": "sbi-asha-scholarship-2026",
+    "icon": "🎓",
+    "type": "SBI Foundation • CSR scholarship",
+    "title": "SBI Platinum Jubilee Asha Scholarship 2026–27",
+    "desc": "A private CSR scholarship for eligible school and higher-education students; the 2026–27 application window is closed.",
+    "status": "Applications closed • shortlisted applicants can check portal status",
+    "updated": "Checked 25 December 2026",
+    "overview": "The SBI Platinum Jubilee Asha Scholarship is run by SBI Foundation, the CSR arm of State Bank of India. It supports eligible students across school, undergraduate, postgraduate, medical, IIT, IIM and overseas study categories. The official portal states that 2026–27 applications closed on 19 September 2026 and that shortlisting results have been announced for several categories. It is a CSR scholarship, not a Government of India scholarship.",
+    "elig": [
+      "Eligibility depends on the scholarship track and institution category; school applicants and higher-education applicants have different income and academic thresholds.",
+      "The official portal lists minimum academic performance and family-income caps by track, with category-specific relaxations and institution restrictions.",
+      "The student must have an active admission / enrolment in an eligible class or institution."
+    ],
+    "steps": [
+      "Open the official SBI Asha Scholarship portal and choose the relevant school / higher-education track information.",
+      "For an application already submitted, sign in and check the shortlisting / application status.",
+      "Read any interview, document-verification or final-selection message sent by SBI Foundation.",
+      "For a future cycle, watch the official portal for the new application window rather than using an old Buddy4Study form.",
+      "Submit only the documents requested by the scholarship portal and never pay an application fee to an unofficial agent."
+    ],
+    "docs": [
+      "Student identity and current admission proof",
+      "Previous qualifying marksheet / CGPA",
+      "Family income certificate or accepted income proof",
+      "Institution ranking / category details for applicable higher-education tracks",
+      "Bank account information and other documents requested by the relevant track"
+    ],
+    "notes": [
+      "SBI Foundation's portal explicitly says the 2026–27 applications are closed and the last date was 19 September 2026.",
+      "Scholarship amounts vary by track; the highest overseas award is not available to all applicants.",
+      "This is an SBI Foundation CSR scholarship, not a statutory government scheme."
+    ],
+    "links": [
+      [
+        "SBI Asha Scholarship – Official Portal",
+        "https://www.sbiashascholarship.co.in/",
+        "Application, shortlisting and status"
+      ],
+      [
+        "SBI Foundation",
+        "https://www.sbifoundation.in/",
+        "Official CSR programme information"
+      ]
+    ]
+  },
+  "pm-vishwakarma-artisan": {
+    "id": "pm-vishwakarma-artisan",
+    "icon": "🧵",
+    "type": "Government of India • Traditional artisans",
+    "title": "PM Vishwakarma – Artisan Registration and Toolkit Support",
+    "desc": "Eligible traditional artisans including Tailors (Darzi) can access training, toolkit incentive and credit support after CSC registration and verification.",
+    "status": "18 notified trades • three-tier verification",
+    "updated": "Checked 25 December 2026",
+    "overview": "PM Vishwakarma supports traditional artisans and craftspeople working with hands and tools in 18 notified family-based trades. Tailor (Darzi) is one of the recognised trades. Eligible beneficiaries may receive skill training, a toolkit incentive up to ₹15,000 and collateral-free credit support under scheme rules. The toolkit incentive is not a guaranteed cash payment or a promise that every tailor will receive a free sewing machine of a specific model.",
+    "elig": [
+      "The applicant must be at least 18 years old and engaged in one of the 18 notified trades on a self-employment basis in the unorganised sector.",
+      "Only one member of a family (husband, wife and unmarried children) can register under the scheme.",
+      "Government employees and their family members are excluded; previous similar government credit-scheme loans within the specified period may affect eligibility.",
+      "The applicant's trade and work are verified through a three-tier process."
+    ],
+    "steps": [
+      "Visit an authorised Common Service Centre (CSC); the official scheme states that registration is submitted through CSCs.",
+      "Select the correct trade (Tailor / Darzi if that is the actual occupation) and complete Aadhaar-based authentication.",
+      "Provide family, address and trade details and submit the registration for Gram Panchayat / Urban Local Body verification.",
+      "Wait for District Implementation Committee vetting and Screening Committee approval.",
+      "Complete the prescribed skill training and use the toolkit incentive through the official approved route.",
+      "Apply separately for credit support through the participating lender if the business requires a loan."
+    ],
+    "docs": [
+      "Aadhaar and mobile-linked authentication",
+      "Ration card / family details",
+      "Bank account details",
+      "Proof or declaration of the traditional trade and work",
+      "Additional identity, residence or verification records requested by CSC / local authority"
+    ],
+    "notes": [
+      "The scheme includes Tailor as a notified trade, but the applicant must pass the official verification process.",
+      "The toolkit incentive is up to ₹15,000 under scheme rules; it is not an unconditional sewing-machine distribution to every woman or household.",
+      "There is no verified universal Central Government 'free sewing machine' application for all women. Use PM Vishwakarma only if the applicant genuinely qualifies as a traditional tailor."
+    ],
+    "links": [
+      [
+        "PM Vishwakarma – Official Portal",
+        "https://pmvishwakarma.gov.in/",
+        "Registration, training and beneficiary services"
+      ],
+      [
+        "PIB – PM Vishwakarma Eligibility and Trades",
+        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159998&lang=1&reg=20",
+        "Official trade list and CSC verification"
+      ],
+      [
+        "Common Service Centre",
+        "https://register.csc.gov.in/",
+        "Locate authorised CSC registration support"
+      ]
+    ]
+  },
+  "pmegp-scheme-guide": {
+    "id": "pmegp-scheme-guide",
+    "icon": "🏭",
+    "type": "Government of India • Enterprise subsidy-linked loan",
+    "title": "PMEGP 2026 – Start a New Micro Enterprise with Bank Finance",
+    "desc": "A bank-financed self-employment programme with margin-money subsidy; project limits and subsidy vary by sector, location and beneficiary category.",
+    "status": "New project only • bank appraisal and EDP conditions apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Prime Minister's Employment Generation Programme (PMEGP), implemented through KVIC and State / District agencies, supports eligible new micro-enterprises through bank finance and margin-money subsidy. The current guidelines set a maximum eligible project cost of ₹50 lakh for manufacturing and ₹20 lakh for business / service projects. Subsidy rates differ by rural / urban location and applicant category; the subsidy is not paid as free cash to the applicant at the time of application and is adjusted under the scheme's lock-in / verification process.",
+    "elig": [
+      "An individual applicant must be above 18 years of age.",
+      "For projects above the prescribed cost thresholds, the applicant must meet the minimum education requirement in the guidelines (commonly Class VIII for manufacturing above ₹10 lakh or service above ₹5 lakh).",
+      "The project must be a new eligible unit; existing units and duplicate subsidy claims are subject to exclusions.",
+      "Special-category applicants may receive a higher subsidy rate if they provide the required certificate."
+    ],
+    "steps": [
+      "Read the current PMEGP guidelines and confirm that the proposed activity is permitted.",
+      "Prepare a project report showing machinery, working capital, employment and project cost.",
+      "Apply through the official PMEGP e-Portal under the correct agency and applicant category.",
+      "Complete portal verification and upload education / category and project documents.",
+      "After the application is forwarded, attend the required entrepreneurship development programme and complete bank appraisal.",
+      "Start the unit only after bank sanction; follow the approved project and verification process for margin-money adjustment."
+    ],
+    "docs": [
+      "Aadhaar / identity and address proof",
+      "Passport-size photograph",
+      "Project report and quotations",
+      "Educational qualification certificate where applicable",
+      "Caste / special-category certificate if claiming a special rate",
+      "Rural-area certificate or location evidence, where required",
+      "Bank and business-related documents requested by the lending institution"
+    ],
+    "notes": [
+      "The maximum eligible project cost is ₹50 lakh for manufacturing and ₹20 lakh for service / business as set out in the guidelines.",
+      "Subsidy percentages depend on applicant category and rural / urban location; check the current table before quoting a rate.",
+      "The bank provides the loan and assesses viability. PMEGP subsidy is not an upfront cash grant and remains subject to lock-in and verification."
+    ],
+    "links": [
+      [
+        "PMEGP – Official KVIC Portal",
+        "https://www.kviconline.gov.in/pmegpeportal/",
+        "Online application and status"
+      ],
+      [
+        "PMEGP – Revised Scheme Guidelines",
+        "https://kviconline.gov.in/pmegpeportal/dashboard/notification/Revised_PMEGP_Scheme_Guidelines_07122023_compressed.pdf",
+        "Official project limits and conditions"
+      ],
+      [
+        "Khadi and Village Industries Commission",
+        "https://www.kvic.gov.in/",
+        "Programme and agency information"
+      ]
+    ]
+  },
+  "hdfc-parivartan-ecss-2026": {
+    "id": "hdfc-parivartan-ecss-2026",
+    "icon": "📚",
+    "type": "HDFC Bank • CSR scholarship",
+    "title": "HDFC Bank Parivartan ECSS Scholarship 2026–27",
+    "desc": "A non-government education-support programme for eligible students; the 2026–27 application period has ended.",
+    "status": "2026–27 applications closed • check provider for next cycle",
+    "updated": "Checked 25 December 2026",
+    "overview": "HDFC Bank Parivartan's Educational Crisis Scholarship Support (ECSS) is a corporate social responsibility programme, not a Government of India scholarship. It has supported students in school, diploma / ITI / polytechnic, undergraduate and postgraduate study categories, subject to academic performance, family income and the programme's crisis / financial-need criteria. The 2026–27 cycle's public listing shows the application period ended in December 2026; students should check the official programme page for any extension or next cycle.",
+    "elig": [
+      "Eligibility differs by school, diploma / ITI, undergraduate and postgraduate track.",
+      "Published criteria include Indian nationality, minimum academic performance and family-income ceilings; track-specific conditions and priority categories apply.",
+      "The applicant must be currently enrolled in a recognised institution and meet the provider's financial-need rules."
+    ],
+    "steps": [
+      "Open the official HDFC Parivartan ECSS programme site and check the 2026–27 status banner.",
+      "If an application was already submitted, sign in to the provider's application partner and track the submitted case.",
+      "For the next cycle, read the category-specific criteria and date range before preparing the form.",
+      "Upload current marksheet, admission / fee proof, income certificate and other documents requested by the programme.",
+      "Do not submit a new application through an old or expired link."
+    ],
+    "docs": [
+      "Student identity and current admission proof",
+      "Latest qualifying marksheet (the year requested by the cycle)",
+      "Family income proof",
+      "Fee receipt / institutional confirmation",
+      "Bank account details and supporting documents required by the relevant category"
+    ],
+    "notes": [
+      "The programme is funded by HDFC Bank as CSR support; it is not a government scholarship.",
+      "The 2026–27 cycle is closed as of this review. Do not advertise the link as an active open application.",
+      "The scholarship amount varies by course category; the maximum headline amount is not available to every student."
+    ],
+    "links": [
+      [
+        "HDFC Parivartan ECSS – Official Programme",
+        "https://www.parivartanecss.com/",
+        "Provider information and application status"
+      ],
+      [
+        "HDFC Bank – CSR",
+        "https://www.hdfcbank.com/personal/about-us/corporate-social-responsibility",
+        "Official CSR programme background"
+      ]
+    ]
+  },
+  "rani-lakshmi-bai-scooty-up": {
+    "id": "rani-lakshmi-bai-scooty-up",
+    "icon": "🛵",
+    "type": "Uttar Pradesh • Girls' higher education",
+    "title": "Rani Lakshmi Bai Scooty Scheme – Uttar Pradesh",
+    "desc": "The 2026–27 State Budget and Government announcements refer to a scooty support initiative for meritorious female students; a universal public application form was not verified.",
+    "status": "Scheme announcement / implementation criteria to be confirmed",
+    "updated": "Checked 25 December 2026",
+    "overview": "Uttar Pradesh's 2026–27 budget and official announcements refer to the Rani Lakshmi Bai Scooty initiative for meritorious female students in higher education. However, a complete statewide public application form, final selection criteria and institution-wise process were not verified on a dedicated beneficiary portal at the time of this review. Students should follow their university / college circulars and the Higher Education Department's official notices rather than submit details to third-party 'scooty registration' websites.",
+    "elig": [
+      "The announced target group is meritorious female students in higher education; the final course, year, income, marks and domicile criteria must be taken from the implementation order.",
+      "Selection may be linked to recognised higher-education institutions and approved State targets.",
+      "No applicant should assume that every girl student or every 10th / 12th pass student automatically qualifies."
+    ],
+    "steps": [
+      "Check the Uttar Pradesh Budget 2026–27 and current Higher Education Department notices.",
+      "Ask the university / college nodal officer whether the scheme's implementation circular and student list process have been received.",
+      "Prepare marksheets, enrolment, domicile and identity records only in the format required by the official notice.",
+      "Apply only through the portal or institution named by the Government of Uttar Pradesh once the process is announced.",
+      "Keep the institutional acknowledgement and verify the final beneficiary list through the department."
+    ],
+    "docs": [
+      "Current higher-education enrolment / bonafide certificate",
+      "Latest qualifying marksheets",
+      "Uttar Pradesh residence proof if required",
+      "Aadhaar / identity details",
+      "Income or category documents only if the final scheme rules ask for them"
+    ],
+    "notes": [
+      "A budget allocation or launch announcement does not automatically mean an online application window is open.",
+      "No universal direct application link was verified; avoid forms that demand money or promise a scooter without a Government order.",
+      "The final official GR / department notice takes precedence over news reports or social media posts."
+    ],
+    "links": [
+      [
+        "Government of Uttar Pradesh",
+        "https://up.gov.in/",
+        "Official Government announcements"
+      ],
+      [
+        "UP Higher Education Department",
+        "https://highereducation.up.gov.in/",
+        "University / student scheme notices"
+      ],
+      [
+        "Uttar Pradesh Budget 2026–27",
+        "https://budget.up.nic.in/",
+        "Budget announcement and scheme allocation"
+      ]
+    ]
+  },
+  "delhi-lakshmi-yojana": {
+    "id": "delhi-lakshmi-yojana",
+    "icon": "🌸",
+    "type": "Delhi • Women's monthly assistance",
+    "title": "Delhi Lakshmi Yojana – ₹2,500 Monthly Assistance",
+    "desc": "Eligible Delhi women aged 21–60 may apply through the official portal; residency, income, voter, electricity and exclusion conditions are strict.",
+    "status": "Delhi portal live • verification and approval required",
+    "updated": "Checked 25 December 2026",
+    "overview": "Delhi Lakshmi Yojana is a scheme of the Government of NCT of Delhi providing a monthly financial benefit of ₹2,500 to eligible women residents aged 21–60. The applicant must be the eldest eligible woman in the family, the annual family income must not exceed ₹2.5 lakh and several other conditions apply. The official portal provides application and tracking functions. The scheme is for Delhi residents and is not the same as Madhya Pradesh Ladli Behna or Chhattisgarh Mahtari Vandan.",
+    "elig": [
+      "The applicant must be female, aged 21–60 at the time of application and the eldest eligible woman in the household.",
+      "Annual family income must not exceed ₹2.5 lakh.",
+      "The applicant, her husband or either parent must have been a Delhi resident for at least 10 years; the applicant must be a registered Delhi voter.",
+      "Family electricity consumption during the previous 12 months must not exceed 2,400 units.",
+      "The applicant must not be receiving a government pension, be an income-tax payer / GST filer, be a government servant or hold a disqualifying public office."
+    ],
+    "steps": [
+      "Open the official Delhi Lakshmi Yojana portal and select Apply.",
+      "Complete the portal's eligibility questions and Aadhaar / identity verification.",
+      "Enter family-member details, residence information and applicant bank details carefully.",
+      "Upload the required documents, including the Delhi residence, voter and age proofs requested by the live portal.",
+      "Submit the application and save the acknowledgement / registration ID.",
+      "Use Track Application on the official portal to follow verification and approval."
+    ],
+    "docs": [
+      "Aadhaar card and Delhi voter ID",
+      "Proof of at least 10-year Delhi residence as accepted by the portal",
+      "Age proof",
+      "Family income proof",
+      "Applicant bank account details",
+      "Recent photograph and any MP / MLA endorsement or other document required by the live portal"
+    ],
+    "notes": [
+      "The advertised benefit is ₹2,500 per month after eligibility verification and approval; submission alone does not trigger payment.",
+      "The eligibility test includes Delhi residence for 10 years, Delhi voter registration and electricity consumption; do not omit these requirements.",
+      "Do not confuse this with other States' Ladli Behna / Mahatari Vandan schemes."
+    ],
+    "links": [
+      [
+        "Delhi Lakshmi Yojana – Official Portal",
+        "https://dly.delhi.gov.in/",
+        "Apply, eligibility and application tracking"
+      ],
+      [
+        "Department of Women & Child Development, Delhi",
+        "https://wcd.delhi.gov.in/",
+        "Official department notices"
+      ],
+      [
+        "Delhi Government",
+        "https://delhi.gov.in/",
+        "Government information"
+      ]
+    ]
+  },
+  "subhadra-odisha-yojana": {
+    "id": "subhadra-odisha-yojana",
+    "icon": "🌺",
+    "type": "Odisha • Women's empowerment",
+    "title": "Subhadra Yojana – Odisha Women's Financial Assistance",
+    "desc": "Eligible Odisha women aged 21–60 may receive ₹50,000 over five years through Aadhaar-seeded DBT, subject to exclusion rules.",
+    "status": "Odisha residents only • beneficiary eligibility check",
+    "updated": "Checked 25 December 2026",
+    "overview": "SUBHADRA is the flagship women's empowerment scheme of the Government of Odisha. The official Women and Child Development Department describes total financial assistance of ₹50,000 over five years, paid as ₹10,000 per year in two instalments of ₹5,000. Benefits are transferred to an Aadhaar-seeded, DBT-enabled bank account. The scheme is limited to eligible women in Odisha and includes household and income exclusions.",
+    "elig": [
+      "The applicant must be a resident of Odisha and fall within the notified age group of 21 to 60 years.",
+      "The applicant must meet the scheme's ration-card / household-income route and other category conditions.",
+      "Government employees, income-tax payers, certain pension beneficiaries and other notified excluded categories may be ineligible.",
+      "Aadhaar-seeded bank account and DBT readiness are required."
+    ],
+    "steps": [
+      "Open the official Subhadra portal and read the latest guideline / FAQ.",
+      "Check age, residence, ration-card or income eligibility and the exclusion list.",
+      "Complete the official application through the currently authorised online / offline channel shown by the Government.",
+      "Ensure Aadhaar, bank account and personal details match and the bank account is DBT enabled.",
+      "Submit the form and keep the acknowledgement number.",
+      "Use the portal to check beneficiary and instalment status or file a grievance."
+    ],
+    "docs": [
+      "Aadhaar card",
+      "Odisha residence and ration-card / household income details",
+      "Aadhaar-seeded DBT-enabled bank account",
+      "Mobile number and other identity information requested in the live form"
+    ],
+    "notes": [
+      "The official State department describes ₹10,000 annual assistance in two instalments, totalling ₹50,000 over five years.",
+      "Eligibility and exclusion conditions must be checked; the benefit is not open to all women across India.",
+      "Do not use a non-Odisha or private application portal."
+    ],
+    "links": [
+      [
+        "SUBHADRA – Official Application Portal",
+        "https://subhadra.odisha.gov.in/",
+        "Application and beneficiary services"
+      ],
+      [
+        "Odisha WCD – SUBHADRA Scheme",
+        "https://wcd.odisha.gov.in/node/184943",
+        "Official benefit and eligibility details"
+      ],
+      [
+        "Government of Odisha",
+        "https://odisha.gov.in/",
+        "State notices"
+      ]
+    ]
+  },
+  "aai-maharashtra-tourism-policy": {
+    "id": "aai-maharashtra-tourism-policy",
+    "icon": "🏨",
+    "type": "Maharashtra • Women-led tourism enterprises",
+    "title": "AAI Tourism Policy – Interest Reimbursement for Women Entrepreneurs",
+    "desc": "Eligible Maharashtra women-led tourism businesses can seek reimbursement of bank-loan interest up to the prescribed cap; this is not an upfront grant.",
+    "status": "Tourism business registration and eligibility certificate required",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra's 'AAI' women-focused tourism policy supports women entrepreneurs operating eligible tourism businesses in the State. Under the published guidelines, an eligible woman entrepreneur may obtain a bank loan up to ₹15 lakh for a qualifying tourism business and claim reimbursement of the interest, subject to a cap of 12%, seven years or ₹4.5 lakh, whichever limit is reached first. The business must be registered with the Directorate of Tourism and meet women-ownership / staffing conditions. The assistance is interest reimbursement after a bank loan, not a ₹15 lakh grant.",
+    "elig": [
+      "The applicant must be a resident of Maharashtra and the tourism business must be in Maharashtra.",
+      "The business must be owned and operated by women and meet the prescribed women-management / employee conditions.",
+      "The tourism project must be registered with the Directorate of Tourism and hold the applicable permits / licences.",
+      "The loan must be taken from an authorised bank and the applicant must comply with repayment conditions."
+    ],
+    "steps": [
+      "Read the official AAI Policy guidelines and list of eligible tourism activities.",
+      "Register the tourism business with the Directorate of Tourism and obtain the required eligibility / Letter of Intent.",
+      "Prepare the prescribed AAI application and submit it to the Deputy Director of Tourism at the relevant regional office, including Nagpur / Amravati where applicable.",
+      "Obtain bank sanction for the eligible business loan after the department's eligibility process.",
+      "Repay the loan regularly and maintain bank interest statements and project-operation evidence.",
+      "Submit the reimbursement claim in the prescribed format with the supporting documents and fee receipt."
+    ],
+    "docs": [
+      "Aadhaar / identity and Maharashtra residence proof",
+      "Business registration / Shops and Establishments record",
+      "Notarised affidavit showing woman ownership / operation",
+      "PAN and bank sanction / loan account documents",
+      "Cancelled cheque and Aadhaar-linked bank details",
+      "Project concept (about 500 words), business photograph and required licences",
+      "GST / FSSAI / NIDHI registration where applicable",
+      "₹50 GRAS fee receipt if required by the current guidelines"
+    ],
+    "notes": [
+      "The maximum bank loan of ₹15 lakh is a financing limit, not the amount paid as a subsidy.",
+      "Interest reimbursement is limited by the lowest of the prescribed 12% cap, seven-year period and ₹4.5 lakh cap, subject to the current policy.",
+      "The published application route uses Directorate of Tourism regional offices; check the current AAI portal before relying on an old PDF."
+    ],
+    "links": [
+      [
+        "Maharashtra Tourism – AAI Policy Guidelines",
+        "https://www.maharashtratourism.gov.in/wp-content/uploads/2024/11/Improved-Guidelines-for-AAI-Policy-English.pdf",
+        "Official eligibility, process and documents"
+      ],
+      [
+        "AAI Policy Portal",
+        "https://aai-portal.maharashtratourism.gov.in/",
+        "Application / policy information"
+      ],
+      [
+        "Directorate of Tourism, Maharashtra",
+        "https://www.maharashtratourism.gov.in/",
+        "Regional offices and notices"
+      ]
+    ]
+  },
+  "mybharat-buldhana-youth-volunteer": {
+    "id": "mybharat-buldhana-youth-volunteer",
+    "icon": "🙋",
+    "type": "Maharashtra • Youth volunteer opportunity",
+    "title": "MY Bharat ₹5,000 Monthly Volunteer Opportunity – Buldhana Notice",
+    "desc": "The ₹5,000 claim related to a specific Buldhana volunteer opportunity, not a general benefit for every 10th-pass student; that listed deadline has expired.",
+    "status": "Buldhana opportunity closed 7 October 2026 • check new district notices",
+    "updated": "Checked 25 December 2026",
+    "overview": "The supplied '10th marksheet = ₹5,000 every month' headline is misleading. The verified MY Bharat opportunity was a district / block-level volunteer engagement in Buldhana, Maharashtra, with a monthly stipend of ₹5,000 for a two-year volunteering assignment. The listing required candidates to meet age, education and selection conditions and showed an application deadline of 7 October 2026. It was not an automatic scholarship, unemployment allowance or permanent government job for every Class 10 pass student.",
+    "elig": [
+      "The referenced opportunity was limited to the district / block allocation specified in the MY Bharat listing.",
+      "The notice required at least Class 10 qualification and an age range of 18–29 years as on the date stated in that notice.",
+      "Candidates had to submit an application and be selected for the volunteer position; the stipend was linked to that engagement."
+    ],
+    "steps": [
+      "Open MY Bharat and search for the current volunteer / National Youth Corps opportunities by State and district.",
+      "Read the particular notice carefully for district, block, age reference date, educational qualification, role and closing date.",
+      "Do not apply using the expired Buldhana 7 October 2026 notice.",
+      "For a new opportunity, create / update the MY Bharat youth profile and submit the relevant event application through the official portal.",
+      "Keep the confirmation and follow the selection / joining instructions from the district authority."
+    ],
+    "docs": [
+      "Class 10 marksheet or other qualification proof specified by the notice",
+      "Age proof",
+      "Maharashtra / district residence details if required",
+      "Identity, mobile and bank details as requested for the selected opportunity",
+      "Any volunteer profile / declaration specified in the MY Bharat event"
+    ],
+    "notes": [
+      "The ₹5,000 monthly amount referred to a particular volunteer engagement; it is not a guaranteed payment for holding a 10th marksheet.",
+      "The Buldhana listing deadline was 7 October 2026 and is past as at 25 December 2026.",
+      "A volunteer engagement is not the same as permanent government employment or a universal monthly allowance."
+    ],
+    "links": [
+      [
+        "MY Bharat – Official Portal",
+        "https://mybharat.gov.in/",
+        "Search current youth and volunteer opportunities"
+      ],
+      [
+        "MY Bharat – National Youth Corps / Volunteer Opportunities",
+        "https://mybharat.gov.in/vo",
+        "Official opportunity listings and registration"
+      ]
+    ]
+  },
+  "maharashtra-tar-kumpan-check": {
+    "id": "maharashtra-tar-kumpan-check",
+    "icon": "🚧",
+    "type": "Maharashtra • Farm fencing information",
+    "title": "Tar Kumpan Yojana – Check Whether a Fencing Subsidy Is Actually Open",
+    "desc": "The supplied article points to a general MahaDBT login; a universal statewide 2026 Tar Kumpan grant and fixed subsidy rate were not verified.",
+    "status": "No blanket statewide Tar Kumpan application confirmed",
+    "updated": "Checked 25 December 2026",
+    "overview": "A number of private articles describe a 'Tar Kumpan Yojana' with a fixed subsidy for barbed-wire fencing. The supplied page, however, routes users to a general MahaDBT farmer login and does not establish a standalone statewide scheme, a universal subsidy percentage or a currently open application. A farmer should check the exact fencing component in the official MahaDBT Farmer portal and district agriculture / forest / social-welfare notices before applying.",
+    "elig": [
+      "Eligibility depends on the exact official component and its target group, such as a notified crop-protection, tribal-area, forest-edge or other district scheme.",
+      "Land ownership / possession, location, category and prior-benefit conditions may apply.",
+      "Only the official scheme's beneficiary category and component rules determine whether fencing is supported."
+    ],
+    "steps": [
+      "Open the official MahaDBT Farmer portal and search the current scheme list for fencing / farm protection components.",
+      "Check the Maharashtra Agriculture Department and district notices for any separate tar-fencing GR or target.",
+      "Read the component's cost ceiling, applicant contribution, approved specifications and pre-sanction requirements.",
+      "Apply through the official portal only if the component is currently listed and available for the applicant's district and category.",
+      "Wait for sanction / inspection before purchasing fencing material or beginning installation."
+    ],
+    "docs": [
+      "Farmer ID / Aadhaar details",
+      "7/12 and 8A or accepted land record",
+      "Village / parcel details and land map if requested",
+      "Caste / category certificate where the component requires it",
+      "Bank details and any quotation / site photographs requested in the notice"
+    ],
+    "notes": [
+      "Do not advertise a fixed 50% or other subsidy as available statewide unless a current official GR or MahaDBT component specifies it.",
+      "The page supplied for this item points to a portal login and does not prove that a separate 'Tar Kumpan 2026' scheme is open.",
+      "Farm machinery subsidy is a separate scheme; do not transfer its percentage to a fencing application."
+    ],
+    "links": [
+      [
+        "MahaDBT Farmer Portal",
+        "https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin",
+        "Official component search and application"
+      ],
+      [
+        "Maharashtra Agriculture Department",
+        "https://krishi.maharashtra.gov.in/",
+        "State agriculture scheme notices"
+      ],
+      [
+        "Maharashtra Government GR Portal",
+        "https://gr.maharashtra.gov.in/",
+        "Verify any claimed fencing GR"
+      ]
+    ]
+  },
+  "farmer-schemes-finder": {
+    "id": "farmer-schemes-finder",
+    "icon": "🌾",
+    "type": "India & Maharashtra • Farmer scheme directory",
+    "title": "Farmers' Scheme Finder – Central and Maharashtra Benefits",
+    "desc": "Find the correct farmer programme by need: income support, crop insurance, farm machinery, livestock, credit or infrastructure.",
+    "status": "Scheme and application windows vary by season, district and category",
+    "updated": "Checked 25 December 2026",
+    "overview": "There is no single 'farmers scheme' application that provides every subsidy. Farmers should first identify the support need and then use the relevant official department portal. PM-KISAN is income support for eligible landholding farmer families; PMFBY is crop insurance for notified crops and areas; MahaDBT Farmer lists selected machinery and State component benefits; AIF supports eligible bank-financed infrastructure projects; and Animal Husbandry Department schemes have separate livestock units and target conditions.",
+    "elig": [
+      "PM-KISAN has a landholding farmer-family definition and notified exclusions.",
+      "PMFBY is available only for notified crops / areas and within the crop-season enrolment dates.",
+      "MahaDBT component eligibility varies by equipment, beneficiary category, district and prior assistance.",
+      "AIF is for eligible bank-financed agriculture infrastructure projects; livestock schemes follow the Animal Husbandry Department's unit rules."
+    ],
+    "steps": [
+      "Define the support required: income support, crop loss protection, tractor / implement, livestock, irrigation or post-harvest infrastructure.",
+      "Check the farmer identity and land records used by the official portal (Farmer ID / AgriStack, 7/12, 8A, as applicable).",
+      "Open the scheme-specific government portal and confirm the active year, season, district and beneficiary category.",
+      "Read the subsidy / loan amount, own contribution, selection method and pre-sanction conditions before spending money.",
+      "Submit the scheme-specific application, save the acknowledgement and track scrutiny / payment status."
+    ],
+    "docs": [
+      "Aadhaar and mobile authentication",
+      "Farmer ID / AgriStack details, where required",
+      "7/12, 8A and landholding / cultivation evidence",
+      "Bank account details for DBT / loan application",
+      "Caste / category certificate, if the scheme has category-specific benefits",
+      "Crop, livestock or project-specific records"
+    ],
+    "notes": [
+      "A farmer may not qualify for all schemes; each scheme has separate landholding, crop, location, income and category rules.",
+      "A portal listing does not guarantee the application window is open. Check the live notice before applying.",
+      "Do not trust a private 'all farmer scheme' form that promises an amount without naming the Government Resolution and component."
+    ],
+    "links": [
+      [
+        "MahaDBT Farmer Portal",
+        "https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin",
+        "Maharashtra farmer components"
+      ],
+      [
+        "PM-KISAN",
+        "https://pmkisan.gov.in/",
+        "Central income-support scheme"
+      ],
+      [
+        "PM Fasal Bima Yojana",
+        "https://pmfby.gov.in/",
+        "Crop insurance"
+      ],
+      [
+        "Agriculture Infrastructure Fund",
+        "https://agriinfra.dac.gov.in/",
+        "Post-harvest / community infrastructure"
+      ],
+      [
+        "Maharashtra Animal Husbandry Department",
+        "https://dahd.maharashtra.gov.in/",
+        "Livestock schemes"
+      ]
+    ]
+  },
+  "pm-vidyalaxmi-education-loan": {
+    "id": "pm-vidyalaxmi-education-loan",
+    "icon": "🎓",
+    "type": "Government of India • Higher education finance",
+    "title": "PM Vidyalaxmi Scheme – Education Loan and Interest Support",
+    "desc": "A collateral-free, guarantor-free education-loan framework for eligible students admitted to listed quality institutions; it is not a direct scholarship.",
+    "status": "Institution and family-income conditions apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "PM Vidyalaxmi is a Central Government education-finance scheme that provides access to collateral-free, guarantor-free education loans for eligible students admitted to Quality Higher Education Institutions (QHEIs). It also provides interest-subvention support for eligible students within prescribed family-income bands. The scheme does not mean that every student receives a free education grant: the loan remains repayable, and interest support is subject to income, institution and course conditions.",
+    "elig": [
+      "The student must be admitted to a QHEI covered by the current official list and scheme guidelines.",
+      "The loan application must meet the portal and bank requirements; management-quota admissions are excluded under the published scheme conditions.",
+      "Interest-subvention benefits have separate family-income ceilings and beneficiary limits; the 3% support route is not universal.",
+      "Full interest support under other Central education-interest schemes has its own income and course criteria."
+    ],
+    "steps": [
+      "Check whether the institution appears in the official QHEI list for the relevant academic year.",
+      "Open PM Vidya Lakshmi and register the student profile.",
+      "Select the education-loan application route and enter course, institution, fee and family details.",
+      "Upload admission letter, fee schedule, marksheets and income documents.",
+      "Submit the application to the chosen bank and complete its credit / documentation process.",
+      "Apply for interest-support only if the student meets the separate scheme conditions and the portal prompts the claim."
+    ],
+    "docs": [
+      "Aadhaar / identity and address proof",
+      "Class X / XII and higher-education marksheets",
+      "Admission letter / bonafide certificate",
+      "Institution fee schedule and cost-of-study details",
+      "Family income certificate / accepted proof",
+      "Photograph and bank details as requested by the bank / portal"
+    ],
+    "notes": [
+      "The loan is repayable; collateral-free and guarantor-free terms do not mean that the principal amount is waived.",
+      "The interest-subvention route has an annual income limit and annual beneficiary cap; confirm the current FAQ and notification.",
+      "Only listed QHEIs and eligible course / applicant combinations qualify."
+    ],
+    "links": [
+      [
+        "PM Vidya Lakshmi – Official Portal",
+        "https://pmvidyalaxmi.co.in/",
+        "Education-loan application and tracking"
+      ],
+      [
+        "Department of Higher Education",
+        "https://www.education.gov.in/",
+        "Official scheme guideline and QHEI information"
+      ],
+      [
+        "PM Vidya Lakshmi – FAQ / Guidelines",
+        "https://pmvidyalaxmi.co.in/StudentLogin.aspx",
+        "Student login and application"
+      ]
+    ]
+  },
+  "bocw-household-kit-maharashtra": {
+    "id": "bocw-household-kit-maharashtra",
+    "icon": "🧰",
+    "type": "Maharashtra • Registered construction workers",
+    "title": "MahaBOCW Household Item Kit – Appointment and Distribution",
+    "desc": "Registered construction workers can check the Board's household-item kit appointment facility; availability and slot rules depend on the Board.",
+    "status": "Worker registration number and appointment availability required",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Maharashtra Building and Other Construction Workers Welfare Board provides a dedicated Household Item Kit Distribution appointment page. The page asks for a BOCW Worker Registration Number and provides options for a new appointment or printing an existing appointment. This is an appointment / distribution service, not an unrestricted free-kitchen-set entitlement for every resident. The worker's registration status, kit availability, location and current Board instructions control access.",
+    "elig": [
+      "The applicant must have a valid Maharashtra BOCW worker registration number.",
+      "The applicant must fall within the Board's current eligibility and distribution instructions for the household item kit.",
+      "Appointment slots and distribution locations may be limited and may be subject to verification."
+    ],
+    "steps": [
+      "Open the official Household Item Kit Distribution appointment page.",
+      "Enter the BOCW Worker Registration Number exactly as shown on the worker card.",
+      "Choose the new appointment or print-old-appointment option displayed by the portal.",
+      "Select the available distribution location / slot if the system offers it.",
+      "Save the appointment confirmation and bring the worker registration proof and identity documents on the appointment date.",
+      "Follow the current Board instructions if the portal reports no slot or ineligible registration."
+    ],
+    "docs": [
+      "Maharashtra BOCW Worker Registration Number / card",
+      "Aadhaar or accepted identity proof",
+      "Registered mobile number if requested",
+      "Appointment confirmation / reference"
+    ],
+    "notes": [
+      "The portal is an appointment service for eligible registered construction workers; it is not a public open application for free utensils.",
+      "Do not pay an agent to secure a slot or promise a kit.",
+      "Check the Board's notice for current distribution coverage and any one-time restrictions."
+    ],
+    "links": [
+      [
+        "MBOCWWB – Household Item Kit Appointment",
+        "https://hikit.mahabocw.in/appointment",
+        "Official appointment and old receipt printing"
+      ],
+      [
+        "MBOCWWB – Official Board",
+        "https://mahabocw.in/",
+        "Worker registration and welfare schemes"
+      ],
+      [
+        "IWBMS – Worker Services",
+        "https://iwbms.mahabocw.in/",
+        "Worker registration / renewal"
+      ]
+    ]
+  },
+  "bihar-mukhyamantri-udyami": {
+    "id": "bihar-mukhyamantri-udyami",
+    "icon": "🏭",
+    "type": "Bihar • Entrepreneurship",
+    "title": "Bihar Mukhyamantri Udyami Yojana – Enterprise Support",
+    "desc": "Selected Bihar entrepreneurs may receive up to ₹10 lakh project support, structured as subsidy and loan; the FY 2025–26 application window has closed.",
+    "status": "FY 2025–26 applications closed • selection / scrutiny notices continue",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Bihar Mukhyamantri Udyami Yojana (including category-specific variants) supports eligible entrepreneurs establishing new enterprises. The official Bihar MSME SETU page describes support up to ₹10 lakh per selected enterprise, including a 50% subsidy up to ₹5 lakh and the remaining support as a loan under the applicable scheme variant. Selection is through computerised randomisation and scrutiny, followed by training and instalment-based disbursement. The FY 2025–26 application window opened in February 2026 and closed on 23 March 2026; later portal notices concern selection and document scrutiny, not a fresh open intake.",
+    "elig": [
+      "The applicant must satisfy Bihar residence, age, qualification, category and enterprise conditions in the specific scheme guideline.",
+      "The proposed unit must be a new eligible enterprise in an approved business / industry activity.",
+      "Selection is subject to the published category / district process, randomisation and document scrutiny.",
+      "Different variants (Chief Minister Youth Entrepreneur / Women / SC-ST / EBC etc.) have different rules."
+    ],
+    "steps": [
+      "Open the Bihar Udyami portal and read the guideline for the exact category / scheme variant.",
+      "Check the latest notice to see whether a new financial-year application window has been announced.",
+      "If already applied for FY 2025–26, check provisional / final selection and document-scrutiny notices.",
+      "Upload any pending documents by the date stated in the official portal and attend training if selected.",
+      "Follow the fund-disbursement and project-utilisation conditions; submit utilisation evidence when required."
+    ],
+    "docs": [
+      "Bihar residence certificate",
+      "Aadhaar / identity and age proof",
+      "Educational qualification certificate as required by the variant",
+      "Caste / category certificate where applicable",
+      "Bank account details",
+      "Business / project proposal and any additional records in the official guideline"
+    ],
+    "notes": [
+      "The FY 2025–26 application window closed on 23 March 2026; the portal showed selection and document-upload notices during June / October 2026.",
+      "The ₹10 lakh figure is project support with subsidy and loan components, not an unconditional ₹10 lakh cash grant.",
+      "Do not advertise the page as a current new application until Bihar publishes a new financial-year notice."
+    ],
+    "links": [
+      [
+        "Bihar MSME SETU – Mukhyamantri Udyami Yojana",
+        "https://msmesetu.bihar.gov.in/schemes/mmuy",
+        "Official scheme, guidelines and selection notices"
+      ],
+      [
+        "Bihar Udyami Portal",
+        "https://udyami.bihar.gov.in/",
+        "Application and beneficiary status"
+      ],
+      [
+        "Industries Department, Bihar",
+        "https://state.bihar.gov.in/industries/",
+        "Department notices"
+      ]
+    ]
+  },
+  "bihar-self-help-allowance": {
+    "id": "bihar-self-help-allowance",
+    "icon": "🧑‍💼",
+    "type": "Bihar • Unemployment assistance / youth",
+    "title": "Bihar Mukhyamantri Nishchay Swayam Sahayata Bhatta",
+    "desc": "A conditional ₹1,000 per month allowance for eligible unemployed 20–25-year-olds who have passed Class 12 and are not studying; check current extension status.",
+    "status": "Bihar residence and training conditions • 2026–27 extension to be confirmed",
+    "updated": "Checked 25 December 2026",
+    "overview": "Bihar's Mukhyamantri Nishchay Swayam Sahayata Bhatta Yojana was designed to support unemployed 20–25-year-old youth who have passed Intermediate (Class 12), are not pursuing higher education and are seeking work. The published scheme provides ₹1,000 per month for up to two years and links the beneficiary with skill / communication training. The official government material located for this review describes the scheme's extension through FY 2025–26; a new extension for FY 2026–27 should be confirmed before treating fresh applications as open.",
+    "elig": [
+      "The applicant must be a permanent resident of Bihar and fall within the age band 20–25 years.",
+      "The applicant must have passed Class 12 / Intermediate from a recognised institution and must not be studying further at the time of application.",
+      "The applicant must be unemployed and looking for work.",
+      "The beneficiary must complete the prescribed Kushal Yuva Programme / language, communication and basic-computer training conditions."
+    ],
+    "steps": [
+      "Open the official 7 Nishchay Youth Mission portal and check whether the current financial-year application window is open.",
+      "Read the latest Government resolution for the scheme's extension and the age / education reference date.",
+      "Register through the designated District Registration and Counselling Centre / online portal as instructed.",
+      "Upload residence, age, Class 12 and bank details and complete verification.",
+      "Attend the mandatory skill training and maintain the required attendance / compliance.",
+      "Track monthly allowance and scheme status on the official portal."
+    ],
+    "docs": [
+      "Bihar permanent residence certificate",
+      "Class 12 / Intermediate marksheet and certificate",
+      "Age and identity proof",
+      "Bank account details",
+      "Mobile number and other verification details",
+      "Training attendance / completion records as requested"
+    ],
+    "notes": [
+      "The amount described in the published scheme is ₹1,000 per month for up to two years, not ₹1,500.",
+      "The official extension located for this review runs through FY 2025–26; the 2026–27 continuation / fresh intake must be confirmed before claiming that applications are open.",
+      "This allowance is conditional and tied to unemployment, age, study status and mandatory skill training; it is not a guaranteed job."
+    ],
+    "links": [
+      [
+        "7 Nishchay Yuva Mission – Official Portal",
+        "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+        "Application, status and district process"
+      ],
+      [
+        "Bihar Gazette – Swayam Sahayata Bhatta",
+        "https://egazette.bihar.gov.in/GazettePrinting/GazettePublished/1581_2_2025.pdf",
+        "Official scheme continuation and eligibility"
+      ],
+      [
+        "Bihar Development Mission – Nishchay",
+        "https://bvm.bihar.gov.in/submission/nc/nishchay-1-aarthik-hal-yuvao-ko-bal/",
+        "Scheme description and assistance"
+      ]
+    ]
+  },
+  "up-cmyuva-entrepreneurship": {
+    "id": "up-cmyuva-entrepreneurship",
+    "icon": "🚀",
+    "type": "Uttar Pradesh • Youth entrepreneurship",
+    "title": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+    "desc": "Eligible UP residents aged 21–40 may seek an interest-subsidised business loan; Phase I support is up to ₹5 lakh, with separate Phase II rules.",
+    "status": "UP residents only • bank appraisal and project approval",
+    "updated": "Checked 25 December 2026",
+    "overview": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA) is an Uttar Pradesh entrepreneurship scheme for young people establishing small enterprises. The official UP MSME portal describes Phase I loans up to ₹5 lakh with a 100% interest subsidy for four years and Phase II loans of ₹10–20 lakh with a 50% interest subsidy for three years, subject to eligibility and scheme conditions. This is a loan / interest-support programme, not a cash grant. The two supplied 'Mukhyamantri Yuva Udyami' links refer to this same UP programme and are consolidated here.",
+    "elig": [
+      "The applicant must be a permanent resident of Uttar Pradesh and aged 21–40 years.",
+      "A minimum Class VIII qualification or a recognised training / diploma / degree route is specified in the scheme information.",
+      "The enterprise must be viable and fall within approved manufacturing, service or trade sectors.",
+      "Prior benefits under other loan-subsidy programmes may affect eligibility under the current scheme rules."
+    ],
+    "steps": [
+      "Open the official UP MSME 1-Connect scheme page and review Phase I / Phase II rules.",
+      "Create or sign in to the applicant profile on the Directorate of Industries UPMSME portal.",
+      "Prepare a business plan, cost estimate and the required training / qualification evidence.",
+      "Select Mukhyamantri Yuva Udyami Vikas Abhiyan and submit the online application.",
+      "Complete department verification and bank appraisal; the bank decides sanction and repayment conditions.",
+      "Track the application and comply with the interest-subsidy and project-use requirements."
+    ],
+    "docs": [
+      "Uttar Pradesh residence proof",
+      "Aadhaar / identity and age proof",
+      "Class VIII or recognised training / qualification certificate",
+      "Business / project report and cost estimates",
+      "Bank details and any existing-loan declarations",
+      "Caste / disability or other certificate if applicable"
+    ],
+    "notes": [
+      "Phase I is described as up to ₹5 lakh with 100% interest subsidy for four years; this does not mean that the loan principal is forgiven.",
+      "Phase II (₹10–20 lakh) has separate eligibility and 50% interest subsidy for three years.",
+      "'CM Yuva Udyami Yojana' in the supplied list is a duplicate reference to the same UP scheme, not another all-India programme."
+    ],
+    "links": [
+      [
+        "UP MSME 1-Connect – CM-YUVA",
+        "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+        "Official eligibility and loan phases"
+      ],
+      [
+        "Directorate of Industries – UPMSME Portal",
+        "https://www.diupmsme.upsdc.gov.in/",
+        "Application portal"
+      ],
+      [
+        "UP MSME 1-Connect – Scheme FAQs",
+        "https://msme1connect.up.gov.in/faq",
+        "Official loan and subsidy information"
+      ]
+    ]
+  },
+  "mahajyoti-free-tablet-training": {
+    "id": "mahajyoti-free-tablet-training",
+    "icon": "📱",
+    "type": "Maharashtra • OBC / VJNT / SBC students",
+    "title": "Mahajyoti JEE / NEET / MHT-CET Pre-Training – Free Tablet and SIM Support",
+    "desc": "Eligible Maharashtra OBC, VJNT and SBC non-creamy-layer students may be selected for 18-month entrance coaching with a free tablet and ₹500 monthly SIM recharge.",
+    "status": "Batch-wise advertisement and entrance-test selection",
+    "updated": "Checked 25 December 2026",
+    "overview": "Mahajyoti's JEE / NEET / MHT-CET pre-training programme provides 18 months of coaching to selected eligible students. The official institute page lists free training, a tablet and ₹500 per month towards SIM recharge. Applicants must be Maharashtra residents and belong to OBC, VJNT or SBC categories with a valid non-creamy-layer certificate. Selection is through an advertised application and entrance test / merit and category-based selection. The 2026–28 batch link supplied by the user should be checked for current open / closed status before accepting a new application.",
+    "elig": [
+      "The student must be a Maharashtra resident and belong to OBC, VJNT or SBC category.",
+      "A valid non-creamy-layer certificate is required under the listed criteria.",
+      "The student must meet the academic and class requirements in the current batch advertisement.",
+      "Selection is by the institute's entrance test / merit and category-wise reservation, not automatic registration."
+    ],
+    "steps": [
+      "Open the official Mahajyoti scheme page and locate the current JEE / NEET / MHT-CET batch advertisement.",
+      "Check whether the 2026–28 batch is still accepting applications or whether the process has moved to selection / merit lists.",
+      "Complete the online form only during the published application window.",
+      "Upload Aadhaar, caste, non-creamy-layer and education records.",
+      "Attend the selection test or follow merit-list instructions and check the official result.",
+      "After selection, follow the institute's instructions for coaching, tablet receipt and SIM recharge."
+    ],
+    "docs": [
+      "Aadhaar card",
+      "Caste certificate (OBC / VJNT / SBC)",
+      "Valid non-creamy-layer certificate",
+      "Current academic marksheet / school or college proof",
+      "Maharashtra residence proof and other batch-specific records"
+    ],
+    "notes": [
+      "The official page lists 18 months of free coaching, a tablet and ₹500 per month SIM recharge for selected candidates.",
+      "This is not an open tablet distribution for every student; category, non-creamy-layer, batch and entrance-test rules apply.",
+      "Application availability is batch-specific. Do not use an old application link after its deadline."
+    ],
+    "links": [
+      [
+        "Mahajyoti – JEE / NEET / MHT-CET Pre-Training",
+        "https://mahajyoti.org.in/en/jee-neet-mht-cet-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3-2/",
+        "Official coaching, tablet and SIM support"
+      ],
+      [
+        "Mahajyoti – Scheme Directory",
+        "https://mahajyoti.org.in/en/schemes_e/",
+        "Batch notices and institute information"
+      ]
+    ]
+  },
+  "up-kanya-sumangala": {
+    "id": "up-kanya-sumangala",
+    "icon": "👧",
+    "type": "Uttar Pradesh • Girl-child welfare",
+    "title": "Mukhyamantri Kanya Sumangala Yojana – Six-Stage Girl-Child Support",
+    "desc": "Eligible UP families can receive staged assistance from birth through higher education; family income, domicile and child-number conditions apply.",
+    "status": "Uttar Pradesh residents only • stage-wise verification",
+    "updated": "Checked 25 December 2026",
+    "overview": "Mukhyamantri Kanya Sumangala Yojana is a Government of Uttar Pradesh girl-child welfare programme providing financial assistance at six stages: birth, completion of immunisation, entry into Classes 1, 6 and 9, and entry into a degree or qualifying diploma after Class 10 / 12. The official portal currently shows stage amounts totalling up to ₹25,000 under the published revised schedule; amount and cohort dates should be checked on the live portal because older PDFs show earlier amounts.",
+    "elig": [
+      "The beneficiary family must be a permanent resident of Uttar Pradesh.",
+      "Annual family income must not exceed ₹3 lakh under the published criteria.",
+      "A maximum of two girls per family is ordinarily covered and the family must meet the two-child condition, with specified twin / adoption exceptions.",
+      "Each stage has its own age, vaccination, school admission or higher-education enrolment requirement."
+    ],
+    "steps": [
+      "Open the official Kanya Sumangala portal and read the current stage-wise eligibility.",
+      "Register the parent / guardian or eligible adult girl as the applicant according to the stage.",
+      "Select the correct stage and enter family, girl-child and bank details accurately.",
+      "Upload the birth, vaccination, school admission or higher-education documents required for that stage.",
+      "Submit the application and track the verification by the relevant Women and Child Development / education authority.",
+      "For later stages, apply again or update the record as directed; earlier registration does not automatically prove the later-stage condition."
+    ],
+    "docs": [
+      "Uttar Pradesh residence proof",
+      "Family income certificate / accepted income proof",
+      "Girl child's birth certificate",
+      "Aadhaar / family ID details and bank information",
+      "Immunisation record for Stage 2",
+      "School admission proof for Classes 1, 6 and 9",
+      "Class 10 / 12 result and degree / diploma admission proof for Stage 6"
+    ],
+    "notes": [
+      "The portal's published stage amounts are ₹5,000, ₹2,000, ₹3,000, ₹3,000, ₹5,000 and ₹7,000 respectively; always check the current portal version and cohort dates.",
+      "Do not use the older ₹15,000 or ₹25,000 amount from an outdated information sheet without checking the current official page.",
+      "The scheme is only for qualifying UP resident families; it is not a pan-India girl-child payment."
+    ],
+    "links": [
+      [
+        "Mukhyamantri Kanya Sumangala – Official Portal",
+        "https://mksy.up.gov.in/women_welfare/",
+        "Eligibility, stages and application"
+      ],
+      [
+        "Kanya Sumangala – Official Citizen Manual",
+        "https://mksy.up.gov.in/women_welfare/pdf/citizen_manual_hindi.pdf",
+        "Application process and document stages"
+      ],
+      [
+        "Uttar Pradesh Women & Child Development",
+        "https://up.gov.in/",
+        "Department notices"
+      ]
+    ]
+  },
+  "amrut-typing-fee-reimbursement": {
+    "id": "amrut-typing-fee-reimbursement",
+    "icon": "⌨️",
+    "type": "Maharashtra • AMRUT education support",
+    "title": "AMRUT Typing Exam Fee Reimbursement – GCC-TBC",
+    "desc": "Eligible open-category EWS candidates may claim reimbursement for specified typing examinations after passing; ₹6,500 is not a universal automatic payment.",
+    "status": "AMRUT scheme-specific eligibility and pass proof required",
+    "updated": "Checked 25 December 2026",
+    "overview": "AMRUT (Academy of Maharashtra Research, Upliftment and Training) is a Maharashtra Government autonomous institution supporting economically weaker candidates from the open category. Its official portal lists typing examination fee reimbursement after passing the exam. AMRUT has published a case study describing a student receiving ₹6,500 for each of three specific GCC-TBC typing examinations; that example must not be treated as a universal fixed allowance for every candidate or every exam. The operative scheme notice controls eligibility and the reimbursable fee.",
+    "elig": [
+      "The applicant must belong to the open-category economically weaker group covered by the current AMRUT scheme rules.",
+      "The examination must be an eligible GCC-TBC typing examination / course listed by AMRUT.",
+      "The applicant must pass the specified examination and provide valid fee and result evidence.",
+      "Any income, residence, course and prior-benefit restrictions in the current notice apply."
+    ],
+    "steps": [
+      "Open AMRUT's official capable-student / education-support page and select Typing Examination Fee Reimbursement.",
+      "Read the latest detailed scheme document, the qualifying examination list and the eligible fee ceiling.",
+      "Register on the official AMRUT portal and submit the required candidate details.",
+      "Complete the recognised GCC-TBC typing examination and retain the fee receipt and pass certificate / result.",
+      "Apply for reimbursement after passing using the current AMRUT claim route and upload the documents.",
+      "Track the claim with AMRUT; payment is subject to verification and scheme approval."
+    ],
+    "docs": [
+      "Identity and Maharashtra residence proof if required",
+      "Open-category / income eligibility proof under the AMRUT guideline",
+      "GCC-TBC examination fee receipt",
+      "Passing certificate / result from the authorised examination body",
+      "Aadhaar-linked bank account and cancelled cheque / passbook",
+      "Application acknowledgement and any AMRUT declaration"
+    ],
+    "notes": [
+      "AMRUT's own published case study records ₹6,500 for each of three particular typing exams for one beneficiary; this is evidence of that case, not a guaranteed flat benefit for every applicant.",
+      "The current portal describes typing exam fee reimbursement after passing; do not claim the fee is reimbursed before the pass result.",
+      "This is an AMRUT education-support scheme for its defined applicant group, not a universal typing-student stipend."
+    ],
+    "links": [
+      [
+        "AMRUT – Capable Student / Typing Fee Reimbursement",
+        "https://amrut-maha-office.mahaamrut.org.in/capable-student",
+        "Official scheme information"
+      ],
+      [
+        "AMRUT – Application / Scheme Portal",
+        "https://app.mahaamrut.org.in/amrut-new/scheme/168",
+        "Typing fee scheme route"
+      ],
+      [
+        "AMRUT – Official Website",
+        "https://mahaamrut.org.in/",
+        "Institution background and contact"
+      ],
+      [
+        "AMRUT – Published Beneficiary Case Study",
+        "https://amrut-maha-office.mahaamrut.org.in/amrutachya-shaikshanik-arthasahayyamule",
+        "Example of individual typing exam support"
+      ]
+    ]
+  },
+  "free-sewing-machine-fact-check": {
+    "id": "free-sewing-machine-fact-check",
+    "icon": "🪡",
+    "type": "India • Tailor skill and toolkit support",
+    "title": "Free Silai Machine Yojana – Official Scheme Check and PM Vishwakarma Alternative",
+    "desc": "No universal Central free sewing-machine application was verified; eligible traditional tailors may qualify for PM Vishwakarma toolkit support.",
+    "status": "No universal free-machine scheme confirmed",
+    "updated": "Checked 25 December 2026",
+    "overview": "The supplied link for 'Free Sewing Machine Yojana' opens an unrelated home-loan article and does not establish a government sewing-machine scheme. No universal Central Government application that gives a free sewing machine to every woman was verified. A genuine related route exists under PM Vishwakarma: Tailor (Darzi) is one of 18 notified traditional trades and an approved beneficiary may receive skill training and toolkit incentive up to ₹15,000, subject to eligibility and verification. That incentive should not be advertised as a guaranteed sewing machine.",
+    "elig": [
+      "The PM Vishwakarma route is for an artisan aged 18 or above who is actively working in the notified Tailor (Darzi) trade on a self-employed / unorganised basis.",
+      "Family-member limit, prior-credit-scheme exclusions and Government-service exclusions apply.",
+      "Registration and trade verification take place through CSC and the scheme's multi-tier approval."
+    ],
+    "steps": [
+      "Do not use the supplied home-loan article as a sewing-machine application link.",
+      "Check PM Vishwakarma's official list of 18 trades and confirm that the applicant genuinely works as a tailor.",
+      "Visit an authorised CSC to submit PM Vishwakarma registration and complete verification.",
+      "If approved, complete training and follow the official toolkit incentive process.",
+      "For any separate Maharashtra / district tailoring support, check a current Government Resolution or department advertisement before applying."
+    ],
+    "docs": [
+      "Aadhaar and mobile authentication",
+      "Family details / ration card",
+      "Bank account information",
+      "Proof or declaration of tailoring occupation",
+      "Additional documents requested by CSC / verifying local authority"
+    ],
+    "notes": [
+      "A ₹15,000 PM Vishwakarma toolkit incentive is scheme support after verification; it is not a guaranteed free machine for all women.",
+      "The source URL provided for this item was unrelated to the claim. Do not repost it as an official application page.",
+      "Any State-specific sewing-machine distribution must be checked against the issuing Government Department's current notification."
+    ],
+    "links": [
+      [
+        "PM Vishwakarma – Official Portal",
+        "https://pmvishwakarma.gov.in/",
+        "Tailor trade and toolkit support"
+      ],
+      [
+        "PIB – PM Vishwakarma Trades / Eligibility",
+        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159998&lang=1&reg=20",
+        "Official eligibility and CSC process"
+      ],
+      [
+        "Maharashtra Government GR Portal",
+        "https://gr.maharashtra.gov.in/",
+        "Search for State / district tailoring support notices"
+      ]
+    ]
+  },
+  "pm-svanidhi-street-vendors": {
+    "id": "pm-svanidhi-street-vendors",
+    "icon": "🛒",
+    "type": "Government of India • Street vendors",
+    "title": "PM SVANidhi – Working-Capital Loan for Street Vendors",
+    "desc": "Eligible urban street vendors can access collateral-free working-capital loans in stages; the scheme's lending period is extended to March 2030.",
+    "status": "Urban vendor identification and lender assessment required",
+    "updated": "Checked 25 December 2026",
+    "overview": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi) provides collateral-free working-capital loans to eligible street vendors. The restructured scheme's lending period is extended to 31 March 2030. The official Government update describes three loan tranches up to ₹15,000, ₹25,000 and ₹50,000, with repayment periods of 12, 18 and 36 months respectively, subject to the applicable terms. Eligible borrowers may also access digital-payment incentives and the UPI-linked RuPay credit-card facility under the restructured scheme.",
+    "elig": [
+      "The applicant must be a street vendor who meets the scheme's urban local body / vendor-identification conditions.",
+      "A Certificate of Vending, ID card, Letter of Recommendation or other accepted local-body record may be needed, depending on the vendor's status.",
+      "Prior-loan repayment and credit behaviour affect access to the second / third tranches.",
+      "The loan is subject to lender appraisal and the scheme's current vendor identification process."
+    ],
+    "steps": [
+      "Open the official PM SVANidhi portal and check the vendor application / status route.",
+      "Use the vendor's Certificate of Vending / ID or the local-body Letter of Recommendation process where required.",
+      "Complete the loan application with the participating lending institution through the authorised digital or assisted channel.",
+      "Provide bank and KYC details and complete lender verification.",
+      "Repay the first tranche on time to become eligible for the next tranche under scheme rules.",
+      "Track repayment, digital transaction incentives and the UPI-linked credit-card option through the official portal / lender."
+    ],
+    "docs": [
+      "Aadhaar / KYC and mobile details",
+      "Certificate of Vending / vendor ID / Letter of Recommendation as applicable",
+      "Bank account details",
+      "Business / vending location details",
+      "Previous PM SVANidhi loan repayment record if applying for a subsequent tranche"
+    ],
+    "notes": [
+      "The scheme provides loans, not free cash. Borrowers must repay each tranche according to the lender's schedule.",
+      "The lending period is extended until 31 March 2030; the portal still controls the live application and vendor identification process.",
+      "The ₹15,000 / ₹25,000 / ₹50,000 amounts are maximum tranche amounts, not a guaranteed total payment to every vendor."
+    ],
+    "links": [
+      [
+        "PM SVANidhi – Official Portal",
+        "https://pmsvanidhi.mohua.gov.in/",
+        "Vendor loan application and status"
+      ],
+      [
+        "PIB – PM SVANidhi Restructuring and Extension",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161157&lang=1&reg=1",
+        "Official extension to March 2030"
+      ],
+      [
+        "PIB – Loan Tranches and Vendor Support",
+        "https://www.pib.gov.in/PressReleasepage.aspx?PRID=2289997&lang=1&reg=3",
+        "Official 2026 programme details"
+      ]
+    ]
+  },
+  "mahtari-vandan-chhattisgarh": {
+    "id": "mahtari-vandan-chhattisgarh",
+    "icon": "🌺",
+    "type": "Chhattisgarh • Women's DBT support",
+    "title": "Mahtari Vandan Yojana – Chhattisgarh ₹1,000 Monthly Assistance",
+    "desc": "Eligible married women aged 21+ who are permanent Chhattisgarh residents may receive ₹1,000 monthly through DBT.",
+    "status": "Chhattisgarh residents only • existing beneficiary status portal",
+    "updated": "Checked 25 December 2026",
+    "overview": "Mahtari Vandan Yojana is a Government of Chhattisgarh programme intended to strengthen the health, nutrition and financial independence of women. The State portal describes ₹1,000 per month through DBT for eligible married women, including widowed, divorced and abandoned women, who meet the local residence and age rules. Women receiving a smaller pension under another eligible social-assistance programme may receive the difference to reach ₹1,000 as described by the State.",
+    "elig": [
+      "The applicant must be a permanent / local resident of Chhattisgarh.",
+      "The applicant must be married and at least 21 years old as on 1 January of the application year; widowed, divorced and abandoned women are also included under the State eligibility wording.",
+      "The applicant must satisfy the scheme's exclusion and bank / Aadhaar verification requirements."
+    ],
+    "steps": [
+      "Open the Chhattisgarh State portal's Mahtari Vandan scheme page and follow the official scheme link.",
+      "Check whether fresh applications are open or whether the portal is for existing beneficiary status and grievances.",
+      "Complete the authorised application route if a new window is announced by the Women and Child Development Department.",
+      "Ensure Aadhaar, mobile and bank details match and are DBT enabled.",
+      "Use the official beneficiary link to check application, payment or grievance status."
+    ],
+    "docs": [
+      "Aadhaar card",
+      "Chhattisgarh residence and marital-status proof as required by the current form",
+      "Mobile number linked with the bank account",
+      "Bank account details for DBT",
+      "Additional category / pension records if relevant"
+    ],
+    "notes": [
+      "The official State portal lists ₹1,000 per month; pension recipients below ₹1,000 may receive only the balance amount, according to the scheme's description.",
+      "This is a Chhattisgarh State scheme, not an all-India benefit.",
+      "Do not confuse it with MP Ladli Behna or Maharashtra Ladki Bahin; eligibility and application portals are different."
+    ],
+    "links": [
+      [
+        "Government of Chhattisgarh – Mahtari Vandan",
+        "https://www.cgstate.gov.in/en/schemes/1",
+        "Official scheme, eligibility and documents"
+      ],
+      [
+        "UMANG – Mahtari Vandan Yojana",
+        "https://web.umang.gov.in/landing/scheme/detail/mvy.html",
+        "Beneficiary scheme information"
+      ],
+      [
+        "Chhattisgarh Women & Child Development",
+        "https://cgwcd.gov.in/mahatari-vandan-scheme",
+        "Department details and scheme notices"
+      ]
+    ]
+  },
+  "mawan-dhiyan-punjab-status": {
+    "id": "mawan-dhiyan-punjab-status",
+    "icon": "⚖️",
+    "type": "Punjab • Women's assistance / legal status",
+    "title": "Mukh Mantri Mawan-Dhiyan Satkar Yojana – Current Court Stay Status",
+    "desc": "The Punjab and Haryana High Court stayed implementation on 24 December 2026; do not present the scheme as currently payable or invite applications until the stay changes.",
+    "status": "Implementation stayed by High Court as of 25 December 2026",
+    "updated": "Checked 25 December 2026",
+    "overview": "Punjab's Mukh Mantri Mawan-Dhiyan Satkar Yojana was announced as a monthly financial-assistance programme for eligible women. However, on 24 December 2026 the Punjab and Haryana High Court granted an interim stay on implementation of the scheme while hearing a challenge. As of 25 December 2026, the scheme must therefore be shown as legally stayed, not as a fully operational benefit. Any future application or payment information must be checked against the next court order and official Punjab Government instructions.",
+    "elig": [
+      "The proposed scheme is Punjab-specific; only the final Government notification can define age, residence, category and benefit eligibility.",
+      "Earlier public descriptions mentioned different monthly amounts for categories, but the court stay means the scheme should not be promoted as currently payable.",
+      "No applicant should assume that a registration or expression of interest submitted before the stay guarantees payment."
+    ],
+    "steps": [
+      "Check the latest Punjab Government notification and Women & Child Development / Social Security Department notice.",
+      "Check the Punjab and Haryana High Court case status / next order for any modification or vacation of the interim stay.",
+      "Do not submit personal documents or bank details to unofficial forms claiming the scheme is currently paying.",
+      "Only after the stay is changed and the Government publishes implementation instructions should applicants use the official route."
+    ],
+    "docs": [
+      "No application checklist should be promoted while the implementation remains stayed.",
+      "When the Government issues an operative application notice, follow its final age, residence, identity and bank-document checklist."
+    ],
+    "notes": [
+      "The Punjab and Haryana High Court stayed implementation on 24 December 2026, as reported by PTI and other current reporting.",
+      "The scheme's application / payment status can change after court proceedings; the page must be updated when a subsequent court order or Government notice appears.",
+      "Do not describe the previously announced ₹1,000 / ₹1,500 amounts as currently payable while the stay remains in force."
+    ],
+    "links": [
+      [
+        "Punjab Social Security / Women & Child Development Department",
+        "https://sswcd.punjab.gov.in/",
+        "Official State notices"
+      ],
+      [
+        "Punjab Government",
+        "https://punjab.gov.in/",
+        "Government orders and scheme updates"
+      ],
+      [
+        "Latest report on High Court interim stay (24 Dec 2026)",
+        "https://theprint.in/india/high-court-stays-punjab-govts-mawan-dheeyan-satkar-video-pao-inaam-jitto-schemes/3135900/",
+        "PTI report on court stay"
+      ]
+    ]
+  },
+  "udyogini-karnataka": {
+    "id": "udyogini-karnataka",
+    "icon": "👩‍🔧",
+    "type": "Karnataka • Women's entrepreneurship",
+    "title": "Udyogini Scheme – Karnataka Women's Business Loan Subsidy",
+    "desc": "Karnataka's Women Development Corporation supports eligible women entrepreneurs through bank-linked loans and category-based subsidy.",
+    "status": "Karnataka residents only • district selection and bank approval",
+    "updated": "Checked 25 December 2026",
+    "overview": "Udyogini is a State Government-sponsored programme implemented through the Karnataka State Women's Development Corporation. It encourages eligible women to start income-generating businesses through bank loans and subsidy support. The published Karnataka district-government description gives different unit-cost and subsidy terms for SC / ST, special-category and general-category women. These criteria are not identical to other States' Udyogini programmes; applicants must use the Karnataka district / corporation version.",
+    "elig": [
+      "The applicant must meet the Karnataka residence and women-beneficiary requirements of the current Corporation notice.",
+      "SC / ST applicants and women in special categories such as widows may have different unit-cost and income limits from general-category applicants.",
+      "The proposed business must be income-generating and fall within the Corporation's accepted list / guidelines.",
+      "Bank sanction and required Entrepreneurship Development Programme (EDP) training form part of the process."
+    ],
+    "steps": [
+      "Open the Karnataka State Women's Development Corporation / district Women's and Child Welfare page and read the current Udyogini notice.",
+      "Contact the District Manager / Deputy Director of Women and Child Development to check the current intake and category-specific subsidy rate.",
+      "Prepare the business plan and apply through the official district / corporation route.",
+      "Complete bank appraisal and EDP training as directed.",
+      "After loan sanction, follow the Corporation's procedure for subsidy release against the approved loan."
+    ],
+    "docs": [
+      "Karnataka residence proof",
+      "Aadhaar / identity and age proof",
+      "Caste certificate for SC / ST applicants, if applicable",
+      "Income certificate under the relevant category limit",
+      "Business / project proposal and cost estimates",
+      "Bank loan application / sanction documents",
+      "EDP training and any Corporation forms"
+    ],
+    "notes": [
+      "Published district guidance lists SC / ST project costs from ₹1 lakh up to ₹3 lakh with up to 50% subsidy, while other categories have different limits; use the latest district notice.",
+      "Do not copy the Karnataka subsidy structure into a Maharashtra application or assume that all Udyogini variants are identical.",
+      "Subsidy is linked to bank-sanctioned business finance; it is not an unrestricted cash grant."
+    ],
+    "links": [
+      [
+        "Karnataka State Women's Development Corporation",
+        "https://kswdc.karnataka.gov.in/",
+        "Official State corporation"
+      ],
+      [
+        "Bengaluru Urban District – Udyogini Scheme",
+        "https://bengaluruurban.nic.in/en/departments/women-and-child-welfare-department/karnataka-state-women-development-corporation/",
+        "Official district description and category-based subsidy"
+      ],
+      [
+        "Government of Karnataka",
+        "https://www.karnataka.gov.in/",
+        "State scheme notices"
+      ]
+    ]
+  },
+  "pm-internship-scheme-2026": {
+    "id": "pm-internship-scheme-2026",
+    "icon": "💻",
+    "type": "Government of India • Youth internship",
+    "title": "Prime Minister Internship Scheme 2026 – Youth Internship Opportunities",
+    "desc": "The MY Bharat 2026 event page lists eligible 18–25-year-olds for 6- or 9-month internships, with ₹9,000 monthly and a ₹6,000 joining grant upon selection.",
+    "status": "2026 MY Bharat listing runs through 31 December 2026 • vacancies vary",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Prime Minister Internship Scheme is a Government of India initiative under the Ministry of Corporate Affairs to give youth real-world work experience. The MY Bharat 2026 listing describes internships of six or nine months for candidates aged 18–25 who are not in full-time employment, across qualifications including Class 10, Class 12, ITI, diploma, graduation and postgraduate study. The listing describes ₹9,000 per month and a ₹6,000 joining grant after selection. Applicants must browse actual location / sector / role vacancies and accept an offer through the authorised portal; the stipend is not paid simply for registering.",
+    "elig": [
+      "Candidates must be aged 18–25 under the current MY Bharat listing and meet the programme's education conditions.",
+      "The applicant must not be in full-time employment; full-time students are excluded under the listed conditions unless the specific notice provides otherwise.",
+      "The internship must be available in the applicant's location / sector and the candidate must be selected by the partner organisation.",
+      "Each internship may have additional course, qualification, location or role conditions."
+    ],
+    "steps": [
+      "Open the official MY Bharat PM Internship event and read the current activity dates and eligibility.",
+      "Create or update the youth profile and search available internships by district, sector, role and qualification.",
+      "Open the chosen opportunity and read the partner, work location, duration and stipend conditions.",
+      "Apply through the PMIS route and complete the required profile / document checks.",
+      "Accept the offer only through the official portal and join at the assigned location.",
+      "Follow attendance, performance and bank-detail conditions for the joining grant and monthly stipend."
+    ],
+    "docs": [
+      "Aadhaar / identity and age proof",
+      "Educational certificates / marksheets",
+      "Mobile and email access",
+      "Bank account details for stipend",
+      "Any CV, course certificate or partner-specific document requested by the internship listing"
+    ],
+    "notes": [
+      "The MY Bharat listing gives activity dates 14 April–31 December 2026, age 18–25, 6- or 9-month placements, ₹9,000 monthly and ₹6,000 joining grant. Actual selection depends on available internship listings.",
+      "An internship is not a permanent government job and the stipend is not paid just for holding a Class 10 marksheet.",
+      "Check the individual internship listing before assuming every candidate receives the same stipend or duration."
+    ],
+    "links": [
+      [
+        "MY Bharat – PM Internship Scheme 2026",
+        "https://mybharat.gov.in/vo/pages/event_detail?event_name=Prime-Minister-Internship-Scheme&key=580157394580",
+        "Official 2026 programme event and eligibility"
+      ],
+      [
+        "PM Internship Scheme – Ministry of Corporate Affairs",
+        "https://pminternship.mca.gov.in/",
+        "Internship search / registration portal"
+      ],
+      [
+        "Ministry of Corporate Affairs",
+        "https://www.mca.gov.in/",
+        "Government programme information"
+      ]
+    ]
+  },
+  "mpesb-hospital-assistant-recruitment-2026": {
+    "id": "mpesb-hospital-assistant-recruitment-2026",
+    "icon": "🏥",
+    "type": "Madhya Pradesh • Recruitment notice (not a scheme)",
+    "title": "MPESB Hospital Assistant Recruitment Test 2026 – Notice and Status",
+    "desc": "This is a recruitment examination, not a welfare scheme; the 2026 application period ended in May and the exam was scheduled for June–July 2026.",
+    "status": "Application window closed • use MPESB dashboard for result / notices",
+    "updated": "Checked 25 December 2026",
+    "overview": "The supplied MPESB Hospital Assistant link relates to a Madhya Pradesh Employee Selection Board recruitment examination for Hospital Assistant vacancies under the Directorate of Public Health and Medical Education. It is a job recruitment notice, not a government benefit or subsidy scheme. The official 2026 rulebook lists the original application period as 7–21 May 2026 and the official candidate dashboard shows a later revised closing date and the examination period in June–July 2026. Applicants should use the MPESB dashboard for any result / correction / further notices.",
+    "elig": [
+      "Eligibility, age, category reservation, educational qualification and fee are governed by the MPESB 2026 rulebook and any revised notice.",
+      "The applicant must have applied within the notified registration and correction period.",
+      "No fresh application should be assumed available from the old 2026 recruitment article."
+    ],
+    "steps": [
+      "Open the official MPESB Student Dashboard and select Hospital Assistant Recruitment Test 2026.",
+      "Read the official rulebook and the latest revised notice for the exact post and category.",
+      "If already applied, use the official admit-card / result / notice link and your application credentials.",
+      "For any objection, correction or grievance, follow the MPESB instructions and time limits.",
+      "For a future recruitment cycle, wait for a new advertisement instead of reusing the 2026 form."
+    ],
+    "docs": [
+      "2026 application number and date of birth for existing applicants",
+      "Rulebook-specified education and category documents",
+      "Identity proof and photograph / signature used in the submitted application"
+    ],
+    "notes": [
+      "The online form period ended in May 2026; this is not an open 2026–27 scheme application.",
+      "A recruitment notice belongs under Scholarships & Jobs / Recruitment, not under Government Schemes. It is included here only to account for the supplied link and is labelled correctly.",
+      "Use the official MPESB portal, not a private job article, for result and admit-card status."
+    ],
+    "links": [
+      [
+        "MPESB – Student Dashboard",
+        "https://esb.mp.gov.in/Student_dashboard_ESB26.htm",
+        "Official recruitment, admit-card and result status"
+      ],
+      [
+        "MPESB – Hospital Assistant 2026 Rulebook",
+        "https://esb.mp.gov.in/rulebooks/RB_2026/Hospital_Assistant_rulebook_2026_30042026.pdf",
+        "Official recruitment rules"
+      ],
+      [
+        "MPESB – Official Website",
+        "https://esb.mp.gov.in/",
+        "Board notices and candidate services"
+      ]
+    ]
   }
 };
