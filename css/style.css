@@ -2076,3 +2076,22 @@ html[data-theme="dark"] .news-card-source:hover { border-color: #8268a0; backgro
   .news-card-link { transition: none; }
   .news-modal-list .news-card:hover { transform: none; }
 }
+
+/* WhatsApp sharing action on every service card */
+.btn-share-whatsapp {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  border:1px solid #a9d8b8;
+  background:#e9f7ee;
+  color:#176b3a;
+  font-weight:800;
+}
+.btn-share-whatsapp:hover { background:#d9f0e2; color:#10572e; }
+html[data-theme="dark"] .btn-share-whatsapp {
+  border-color:#397a52;
+  background:#183c2a;
+  color:#b9f1cb;
+}
+html[data-theme="dark"] .btn-share-whatsapp:hover { background:#205237; color:#e0ffe9; }
