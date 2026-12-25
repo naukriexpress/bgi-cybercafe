@@ -2,10 +2,12 @@
   "snapshot_date": "2026-12-25",
   "site": "https://www.bgicybercafe.world/",
   "storage_policy": {
-    "baseline_content": "GitHub snapshot",
-    "future_admin_created_services": "Supabase",
-    "future_admin_created_master_documents": "Supabase",
-    "automatic_export": "No automatic DB-to-Git overwrite; export requires the existing explicitly confirmed manual snapshot workflow."
+    "baseline_content": "Current published pages, 23 baseline service records, government directory and detail guides are version-controlled in GitHub.",
+    "future_admin_created_services": "Supabase; public pages merge new records with the GitHub baseline.",
+    "future_admin_created_news": "Supabase; public news pages merge new records with the GitHub baseline.",
+    "future_admin_created_master_documents": "Supabase for new admin additions.",
+    "dynamic_sitemap": "Static XML sitemap and human-readable sitemap are stored in GitHub; sitemap-live.xml lists newly added Supabase service/news records.",
+    "automatic_export": "A GitHub Actions snapshot workflow can export current Supabase service/news/document data into version-controlled JSON snapshots."
   },
   "baseline_counts": {
     "homepage_service_records": 23,
@@ -20,11 +22,20 @@
     "js/service-data.js",
     "data/master-documents.json",
     "js/government-link-details.js",
-    "government-links.html"
+    "government-links.html",
+    "sitemap.html",
+    "sitemap.xml",
+    "sitemap-static.xml",
+    "api/sitemap-live.js",
+    "data/sitemap-static-service-ids.json",
+    "data/sitemap-static-news-ids.json",
+    "js/sitemap.js"
   ],
   "notes": [
-    "The 23 frozen baseline service details and 119 master-document labels are present in GitHub.",
-    "New records created after the baseline remain in Supabase by design.",
-    "The connected Supabase management integration did not expose the project reference used by the site's public config, so this deployment does not claim to have exported additional database-only records."
+    "Verified current GitHub snapshot contains 23 service cards, 23 full service details, 119 master-document labels, 5 saved notices, 168 government/public-service detail guides and 199 directory resource cards.",
+    "The 199 fixed XML sitemap URLs include all 23 baseline services and all 168 government-link detail guides; the five saved news detail URLs and sitemap.html are also listed.",
+    "Government directory cards and their guides are GitHub-managed static data; internal guide links open government-link-detail.html?id=... and service links open service.html?id=....",
+    "New admin-created services and notices are fetched live from Supabase and merged with the GitHub snapshot; the live sitemap lists only records not already included in the static sitemap.",
+    "AdSense integration is intentionally outside the data snapshot/export workflow and is not modified by it."
   ]
 }
