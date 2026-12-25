@@ -1,10 +1,14 @@
-name: Manual snapshot export (overwrites GitHub-fixed site data)
+name: Sync Supabase data to GitHub snapshots
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/sync-supabase-to-static.mjs"
   workflow_dispatch:
     inputs:
       confirm_snapshot_export:
-        description: "Confirm only if you intentionally want to replace the frozen GitHub snapshots with current Supabase data."
+        description: "Confirm only if you intentionally want to replace the GitHub snapshots with current Supabase data."
         type: boolean
         required: true
         default: false
@@ -18,8 +22,7 @@ concurrency:
 
 jobs:
   sync:
-    # The frozen snapshots must not be overwritten by future database-only services unless explicitly confirmed.
-    if: ${{ inputs.confirm_snapshot_export }}
+    if: ${{ github.event_name == 'push' || inputs.confirm_snapshot_export }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out main
@@ -35,12 +38,13 @@ jobs:
         run: node scripts/sync-supabase-to-static.mjs
       - name: Commit and push changed snapshots
         run: |
-          if git diff --quiet -- js/site-data.js js/service-data.js data/master-documents.json; then
+          FILES="js/site-data.js js/service-data.js data/master-documents.json data/sitemap-static-service-ids.json data/sitemap-static-news-ids.json sitemap-static.xml data/content-snapshot-manifest.json"
+          if git diff --quiet -- $FILES; then
             echo "Supabase data has not changed; no commit needed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add js/site-data.js js/service-data.js data/master-documents.json
-          git commit -m "chore: sync static data from Supabase"
+          git add $FILES
+          git commit -m "chore: sync current Supabase data into GitHub"
           git push origin HEAD:main
