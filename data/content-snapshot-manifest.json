@@ -1,0 +1,30 @@
+{
+  "snapshot_date": "2026-12-25",
+  "site": "https://www.bgicybercafe.world/",
+  "storage_policy": {
+    "baseline_content": "GitHub snapshot",
+    "future_admin_created_services": "Supabase",
+    "future_admin_created_master_documents": "Supabase",
+    "automatic_export": "No automatic DB-to-Git overwrite; export requires the existing explicitly confirmed manual snapshot workflow."
+  },
+  "baseline_counts": {
+    "homepage_service_records": 23,
+    "full_service_detail_records": 23,
+    "master_document_labels": 119,
+    "homepage_news_snapshot": 5,
+    "government_link_detail_guides": 168,
+    "government_directory_resource_cards": 199
+  },
+  "github_snapshot_files": [
+    "js/site-data.js",
+    "js/service-data.js",
+    "data/master-documents.json",
+    "js/government-link-details.js",
+    "government-links.html"
+  ],
+  "notes": [
+    "The 23 frozen baseline service details and 119 master-document labels are present in GitHub.",
+    "New records created after the baseline remain in Supabase by design.",
+    "The connected Supabase management integration did not expose the project reference used by the site's public config, so this deployment does not claim to have exported additional database-only records."
+  ]
+}
