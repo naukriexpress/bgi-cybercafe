@@ -3131,5 +3131,1149 @@ window.GOVERNMENT_LINK_DETAILS = {
       "Maharashtra Building & Other Construction Workers Welfare Board – Registration",
       "https://mahabocw.in/en/workers-registration/"
     ]
+  },
+  "pan-card-application-guide": {
+    "id": "pan-card-application-guide",
+    "icon": "💳",
+    "type": "India • Tax identity",
+    "title": "PAN Card – New Application, Correction and Reprint",
+    "desc": "Apply for a new PAN or request permitted corrections and reprints through an authorised PAN service provider.",
+    "status": "Official Income Tax Department-authorised channels",
+    "updated": "Checked 25 December 2026",
+    "overview": "A Permanent Account Number (PAN) is issued by the Income Tax Department. Applications for a new PAN, changes to an existing PAN record and reprints are handled through authorised service providers such as Protean (formerly NSDL e-Gov) and UTIITSL. Choose the correct application category and keep the acknowledgement number for tracking. This guide is informational; the live provider form determines the documents, fee and available e-KYC options.",
+    "elig": [
+      "An applicant who does not already hold a PAN may apply for a new PAN, subject to the applicable rules.",
+      "A person who already has a PAN should use the correction / changes or reprint route instead of applying for another PAN.",
+      "PAN is a unique identifier. Holding or applying for more than one PAN is not permitted."
+    ],
+    "steps": [
+      "Open the official Income Tax Department PAN information page and follow its authorised-provider link, or open Protean / UTIITSL directly.",
+      "Select New PAN, Changes or Correction, or Reprint according to the actual requirement.",
+      "Choose the correct applicant category and enter the applicant's name, date of birth and contact details exactly as supported by the documents.",
+      "Complete the identity and address verification method offered by the provider, such as Aadhaar e-KYC / e-Sign where eligible, or the document-submission route.",
+      "Pay only the fee displayed by the authorised provider, submit the application and save the acknowledgement number.",
+      "Track the application on the same provider's status page. Check the PAN details carefully after allotment or correction."
+    ],
+    "docs": [
+      "Proof of identity accepted for the applicant category",
+      "Proof of date of birth where required",
+      "Proof of address where required",
+      "Aadhaar and access to the linked mobile if using an Aadhaar-based online process",
+      "Existing PAN details and supporting correction proof for a change request",
+      "Photograph and signature in the format requested by the selected application route"
+    ],
+    "notes": [
+      "Do not submit a second new-PAN application merely because a card is lost; use the reprint or correction facility.",
+      "Fees and service options depend on the provider, delivery address and submission mode. Confirm the amount on the official form before payment.",
+      "Do not share an OTP, password or e-Sign credential with an agent."
+    ],
+    "links": [
+      [
+        "Income Tax Department – PAN information",
+        "https://www.incometax.gov.in/iec/foportal/",
+        "Government information and authorised service guidance"
+      ],
+      [
+        "Protean – PAN services",
+        "https://tinpan.proteantech.in/",
+        "Authorised PAN application and correction services"
+      ],
+      [
+        "UTIITSL – PAN services",
+        "https://www.pan.utiitsl.com/",
+        "Authorised PAN application and correction services"
+      ]
+    ]
+  },
+  "maharashtra-archived-land-records": {
+    "id": "maharashtra-archived-land-records",
+    "icon": "📜",
+    "type": "Maharashtra • Archived land records",
+    "title": "Old Land Records – Search Maharashtra e-Records",
+    "desc": "Use the Revenue Department's e-Records system to search digitised archived land documents; availability depends on the record, village and period.",
+    "status": "Archive search • historic records are not guaranteed online",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra's Revenue and Land Records Department provides an e-Records (Archived Documents) portal for older land documents. It is a searchable digital archive, not a promise that every village record from 100 or 150 years ago has been scanned. The available document types and year ranges can differ by district, taluka and village. If a needed record is not listed, ask the concerned Tahsil / record room / Land Records office about the physical archive and certified-copy process.",
+    "elig": [
+      "The archive can be searched by a person who needs an old land record for family research, title verification, mutation history or another legitimate purpose.",
+      "The applicant should identify the correct district, taluka, village and land parcel as accurately as possible.",
+      "Some archived material may require user registration, a prescribed fee or a separate certified-copy request."
+    ],
+    "steps": [
+      "Collect the current and historical identifiers for the property: village name, taluka, district, Gat / Survey number, CTS number or old owner's name.",
+      "Open the official e-Records (Archived Documents) portal and register a user account if required.",
+      "Sign in and choose the available archive / document-search option shown on the portal.",
+      "Enter the location and parcel details carefully. Try known older survey numbers or former village names if the record has been renumbered.",
+      "Review the document preview and confirm that it relates to the correct parcel and person before downloading or ordering a copy.",
+      "If the year or document is unavailable online, submit a written enquiry to the Tahsil record room or the competent Land Records office and request guidance for a certified search."
+    ],
+    "docs": [
+      "District, taluka and village name (including any former name, if known)",
+      "Gat / Survey / CTS number or old property number",
+      "Name of the recorded holder or predecessor, if available",
+      "Existing 7/12, 8A, property card, mutation entry or old deed reference",
+      "Applicant identity and contact details for portal registration or an office request"
+    ],
+    "notes": [
+      "Do not advertise the portal as a guaranteed source for every 100–150-year-old land record. The archive only displays records that have been indexed / digitised.",
+      "A search result or an ordinary downloaded image is not automatically a certified copy. Follow the portal's certified-copy and payment instructions for official use.",
+      "Old survey numbers, village boundaries and record formats may have changed. For title disputes, compare the archive with current records and registered deeds."
+    ],
+    "links": [
+      [
+        "Maharashtra e-Records – Archived Documents",
+        "https://aapleabhilekh.mahabhumi.gov.in/erecords/",
+        "Official archived-document portal"
+      ],
+      [
+        "Maharashtra Land Records Department",
+        "https://bhumiabhilekh.maharashtra.gov.in/",
+        "Official land-record services and FAQs"
+      ],
+      [
+        "Mahabhumi – Revenue Department dashboard",
+        "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard",
+        "Official department services directory"
+      ]
+    ]
+  },
+  "state-land-records-bhulekh": {
+    "id": "state-land-records-bhulekh",
+    "icon": "🗺️",
+    "type": "India • State land-record portals",
+    "title": "Bhulekh and Land Records – Find the Correct State Portal",
+    "desc": "Land records are maintained by individual State and UT departments; use the relevant official portal rather than a third-party all-state form.",
+    "status": "State-specific • records, fees and legal status vary",
+    "updated": "Checked 25 December 2026",
+    "overview": "There is no single citizen login that provides every land record for every Indian State. State and Union Territory departments maintain their own portals and use different names such as Bhulekh, Jamabandi, Dharani, Bhoomi or Record of Rights. A Maharashtra resident should use the Maharashtra Revenue Department's Mahabhumi / Bhulekh services. A person checking land in another State must select that State's official revenue or land-records department.",
+    "elig": [
+      "Anyone checking land should know the State, district, tehsil / taluka, village and available survey or parcel number.",
+      "Access to a basic online view may be open to the public, while certified digital copies, mutation actions or detailed archive searches may require login, payment or verification.",
+      "A record from one State's portal cannot be used to establish the ownership of land situated in another State."
+    ],
+    "steps": [
+      "Identify the State and district where the land is physically located.",
+      "Open that State's Revenue / Land Records Department website and follow its official land-record link.",
+      "Select the district, tehsil / taluka, village and survey / Gat / khasra / khata number requested by the portal.",
+      "Check the owner's name, parcel details, area and mutation information against other available records.",
+      "For official use, obtain the digitally signed or certified copy offered by the competent State department.",
+      "If a parcel is not searchable, contact the local revenue office rather than entering details into an unrelated State portal."
+    ],
+    "docs": [
+      "State, district, tehsil / taluka and village",
+      "Survey / Gat / Khasra / Khata / CTS number, as used by the State",
+      "Owner or account-holder name, if known",
+      "Existing land document or mutation reference for cross-checking"
+    ],
+    "notes": [
+      "A portal branded 'Bhulekh All State' on a private website is not itself a government record system.",
+      "Free-view records may be marked for information only. Use a digitally signed / certified copy when a bank, court or government office requires an official document.",
+      "Availability, language, fees, record formats and mutation services differ between States."
+    ],
+    "links": [
+      [
+        "Department of Land Resources – Government of India",
+        "https://dolr.gov.in/",
+        "National land-record modernisation information"
+      ],
+      [
+        "Maharashtra Mahabhumi / Bhulekh",
+        "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard",
+        "Maharashtra Revenue Department portal"
+      ],
+      [
+        "Maharashtra Bhulekh – View 7/12 and 8A",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "Maharashtra record-view service"
+      ]
+    ]
+  },
+  "maharashtra-digital-satbara": {
+    "id": "maharashtra-digital-satbara",
+    "icon": "📄",
+    "type": "Maharashtra • Digitally signed land records",
+    "title": "Digital 7/12, 8A and Mutation Extract – Maharashtra",
+    "desc": "View updated land records and obtain digitally signed extracts through the official Mahabhumi / Digital Satbara services.",
+    "status": "Official Maharashtra land-record portal • fee may apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Maharashtra Land Records Department provides online access to 7/12 (Satbara), 8A, mutation (Ferfar) and property-card records. The ordinary Bhulekh view is useful for checking information, while the department's digitally signed copy service is the appropriate route when an official / legally usable extract is needed. The portal currently displays the applicable charge during the download process; confirm the amount before paying.",
+    "elig": [
+      "Citizens may search available land records using the location and parcel details requested by the portal.",
+      "A digitally signed copy can be ordered after completing the portal's login / OTP and payment steps.",
+      "The record must be selected for the correct district, taluka, village and Gat / Survey / Khata details."
+    ],
+    "steps": [
+      "Open the official Digital Satbara portal or the Mahabhumi dashboard and choose the digitally signed record service.",
+      "Select the required extract: 7/12, 8A, mutation / Ferfar or property card, where available.",
+      "Choose the district, taluka, village and parcel details exactly as shown in existing land documents.",
+      "Log in using the available regular or OTP-based login method.",
+      "Review the record preview and verify the landholder, survey number, area and mutation details.",
+      "Pay the fee displayed by the official portal and download the digitally signed copy. Keep the payment / transaction reference."
+    ],
+    "docs": [
+      "District, taluka and village details",
+      "Gat / Survey number, Khata number or CTS / property-card number",
+      "Registered mobile number for OTP-based login, if using that option",
+      "Payment method accepted by the portal"
+    ],
+    "notes": [
+      "The official FAQ distinguishes the free-view Bhulekh record from the digitally signed extract. Use the signed copy when an official or legal record is required.",
+      "Online mutation data and older historical entries may have different coverage periods. For old records, use e-Records (Archived Documents).",
+      "Do not rely on a screenshot of a record as a substitute for the digitally signed document where certification is required."
+    ],
+    "links": [
+      [
+        "Digital Satbara – Digitally Signed 7/12 / 8A / Ferfar",
+        "https://digitalsatbara.mahabhumi.gov.in/dslr/",
+        "Official signed-copy service"
+      ],
+      [
+        "Maharashtra Bhulekh – View Land Records",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "Official record-view service"
+      ],
+      [
+        "Land Records Department – Services and FAQs",
+        "https://bhumiabhilekh.maharashtra.gov.in/",
+        "Official service instructions"
+      ]
+    ]
+  },
+  "maharashtra-bhu-naksha": {
+    "id": "maharashtra-bhu-naksha",
+    "icon": "📍",
+    "type": "Maharashtra • Cadastral maps",
+    "title": "Maharashtra Bhu Naksha – View a Land Parcel Map",
+    "desc": "Search the official BhuNaksha map by location and plot number; an online map is not a substitute for a formal boundary measurement.",
+    "status": "Official map viewer • parcel availability varies",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra's BhuNaksha service is a government map viewer for cadastral / parcel information where digitised map data is available. Users can select the location, search a plot or parcel number and inspect the map layers and plot information. The map is a reference tool; for a disputed boundary, demarcation or measurement certificate, apply to the competent Land Records office.",
+    "elig": [
+      "A user should know the State, district, taluka, village and plot / parcel number used in the map system.",
+      "The parcel must be included in the digital map data available for the selected area."
+    ],
+    "steps": [
+      "Open the official Maharashtra BhuNaksha viewer.",
+      "Select the district, taluka and village from the location filters.",
+      "Enter the parcel / plot number or select it from the available plot list.",
+      "Inspect the highlighted parcel, adjoining plots and map information.",
+      "Save or print the view for personal reference if the portal permits.",
+      "For a legal boundary dispute, request an official measurement / demarcation through the Land Records Department."
+    ],
+    "docs": [
+      "District, taluka and village",
+      "Gat / Survey / plot number",
+      "Existing 7/12 or property card details for cross-checking"
+    ],
+    "notes": [
+      "A map image does not by itself prove ownership or conclusively settle a boundary dispute.",
+      "Some villages or parcel layers may not be available online; contact the local Land Records office if the plot is missing.",
+      "Use a digitally signed 7/12 / property card separately when a certified ownership record is required."
+    ],
+    "links": [
+      [
+        "Maharashtra BhuNaksha",
+        "https://mahabhunakasha.mahabhumi.gov.in/27/",
+        "Official parcel-map viewer"
+      ],
+      [
+        "Maharashtra Land Records Department",
+        "https://bhumiabhilekh.maharashtra.gov.in/",
+        "Official surveys, records and measurement information"
+      ]
+    ]
+  },
+  "maharashtra-women-farmer-certificate": {
+    "id": "maharashtra-women-farmer-certificate",
+    "icon": "🌾",
+    "type": "Maharashtra • Women Farmer Certificate",
+    "title": "Maharashtra Woman Farmer Certificate – Eligibility and Online Process",
+    "desc": "The Maharashtra Women Farmer Empowerment Act, 2026 recognises eligible women engaged in farming; local-body review is part of the statutory process.",
+    "status": "Maharashtra Act No. 46 of 2026 • check local jurisdiction",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra enacted the Maharashtra Women Farmer Empowerment Act, 2026 (Maharashtra Act No. 46 of 2026), published in the Maharashtra Government Gazette on 22 July 2026. The Act provides for recognition and a Woman Farmer Certificate for qualifying women who are 18 or older and engaged in farming. The statutory process involves the Gram Sabha or the relevant Nagar Panchayat; after a resolution recognising the applicant, the designated officer must issue the certificate within 15 days. The Act's local-jurisdiction provisions should be checked carefully before applying, especially for applicants living in a municipal corporation or other urban area.",
+    "elig": [
+      "The Act defines a woman farmer as a woman aged 18 years or above who is a farmer.",
+      "The Act includes a range of agricultural activity and allied work; its definitions also recognise certain tenant cultivators, landless farmers, agricultural labourers and other qualifying workers.",
+      "For the statutory Gram Panchayat / Nagar Panchayat route, the applicant must be within the relevant local-body jurisdiction and must be engaged in at least one activity recognised by the Act.",
+      "Ownership of agricultural land in the woman's own name is not the only qualifying test under the Act; the actual farming activity and statutory definition matter."
+    ],
+    "steps": [
+      "Read the Maharashtra Women Farmer Empowerment Act, 2026 and the current instructions on the official Department of Agriculture portal.",
+      "Check whether the applicant's residence falls under the Gram Panchayat / Nagar Panchayat route described in the Act. Applicants in other municipal areas should confirm the designated authority before submitting.",
+      "Open the official Mahila Shetkari portal and review the current eligibility and document list.",
+      "Complete the application details accurately. The portal may ask for Aadhaar-based verification, mobile details, residence information and Farmer ID / AgriStack information where applicable.",
+      "Submit the application through the route currently enabled by the portal / designated officer. The application is considered by the relevant Gram Sabha or Nagar Panchayat under the Act.",
+      "Keep the application reference and local-body resolution details. If recognition is approved, the designated officer issues the certificate within 15 days of the resolution.",
+      "If the application is refused or the certificate is not issued within the statutory period, read the Act's appeal provisions and contact the designated / appellate officer."
+    ],
+    "docs": [
+      "Aadhaar details and access to the registered mobile for online verification where requested",
+      "Maharashtra residence proof accepted by the portal",
+      "Evidence of farming or allied agricultural activity",
+      "Farmer ID / AgriStack details, if available or requested by the application form",
+      "Land, tenancy, sharecropping, agricultural labour or other activity records relevant to the applicant's actual work",
+      "Any additional document required by the designated officer or current portal checklist"
+    ],
+    "notes": [
+      "The 15-day certificate period runs from the local-body resolution recognising the applicant; it is not a promise that the certificate will arrive 15 days after the initial online form.",
+      "A certificate establishes woman-farmer recognition under this Act. It does not automatically approve a crop loan, subsidy, insurance claim or every agriculture scheme; each benefit has separate eligibility rules.",
+      "The Gazette provides an appeal route, including a 120-day period in the circumstances described in the Act. Read the exact clause and ask the designated officer before calculating a deadline.",
+      "Do not assume that a land record in the woman's name is mandatory in every case, or that every resident of every urban local body is covered by the same application route."
+    ],
+    "links": [
+      [
+        "Mahila Shetkari Portal – Department of Agriculture",
+        "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service/",
+        "Official certificate information and application route"
+      ],
+      [
+        "Eligibility and Documents",
+        "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service/eligibility/",
+        "Official eligibility guidance"
+      ],
+      [
+        "Apply for Woman Farmer Certificate",
+        "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service/apply/",
+        "Official application page"
+      ],
+      [
+        "Maharashtra Women Farmer Empowerment Act, 2026 – Gazette PDF",
+        "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service/media/documents/Women%20Act%20Gazette%20Marathi.pdf",
+        "Official Maharashtra Gazette, Act No. 46 of 2026"
+      ]
+    ]
+  },
+  "pmayg-gharkul": {
+    "id": "pmayg-gharkul",
+    "icon": "🏠",
+    "type": "India • Rural housing / PMAY-G",
+    "title": "Gharkul Yojana – PMAY-G Rural Housing Assistance",
+    "desc": "Check PMAY-G beneficiary selection, Awaas+ survey information and rural housing status through official government channels.",
+    "status": "Rural housing • selection and survey windows are government-controlled",
+    "updated": "Checked 25 December 2026",
+    "overview": "Pradhan Mantri Awaas Yojana–Gramin (PMAY-G), commonly called Gharkul in many States, supports eligible rural households that are houseless or living in inadequate kutcha housing. Beneficiaries are identified through approved rural-household lists and the Awaas+ process under government rules. It is not a general instant cash application open to every household. Check the Gram Panchayat beneficiary list, current State instructions and the official PMAY-G portal before relying on a third-party 'new registration' link.",
+    "elig": [
+      "The scheme is intended for eligible rural households identified under the prescribed PMAY-G selection and verification process.",
+      "Household housing condition, socio-economic eligibility, exclusion criteria and the approved beneficiary list are considered by the competent authorities.",
+      "A person who already has a pucca house or is excluded under the scheme rules may not qualify.",
+      "The final eligibility decision is subject to field verification, available targets and approval by the authorities."
+    ],
+    "steps": [
+      "Check the PMAY-G portal for the current State / district instructions and available beneficiary-search options.",
+      "Ask the Gram Panchayat or Block Development Office whether the household appears in the current approved or waiting list and whether a fresh survey is officially open.",
+      "If the government has opened an Awaas+ self-survey for the relevant area, use only the official app / process and complete the required Aadhaar face authentication and household details.",
+      "Ensure the household information, address, bank details and housing condition are accurate during verification.",
+      "Track the survey or beneficiary status through the official channel and respond to any field-verification request.",
+      "Do not start construction on the assumption that a payment is approved; wait for official sanction and follow the instalment / construction-stage rules."
+    ],
+    "docs": [
+      "Aadhaar and household-member details as requested by the survey",
+      "Rural residence and Gram Panchayat details",
+      "Bank account details for an approved beneficiary",
+      "Housing-condition information and geo-tagged photographs where the official survey requires them",
+      "Any additional category, disability or land-related records requested by the local authority"
+    ],
+    "notes": [
+      "PMAY-G is for rural areas. Urban housing applications are handled separately under PMAY-U 2.0 and local urban bodies.",
+      "Central unit assistance under PMAY-G is ₹1.20 lakh in plain areas and ₹1.30 lakh in specified North-Eastern / hill areas; State contributions and convergence support may differ. Confirm the applicable amount for the State and sanction.",
+      "The ₹12,000 toilet incentive is a separate SBM-G component subject to its own eligibility and verification; it is not an automatic unrestricted PMAY-G cash bonus.",
+      "Awaas+ survey availability and deadlines can change. Do not promise that a self-survey is open unless the live official notice confirms it."
+    ],
+    "links": [
+      [
+        "PMAY-G – Official Portal",
+        "https://pmayg.nic.in/",
+        "Rural housing scheme and beneficiary information"
+      ],
+      [
+        "PMAY-G / Awaas+ Official System",
+        "https://pmayg.dord.gov.in/",
+        "Rural Development Ministry system and guidelines"
+      ],
+      [
+        "Awaas+ 2024 Self-Survey SOP",
+        "https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf",
+        "Official survey procedure and authentication guidance"
+      ]
+    ]
+  },
+  "pmay-urban-2": {
+    "id": "pmay-urban-2",
+    "icon": "🏙️",
+    "type": "India • Urban housing / PMAY-U 2.0",
+    "title": "Pradhan Mantri Awas Yojana – Urban 2.0",
+    "desc": "Check the urban housing assistance routes, income bands and local-body application process under PMAY-U 2.0.",
+    "status": "Urban households • approval through State / ULB process",
+    "updated": "Checked 25 December 2026",
+    "overview": "PMAY-U 2.0 supports eligible urban households through its notified housing-assistance verticals. The official operational guidelines define EWS, LIG and MIG income bands and require the family to meet the no-pucca-house and other conditions. Applications are verified through the State, Urban Local Body and scheme system; a third-party site cannot guarantee that a house or subsidy will be approved.",
+    "elig": [
+      "The household must fall within the scheme's notified EWS, LIG or MIG income category. The current guideline bands are EWS up to ₹3 lakh annual household income, LIG above ₹3 lakh up to ₹6 lakh, and MIG above ₹6 lakh up to ₹9 lakh, subject to State rules.",
+      "The eligible family must not own a pucca house anywhere in India, as required by the scheme guidelines.",
+      "A household that received a house under a Central, State or local-government housing scheme in the preceding 20 years is generally not eligible under PMAY-U 2.0.",
+      "The competent ULB and State verify the application and check for duplication with PMAY-G and other housing support."
+    ],
+    "steps": [
+      "Open the PMAY-U 2.0 official portal and read the current vertical, eligibility and application instructions.",
+      "Confirm that the property / household falls within an urban local-body jurisdiction.",
+      "Check household income, housing ownership and any previous government housing benefit before starting an application.",
+      "Use the application route currently authorised by the State / ULB and complete Aadhaar and household verification as instructed.",
+      "Upload the documents requested by the live application and submit the form.",
+      "Save the application reference and follow ULB scrutiny, verification and sanction updates."
+    ],
+    "docs": [
+      "Aadhaar / Aadhaar Virtual ID details for eligible family members, as required",
+      "Household income evidence and category details",
+      "Current urban residence and contact details",
+      "Bank account information for the approved beneficiary",
+      "Declaration and records relating to existing house ownership or previous housing-scheme benefits",
+      "Land / construction / property details relevant to the chosen vertical"
+    ],
+    "notes": [
+      "PMAY-U 2.0 is not a universal free-house entitlement. Eligibility, vertical, beneficiary contribution, sanction and construction / purchase conditions apply.",
+      "Do not use a rural PMAY-G application for an urban household or vice versa.",
+      "The live State / ULB notice is the final source for local application dates, portal availability and documents."
+    ],
+    "links": [
+      [
+        "PMAY-Urban – Ministry of Housing and Urban Affairs",
+        "https://pmay-urban.gov.in/",
+        "Official PMAY-U 2.0 portal"
+      ],
+      [
+        "PMAY-U 2.0 Operational Guidelines",
+        "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+        "Official eligibility and scheme rules"
+      ]
+    ]
+  },
+  "ganesh-mandal-permission": {
+    "id": "ganesh-mandal-permission",
+    "icon": "🪔",
+    "type": "Maharashtra • Local festival permissions",
+    "title": "Ganesh Mandal Permission – Local Police and Civic Approvals",
+    "desc": "Understand the permissions that may be needed for a temporary Ganesh mandal; the application route depends on the city and local authority.",
+    "status": "Local-authority process • no single statewide application confirmed",
+    "updated": "Checked 25 December 2026",
+    "overview": "Permission for a Ganesh mandal or temporary public festival installation is handled according to the location and the authorities responsible for public space, traffic, fire safety, electricity and law-and-order. Maharashtra does not have one verified public application form that replaces every local permission in every city. Some municipal bodies may provide a one-window online workflow, while another city may ask organisers to approach the local police station and civic office. Always follow the current district / city festival notice.",
+    "elig": [
+      "The application should be made by the authorised organiser or office-bearer of the mandal.",
+      "The proposed site must be available for the intended use and must not obstruct roads, footpaths, emergency access or public facilities.",
+      "Permission depends on local police, municipal / council, fire and other competent-authority conditions."
+    ],
+    "steps": [
+      "Identify the exact jurisdiction: Municipal Corporation, Municipal Council / Nagar Panchayat, Gram Panchayat and the local police station.",
+      "Check the current Ganeshotsav notice on the local police and civic-body websites. Use a one-window online portal only if the relevant city authority has officially announced it.",
+      "Prepare the mandal registration / organiser details, proposed location, site plan and landowner or premises consent where required.",
+      "Submit the application to the designated police / civic authority and complete any fire, electrical, traffic, public-space or sound-related permission that the authority requires.",
+      "Follow the written permission conditions for installation, sound levels, timings, procession route, crowd management and removal of the temporary structure.",
+      "Keep the approval copy at the site and comply with any inspection or direction from the authorities."
+    ],
+    "docs": [
+      "Mandal name and details of responsible office-bearers",
+      "Organiser identity and contact information",
+      "Exact site address and a simple site / layout plan",
+      "Landowner / premises consent where applicable",
+      "Previous permission or registration details, if requested",
+      "Fire-safety, electrical, traffic, sound or procession details required by the local authority"
+    ],
+    "notes": [
+      "The checklist and permission portal differ by city and year. Do not advertise a Nagpur, Pune or other city's portal as a statewide Maharashtra application.",
+      "No online submission link is listed here as a universal application because local one-window availability must be confirmed with the relevant civic body.",
+      "Permission for a public mandal does not automatically authorise a road closure, loudspeaker use, procession or electrical connection; separate conditions may apply."
+    ],
+    "links": [
+      [
+        "Maharashtra Police – Official Website",
+        "https://www.mahapolice.gov.in/",
+        "Police notices and official district / commissionerate contacts"
+      ],
+      [
+        "Aaple Sarkar – Maharashtra Citizen Services",
+        "https://aaplesarkar.mahaonline.gov.in/",
+        "Directory of notified State services; not a universal mandal-permission form"
+      ]
+    ]
+  },
+  "maha-id-mahasarathi": {
+    "id": "maha-id-mahasarathi",
+    "icon": "🪪",
+    "type": "Maharashtra • MahaSarathi digital identity",
+    "title": "Maha ID Card – MahaSarathi Citizen Profile",
+    "desc": "Create or access the MahaSarathi citizen profile and review the Maha ID / card option shown by the official platform.",
+    "status": "Maharashtra digital citizen platform • service-specific use",
+    "updated": "Checked 25 December 2026",
+    "overview": "MahaSarathi is Maharashtra's integrated digital citizen platform. The official portal describes Maha ID as a unique identifier connected with a citizen profile that can be used across supported State services. It should not be treated as a replacement for Aadhaar, a physical residence certificate or a universal entitlement card. The exact profile, login and downloadable-card options are controlled by the live MahaSarathi portal.",
+    "elig": [
+      "The platform is intended for Maharashtra residents who create or access a citizen profile using the authentication methods offered by the State.",
+      "Some linked services may have their own age, residence, category or scheme eligibility conditions even after a Maha ID exists."
+    ],
+    "steps": [
+      "Open the official MahaSarathi portal and choose the citizen registration or login option.",
+      "Read the portal's privacy notice and complete the identity / mobile authentication requested by the system.",
+      "Create or review the citizen profile, ensuring that personal details match the supporting records.",
+      "Locate the Maha ID shown in the profile and note it securely.",
+      "If the portal provides a MahaSarathi Card / download action in the profile, use that official option and save the PDF.",
+      "When another government service asks for a Maha ID, follow that service's own instructions rather than assuming the ID alone completes its application."
+    ],
+    "docs": [
+      "Aadhaar or other identity details requested by the official registration flow",
+      "Access to the mobile number used for OTP / authentication",
+      "Accurate name, date of birth and address information",
+      "Additional documents only if required by a linked service"
+    ],
+    "notes": [
+      "Maha ID is a platform identity; it does not itself approve a scholarship, pension, subsidy, certificate or other government benefit.",
+      "Use only the official maharashtra.gov.in portal. Avoid lookalike websites and do not pay an unofficial agent to generate an ID.",
+      "Portal screens and card-download options can change; follow the current official interface."
+    ],
+    "links": [
+      [
+        "MahaSarathi – Government of Maharashtra",
+        "https://mahasarathi.maharashtra.gov.in/",
+        "Official citizen platform"
+      ],
+      [
+        "Maharashtra Government – Citizen Services",
+        "https://aaplesarkar.mahaonline.gov.in/",
+        "Separate notified-service portal"
+      ]
+    ]
+  },
+  "lpg-subsidy-status": {
+    "id": "lpg-subsidy-status",
+    "icon": "🔥",
+    "type": "India • LPG DBT / subsidy status",
+    "title": "LPG Gas Subsidy – Check DBT and Bank-Seeding Status",
+    "desc": "Check subsidy credit through your LPG company and verify Aadhaar-bank mapping where required; not every LPG customer receives a subsidy.",
+    "status": "Eligibility and subsidy amount depend on current scheme rules",
+    "updated": "Checked 25 December 2026",
+    "overview": "LPG subsidy, where available, is credited through the applicable oil-marketing-company and Direct Benefit Transfer process. PMUY beneficiaries who do not receive an expected subsidy are advised to verify Aadhaar seeding with the bank and the correct active account in the NPCI mapper. A subsidy credit is not guaranteed for every LPG connection, and the amount / duration depends on current Central Government notifications and beneficiary eligibility.",
+    "elig": [
+      "The consumer must have a valid LPG connection with the relevant oil marketing company.",
+      "A subsidy is payable only when the connection and household satisfy the current notified scheme conditions.",
+      "For Aadhaar-based DBT, the Aadhaar-bank mapping and active beneficiary bank account must be correct where the scheme requires them."
+    ],
+    "steps": [
+      "Identify the connection provider (Indane, Bharatgas or HP Gas) and keep the consumer number ready.",
+      "Open the official MyLPG provider directory and proceed to the provider's consumer login / subsidy enquiry facility.",
+      "Check refill history and the subsidy / DBT status shown by the oil company.",
+      "If an eligible PMUY subsidy is missing, ask the bank to verify Aadhaar seeding and whether the correct account is enabled in the NPCI mapper.",
+      "Use NPCI's official BASE service to check Aadhaar mapping status, where available, and contact the LPG distributor if the status is incorrect.",
+      "Raise a complaint with the oil company or PMUY helpdesk if the bank and connection details are correct but the credit remains unresolved."
+    ],
+    "docs": [
+      "LPG consumer number and registered mobile number",
+      "Aadhaar details where required for DBT",
+      "Bank account details and access to the bank's official confirmation",
+      "Refill transaction / cash memo or subsidy reference, if available"
+    ],
+    "notes": [
+      "Do not promise a fixed subsidy amount for every customer. Check the current government notification for the relevant connection category and period.",
+      "PMUY guidance specifically asks beneficiaries to verify Aadhaar seeding and NPCI mapping if subsidy is not received.",
+      "Never share the LPG OTP, bank OTP, UPI PIN or internet-banking password with an agent or caller."
+    ],
+    "links": [
+      [
+        "MyLPG – Official OMC Directory",
+        "https://www.mylpg.in/",
+        "Select Indane, Bharatgas or HP Gas"
+      ],
+      [
+        "PMUY – Official FAQs",
+        "https://www.pmuy.gov.in/faq.html",
+        "Subsidy, bank-seeding and helpdesk guidance"
+      ],
+      [
+        "NPCI – Official Website / BASE",
+        "https://www.npci.org.in/",
+        "Aadhaar mapping and DBT information"
+      ]
+    ]
+  },
+  "mgnrega-job-card": {
+    "id": "mgnrega-job-card",
+    "icon": "🌱",
+    "type": "India • Rural employment guarantee",
+    "title": "MGNREGA / NREGA – Job Card and Work Demand",
+    "desc": "Apply for a rural household job card through the Gram Panchayat and check job-card, work and payment information on the official portal.",
+    "status": "Rural household entitlement • local verification required",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), often called NREGA, provides a legal framework for wage employment to rural households whose adult members volunteer for unskilled manual work. A job card records the household's registered adult members. Registration is made through the Gram Panchayat; the official portal is useful for checking public records, job cards, muster rolls and payment information.",
+    "elig": [
+      "A rural household whose adult members are willing to undertake unskilled manual work may apply for registration.",
+      "An adult means a person who has completed 18 years of age.",
+      "The entitlement of up to 100 days of wage employment in a financial year is for the registered rural household, subject to the Act and applicable rules, not 100 days for each member."
+    ],
+    "steps": [
+      "Apply for household registration at the local Gram Panchayat, using the prescribed form or plain paper as permitted by the State.",
+      "Provide the names and details of adult household members who are willing to do unskilled manual work.",
+      "The Gram Panchayat verifies residence and applicant details. The official FAQ says eligible job cards should be issued within a fortnight after verification.",
+      "Keep the job card safely with the household and check that all eligible adult members are correctly entered.",
+      "When work is required, submit a dated demand for work to the Gram Panchayat / programme office and keep the receipt.",
+      "Use the official MGNREGA portal to check job-card details, work records and wage / muster-roll information."
+    ],
+    "docs": [
+      "Household and adult-member details",
+      "Rural residence information for the relevant Gram Panchayat",
+      "Photographs and identity / address details as requested by the local process",
+      "Bank or post-office account details for wage payment after work is allotted"
+    ],
+    "notes": [
+      "The job-card application is made to the Gram Panchayat; a website link does not replace local registration and verification.",
+      "An eligible household may demand work under the Act. Keep proof of the date of the work-demand application.",
+      "Do not pay anyone for a job card. The official FAQ says the cost of issuing the job card is borne as programme expenditure."
+    ],
+    "links": [
+      [
+        "MGNREGA – Official Portal",
+        "https://nrega.dord.gov.in/",
+        "Job-card, work and public-report information"
+      ],
+      [
+        "Ministry of Rural Development – MGNREGA FAQs",
+        "https://rural.gov.in/sites/default/files/MGNREGA_FAQ_ENGLISH.pdf",
+        "Official job-card and work-demand guidance"
+      ]
+    ]
+  },
+  "e-shram-registration": {
+    "id": "e-shram-registration",
+    "icon": "🧰",
+    "type": "India • Unorganised worker database",
+    "title": "e-Shram Card – Registration and Profile Update",
+    "desc": "Eligible unorganised workers can register through the Ministry of Labour's e-Shram portal using Aadhaar authentication.",
+    "status": "Central worker database • registration is not an automatic cash benefit",
+    "updated": "Checked 25 December 2026",
+    "overview": "e-Shram is the Ministry of Labour and Employment's national database for unorganised workers. The portal allows eligible workers to register and maintain a Universal Account Number (UAN) profile. Registration helps build a verified worker database and can support access to notified programmes, but the card by itself does not promise a monthly pension, insurance payment or direct cash grant.",
+    "elig": [
+      "The applicant should be engaged in unorganised work and meet the portal's current eligibility and exclusion rules.",
+      "The official FAQ states that there is no income ceiling for registration, but an income-tax payer is not eligible under the stated criteria.",
+      "The live portal should be checked for current age, EPFO / ESIC and other exclusion conditions before applying."
+    ],
+    "steps": [
+      "Open the official e-Shram portal and choose Register on e-Shram.",
+      "Enter the Aadhaar-linked mobile number and complete OTP authentication, or visit an authorised CSC / SSK for biometric registration if the mobile is not linked.",
+      "Enter occupation, address, education, skill and bank details accurately.",
+      "Review the declaration and submit the registration.",
+      "Save the UAN and download the e-Shram card from the official account.",
+      "Use the update / login option if mobile, address, occupation or bank details later change."
+    ],
+    "docs": [
+      "Aadhaar number",
+      "Aadhaar-linked mobile number, or biometric assistance through an authorised CSC / SSK",
+      "Bank account and IFSC details",
+      "Occupation and address information"
+    ],
+    "notes": [
+      "e-Shram registration is free on the official portal.",
+      "e-Shram is a worker database and is not the same as Maharashtra construction-worker registration with MBOCWWB; a construction worker seeking Board welfare benefits may need the separate Board registration.",
+      "Do not believe messages promising a guaranteed monthly payment solely for creating an e-Shram card."
+    ],
+    "links": [
+      [
+        "e-Shram – Official Registration Portal",
+        "https://eshram.gov.in/",
+        "Ministry of Labour and Employment"
+      ],
+      [
+        "e-Shram – Official FAQs",
+        "https://eshram.gov.in/faqs",
+        "Eligibility and documents"
+      ],
+      [
+        "e-Shram – Help / Grievance",
+        "https://gms.eshram.gov.in/",
+        "Official grievance portal"
+      ]
+    ]
+  },
+  "ayushman-bharat-card": {
+    "id": "ayushman-bharat-card",
+    "icon": "🏥",
+    "type": "India • PM-JAY health coverage",
+    "title": "Ayushman Bharat PM-JAY – Check Eligibility and Get a Card",
+    "desc": "Search the official beneficiary database and follow the authorised verification process; a card is issued only after eligibility is confirmed.",
+    "status": "Beneficiary-based • eligibility must be verified",
+    "updated": "Checked 25 December 2026",
+    "overview": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY) provides health-cover benefits to eligible beneficiary families through empanelled hospitals. The official beneficiary portal supports beneficiary search, identification and card-related services. Having an Aadhaar card or applying online does not automatically make every person eligible. State health-scheme arrangements may also affect the applicable route in Maharashtra.",
+    "elig": [
+      "The applicant must be included in the eligible PM-JAY / State beneficiary database or otherwise qualify under a currently notified State arrangement.",
+      "Eligibility must be checked using the official beneficiary system and the documents / identity details requested there.",
+      "The use of benefits is subject to the scheme package, hospital empanelment and applicable verification."
+    ],
+    "steps": [
+      "Open the official PM-JAY beneficiary portal and choose the search / beneficiary option.",
+      "Select the State and search using the method currently offered, such as family details, Aadhaar, ration-card reference or another permitted identifier.",
+      "If a matching family is found, complete the portal's identity verification and e-KYC steps.",
+      "Follow the authorised card-generation process and download the card only after approval is shown.",
+      "For hospital admission or a mismatch, contact the Ayushman Mitra / State Health Agency at an empanelled hospital."
+    ],
+    "docs": [
+      "Aadhaar or another identity document accepted by the portal",
+      "Ration-card / family reference or beneficiary details for searching",
+      "Mobile access for OTP or other verification",
+      "Additional State-specific evidence if requested by the Health Agency"
+    ],
+    "notes": [
+      "Do not advertise the Ayushman card as available to every person without eligibility verification.",
+      "The card itself is not a cash transfer; covered treatment is subject to scheme rules and empanelled providers.",
+      "Check the portal for current State / district eligibility and hospital information."
+    ],
+    "links": [
+      [
+        "PM-JAY Beneficiary Portal",
+        "https://beneficiary.nha.gov.in/",
+        "Official beneficiary search and card process"
+      ],
+      [
+        "National Health Authority – PM-JAY",
+        "https://pmjay.gov.in/",
+        "Scheme information and support"
+      ]
+    ]
+  },
+  "abha-health-id": {
+    "id": "abha-health-id",
+    "icon": "🩺",
+    "type": "India • Digital health identity",
+    "title": "ABHA Health ID – Create and Manage Your Health Account",
+    "desc": "Create an Ayushman Bharat Health Account for digital health-record linking; ABHA is not an insurance card or a promise of free treatment.",
+    "status": "Digital health identity • voluntary account",
+    "updated": "Checked 25 December 2026",
+    "overview": "ABHA (Ayushman Bharat Health Account) is a digital health identity under the Ayushman Bharat Digital Mission. It helps a person identify and link health records across participating digital-health systems when the person chooses to do so. ABHA is different from an Ayushman Bharat PM-JAY beneficiary card: creating an ABHA number does not itself provide insurance or free hospital treatment.",
+    "elig": [
+      "A person who wishes to create a digital health identity may follow the authentication and registration options made available by the ABDM platform.",
+      "The applicant should control the mobile / identity authentication method used during registration.",
+      "Linking medical records is subject to the individual's consent and the participation of the relevant health facility or service."
+    ],
+    "steps": [
+      "Open the official ABHA / ABDM portal.",
+      "Choose the create ABHA option and read the privacy and consent information.",
+      "Complete the identity and mobile authentication method offered by the live portal.",
+      "Review personal details and create the ABHA address / number as prompted.",
+      "Store the ABHA details securely and link records only when you understand and consent to the requested access.",
+      "Use the portal's account options to manage or revoke record-linking permissions where supported."
+    ],
+    "docs": [
+      "Aadhaar or another identity method accepted by the current portal",
+      "Mobile number for authentication",
+      "Basic personal details required by the application"
+    ],
+    "notes": [
+      "ABHA is not a PM-JAY eligibility certificate and does not independently grant cashless treatment.",
+      "Sharing a health record should be consent-based. Do not give an unknown caller your OTP or access credentials.",
+      "The exact account creation and privacy options may be updated by ABDM."
+    ],
+    "links": [
+      [
+        "ABHA – Official Portal",
+        "https://abha.abdm.gov.in/",
+        "Create / access ABHA"
+      ],
+      [
+        "Ayushman Bharat Digital Mission",
+        "https://abdm.gov.in/",
+        "Official programme and privacy information"
+      ]
+    ]
+  },
+  "apaar-id": {
+    "id": "apaar-id",
+    "icon": "🎓",
+    "type": "India • Student academic identity",
+    "title": "APAAR ID – Student Academic Identity",
+    "desc": "APAAR ID is generated through the school / institution verification process with consent; it is not a standalone public card-order application.",
+    "status": "School / institution-led process • consent required",
+    "updated": "Checked 25 December 2026",
+    "overview": "APAAR (Automated Permanent Academic Account Registry) provides a unique academic identity for students within India's education ecosystem. The official FAQ describes a school-led process: student details are verified, parental consent is obtained for a minor, identity is authenticated and the ID is created. The generated ID is made available in DigiLocker. Students should contact their school or institution rather than submit personal details to an unofficial 'instant APAAR card' website.",
+    "elig": [
+      "The student must be registered in the education system used by the school / institution.",
+      "The student's name in school / UDISE+ records should match the Aadhaar details used for verification.",
+      "The official FAQ identifies the student PEN as a mandatory prerequisite.",
+      "Parental consent is required when the student is a minor, following the current school instructions."
+    ],
+    "steps": [
+      "Ask the school / institution's APAAR nodal officer whether the student record is ready for generation.",
+      "Check the student's name, date of birth, gender and PEN in the school / UDISE+ record.",
+      "Provide the consent form required by the school; a parent or guardian must consent for a minor.",
+      "Complete the authentication process through the authorised school workflow.",
+      "After successful generation, check the student's DigiLocker Issued Documents section for the APAAR ID card.",
+      "If the ID is not generated, ask the school to check its APAAR / UDISE+ status rather than applying repeatedly."
+    ],
+    "docs": [
+      "Student name and date of birth as recorded by the school",
+      "PEN / student identifier",
+      "Aadhaar details required for matching and authentication",
+      "Parent / guardian consent for a minor",
+      "Mobile and family details required by the school process"
+    ],
+    "notes": [
+      "APAAR generation is not the same as a direct public application to order a plastic card.",
+      "A mismatch between the school record and Aadhaar may need to be corrected before generation.",
+      "The school / institution is the primary route for checking generation status."
+    ],
+    "links": [
+      [
+        "APAAR – Official Portal",
+        "https://apaar.education.gov.in/",
+        "Student academic identity information"
+      ],
+      [
+        "APAAR – Official FAQs",
+        "https://apaar.education.gov.in/faqs",
+        "Consent, prerequisites and generation steps"
+      ],
+      [
+        "DigiLocker",
+        "https://www.digilocker.gov.in/",
+        "Access issued APAAR documents when available"
+      ]
+    ]
+  },
+  "sbm-g-ihhl-toilet": {
+    "id": "sbm-g-ihhl-toilet",
+    "icon": "🚻",
+    "type": "India • Rural sanitation / SBM-G",
+    "title": "Individual Household Toilet – SBM-G ₹12,000 Incentive",
+    "desc": "The ₹12,000 support is an incentive for specified eligible rural households, not a universal free-toilet payment.",
+    "status": "Rural households only • local verification and eligibility apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "Under the Swachh Bharat Mission–Gramin (SBM-G) guidelines, an incentive of ₹12,000 for construction of an Individual Household Latrine (IHHL) is continued for eligible new households. The official FAQ identifies all BPL households and specified APL groups. The amount is an incentive to encourage toilet construction and use; it is not necessarily reimbursement of the total construction cost and is not available to every household.",
+    "elig": [
+      "All eligible Below Poverty Line (BPL) rural households are included under the stated SBM-G criteria.",
+      "Identified APL categories include Scheduled Caste / Scheduled Tribe households, small and marginal farmers, landless labourers with homestead, households with a person with disability and women-headed households.",
+      "The household must meet the applicable scheme and local verification requirements, including the status of an existing toilet."
+    ],
+    "steps": [
+      "Contact the Gram Panchayat or Block / Rural Development office and ask whether the household is eligible under the current SBM-G IHHL process.",
+      "Confirm that the household falls within one of the eligible categories and that the toilet requirement is accepted by the implementing authority.",
+      "Follow the local instructions for submitting household, bank and eligibility details before construction or payment approval.",
+      "Complete construction according to the technical and sanitation requirements communicated by the authority.",
+      "Cooperate with the verification / functionality process and keep the approved bank details and acknowledgement.",
+      "Check the status with the Gram Panchayat / Block office; use official SBM-G information for scheme rules."
+    ],
+    "docs": [
+      "Household and rural residence details",
+      "BPL or relevant eligible APL-category proof",
+      "Bank account details of the eligible household member",
+      "Aadhaar / identity information where requested",
+      "Toilet-site and verification information requested by the implementing authority"
+    ],
+    "notes": [
+      "₹12,000 is a scheme incentive, not a guaranteed payment to every person who builds a toilet.",
+      "The Central Government FAQ describes the eligible categories; local authorities confirm the current beneficiary and construction requirements.",
+      "Do not pay an agent for a guaranteed SBM-G incentive or rely on a private form claiming universal ₹12,000 approval."
+    ],
+    "links": [
+      [
+        "Swachh Bharat Mission – Gramin FAQs",
+        "https://swachhbharatmission.ddws.gov.in/faq",
+        "Official ₹12,000 IHHL eligibility guidance"
+      ],
+      [
+        "Department of Drinking Water and Sanitation",
+        "https://jalshakti-ddws.gov.in/",
+        "Official rural sanitation department"
+      ]
+    ]
+  },
+  "samagra-id-madhya-pradesh": {
+    "id": "samagra-id-madhya-pradesh",
+    "icon": "🆔",
+    "type": "Madhya Pradesh • Samagra Social Security Mission",
+    "title": "Samagra ID – Madhya Pradesh Family and Member ID",
+    "desc": "MP residents can access Samagra family and member records; this is a Madhya Pradesh system, not a Maharashtra ID.",
+    "status": "Madhya Pradesh residents only",
+    "updated": "Checked 25 December 2026",
+    "overview": "Samagra is the Government of Madhya Pradesh's family and social-security identity system. It uses an 8-digit Family ID and a 9-digit Member ID for individual members. The portal supports family / member searches, registration, updates and Aadhaar e-KYC. It is intended for Madhya Pradesh residents and should not be presented as a Maharashtra government card.",
+    "elig": [
+      "The service is for families and members resident in Madhya Pradesh under the State's Samagra registration system.",
+      "A citizen seeking a scheme through a linked MP portal may need an active Samagra record and completed Aadhaar e-KYC.",
+      "Mobile and family details should match the existing Samagra record before using linked application services."
+    ],
+    "steps": [
+      "Open the official Samagra portal and search for an existing family or member record first.",
+      "If a record is found, check the Family ID and Member ID and use the available e-KYC / update options.",
+      "For a new family or member entry, follow the portal or local urban-body / Gram Panchayat instructions for registration.",
+      "Complete Aadhaar e-KYC through the authorised route and allow time for the status to update.",
+      "For bank-linked scheme applications, complete the separate SAMAST profile only after the Samagra record and e-KYC are valid."
+    ],
+    "docs": [
+      "Madhya Pradesh residence and household details",
+      "Aadhaar details for e-KYC",
+      "Mobile number linked with the Samagra record",
+      "Family-member information and supporting documents for any correction"
+    ],
+    "notes": [
+      "Samagra ID is State-specific and is not the same as Aadhaar, Maha ID or a Maharashtra ration-card number.",
+      "An ID does not automatically approve a scheme; individual schemes use their own eligibility and application rules.",
+      "The State portal may take time to reflect a completed e-KYC or correction."
+    ],
+    "links": [
+      [
+        "Samagra – Madhya Pradesh Official Portal",
+        "https://samagra.gov.in/",
+        "Family and member records"
+      ],
+      [
+        "MP Samast – Applicant Profile",
+        "https://samast.mponline.gov.in/portal/SamagraRegister",
+        "Linked scheme-profile process"
+      ]
+    ]
+  },
+  "nsp-otr-registration": {
+    "id": "nsp-otr-registration",
+    "icon": "🎒",
+    "type": "India • National Scholarship Portal",
+    "title": "NSP One Time Registration (OTR) – Student Guide",
+    "desc": "Complete the free OTR required for many NSP scholarship applications; OTR creation alone is not a scholarship application.",
+    "status": "Free OTR • scholarship applications have separate windows",
+    "updated": "Checked 25 December 2026",
+    "overview": "The National Scholarship Portal (NSP) uses One Time Registration (OTR) to identify students applying for eligible scholarships. The official OTR guidelines state that a valid mobile number is required and no fee is charged for OTR. After registration, the student must still select and submit a separate scholarship application when the relevant scheme's application window is open.",
+    "elig": [
+      "A student who intends to apply for a scholarship hosted on NSP or a linked portal may complete OTR.",
+      "The student needs an active mobile number for the registration and reference process.",
+      "Aadhaar and face-authentication requirements must be completed through the current official instructions."
+    ],
+    "steps": [
+      "Open the official NSP OTR registration page and read the current instructions.",
+      "Enter the student's basic information and active mobile number to generate the OTR reference.",
+      "Install the official NSP OTR app and Aadhaar FaceRD app if instructed by the portal.",
+      "Complete face authentication using the reference number sent to the registered mobile.",
+      "Save the generated OTR and use it to sign in when a scholarship scheme is open.",
+      "Choose the correct scholarship, check its eligibility and submit a separate application with the required documents."
+    ],
+    "docs": [
+      "Student Aadhaar details as required by the current OTR process",
+      "Active mobile number",
+      "Access to the official NSP OTR and Aadhaar FaceRD apps if required",
+      "Scholarship-specific academic, income, category and bank documents for the later application"
+    ],
+    "notes": [
+      "OTR is free. Do not pay an agent to generate an OTR.",
+      "OTR generation does not mean that a scholarship application has been filed or approved.",
+      "Scholarship opening dates, eligibility and required certificates vary by scheme and academic year."
+    ],
+    "links": [
+      [
+        "NSP – OTR Registration",
+        "https://scholarships.gov.in/otrapplication/",
+        "Official One Time Registration"
+      ],
+      [
+        "National Scholarship Portal",
+        "https://scholarships.gov.in/",
+        "Scholarship applications and status"
+      ]
+    ]
+  },
+  "pmfby-crop-insurance": {
+    "id": "pmfby-crop-insurance",
+    "icon": "🌱",
+    "type": "India • Farmer crop insurance",
+    "title": "PM Fasal Bima Yojana 2026 – Crop Insurance Application",
+    "desc": "Check notified crops, areas and enrolment cut-off dates before applying; deadlines are season- and State-specific.",
+    "status": "Seasonal enrolment • local notification controls availability",
+    "updated": "Checked 25 December 2026",
+    "overview": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop-insurance cover for notified crops and areas under the scheme. A farmer must check whether the crop and village / district are notified for the relevant season and apply before the notified cut-off date. The portal also provides premium-calculation, application-status and crop-loss grievance facilities. A generic '2026 last date' cannot be applied to every crop or State.",
+    "elig": [
+      "The farmer must meet PMFBY rules for the notified crop, area and season.",
+      "Land and cultivation details must be recorded accurately. Tenant / sharecropper eligibility and proof requirements follow the current scheme and State notification.",
+      "The application must be submitted within the cut-off date notified for the particular crop and season."
+    ],
+    "steps": [
+      "Open the PMFBY portal and select the Farmer Corner / application option.",
+      "Check the current State, district, season and notified-crop information before starting.",
+      "Use the premium calculator and read the sum-insured and coverage details for the chosen crop.",
+      "Apply through the official portal or an authorised bank / CSC channel, following the permitted route for the farmer category.",
+      "Check the application status and keep the policy / acknowledgement number.",
+      "If crop loss occurs, report it within the policy's prescribed time and use the official grievance / helpline channel."
+    ],
+    "docs": [
+      "Aadhaar and farmer identity details",
+      "Bank account information",
+      "Land / cultivation records or lease / cultivation evidence accepted under the State notification",
+      "Sowing and crop details",
+      "Mobile number and application / policy reference"
+    ],
+    "notes": [
+      "There is no single nationwide application deadline for every 2026 crop. The State / district / season notification controls the last date.",
+      "Insurance is available only for notified crops and areas and is subject to premium payment, verification and policy terms.",
+      "The PMFBY portal lists the Krishi Rakshak helpline 14447 for queries, grievances and reporting crop loss; confirm the current instructions before relying on a time limit."
+    ],
+    "links": [
+      [
+        "PMFBY – Official Portal",
+        "https://pmfby.gov.in/",
+        "Farmer Corner, calculator and status"
+      ],
+      [
+        "PMFBY – Application Status",
+        "https://pmfby.gov.in/farmerClaim",
+        "Official policy / claim information"
+      ],
+      [
+        "Ministry of Agriculture and Farmers Welfare",
+        "https://agriwelfare.gov.in/",
+        "Scheme notices and agricultural information"
+      ]
+    ]
+  },
+  "haryana-inter-caste-marriage-incentive": {
+    "id": "haryana-inter-caste-marriage-incentive",
+    "icon": "💍",
+    "type": "Haryana • Inter-caste marriage incentive",
+    "title": "Haryana Inter-Caste Marriage Incentive – ₹2.5 Lakh Scheme",
+    "desc": "The current Haryana scheme page describes ₹2.5 lakh assistance for eligible couples; it is not a pan-India or Maharashtra scheme.",
+    "status": "Haryana residents only • conditions and sanction apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "Haryana's Mukhya Mantri Samajik Samrasta Antarjatiya Vivah Shagun Yojana describes a total incentive of ₹2,50,000 for eligible inter-caste couples. The current scheme page states that ₹1,25,000 is transferred to the joint account after approval and the remaining ₹1,25,000 is placed in the joint account with a three-year lock-in. This is a Haryana State scheme, and the claim is subject to verification and sanction by the District Welfare Officer.",
+    "elig": [
+      "Both spouses must be Indian citizens.",
+      "One spouse must belong to a Scheduled Caste and be a permanent resident of Haryana.",
+      "The scheme is for the first marriage and the couple must not have taken a similar benefit under the scheme.",
+      "The couple must satisfy the marriage-registration and other proof requirements in the current notification."
+    ],
+    "steps": [
+      "Read the current scheme page published by Haryana's Social Justice / Welfare Department.",
+      "Register or sign in to the Haryana SARAL portal and search for the inter-caste marriage scheme service.",
+      "Complete the application within the current permitted period. The scheme page allows an application within three years of the marriage date.",
+      "Upload the registered marriage certificate and the caste / Haryana residence and identity documents requested by the portal.",
+      "Submit the form and save the acknowledgement for District Welfare Officer verification.",
+      "Track the decision and follow the instructions for the joint bank account and any further verification."
+    ],
+    "docs": [
+      "Registered marriage certificate",
+      "Scheduled Caste certificate of the eligible Haryana-resident spouse",
+      "Haryana permanent-residence proof",
+      "Identity and citizenship proof of both spouses",
+      "Joint bank account details",
+      "Declaration / affidavit regarding first marriage and non-receipt of similar benefit, as required"
+    ],
+    "notes": [
+      "The scheme is for Haryana and must not be advertised as a Maharashtra government ₹2.5 lakh scheme.",
+      "The amount and lock-in arrangement are taken from the current Haryana department scheme page; final payment is subject to scrutiny and sanction.",
+      "Older pages may show a lower historic amount. Follow the latest official notification and SARAL service form."
+    ],
+    "links": [
+      [
+        "Haryana – Current Inter-Caste Marriage Scheme",
+        "https://sewa.haryana.gov.in/mukhya-mantri-samajik-samrasta-antarjatiya-vivah-shagun-yojana-5050/",
+        "Official ₹2.5 lakh scheme details"
+      ],
+      [
+        "Haryana SARAL Portal",
+        "https://saralharyana.gov.in/",
+        "Official application portal"
+      ],
+      [
+        "Haryana Social Justice / Welfare Department",
+        "https://sewa.haryana.gov.in/",
+        "Department scheme information"
+      ]
+    ]
+  },
+  "up-sewayojan-jobseeker": {
+    "id": "up-sewayojan-jobseeker",
+    "icon": "🧑‍💼",
+    "type": "Uttar Pradesh • Employment exchange",
+    "title": "UP Sewayojan – Jobseeker Registration and Employment Services",
+    "desc": "Register a jobseeker profile and search employment services on Sewayojan; the claimed ₹1,500 unemployment allowance is not confirmed as a current universal benefit.",
+    "status": "Uttar Pradesh portal • no guaranteed ₹1,500 payment",
+    "updated": "Checked 25 December 2026",
+    "overview": "Sewayojan is Uttar Pradesh's employment-services portal for jobseekers and employers. It provides jobseeker registration and employment-related information. The portal should not be described as an active ₹1,500-per-month unemployment allowance unless a current official Government of Uttar Pradesh notification and application service specifically confirms that benefit. This guide covers the verifiable jobseeker-registration route only.",
+    "elig": [
+      "The portal is intended for jobseekers seeking employment services in Uttar Pradesh.",
+      "The applicant should provide accurate identity, education, address, mobile and employment-preference details.",
+      "Specific vacancies, job fairs and government programmes may have separate domicile, qualification, age and category conditions."
+    ],
+    "steps": [
+      "Open the official Sewayojan portal and choose the jobseeker registration option.",
+      "Create a login using the mobile / email verification method currently shown.",
+      "Enter personal, address, educational qualification, skill and employment-preference details accurately.",
+      "Upload or enter documents as requested and submit the profile.",
+      "Keep the registration / profile details and sign in to search jobs, job fairs and employer opportunities.",
+      "Apply separately to each vacancy or programme and follow its own eligibility and verification rules."
+    ],
+    "docs": [
+      "Identity and address details",
+      "Active mobile number and email address",
+      "Educational qualification and skill information",
+      "Photograph and supporting documents if requested by the live registration form"
+    ],
+    "notes": [
+      "The ₹1,500 unemployment allowance claim in some third-party posts was not verified as a current universal allowance on the official Sewayojan portal during this review.",
+      "Sewayojan registration is not a job offer and does not guarantee a government job or stipend.",
+      "Do not pay a private agent for an assured registration or allowance."
+    ],
+    "links": [
+      [
+        "UP Sewayojan – Official Portal",
+        "https://sewayojan.up.nic.in/",
+        "Jobseeker and employer employment services"
+      ],
+      [
+        "UP Jobseeker Registration",
+        "https://sewayojan.up.nic.in/IEP/JobseekerRegistration.aspx",
+        "Official jobseeker registration form"
+      ]
+    ]
+  },
+  "pm-viksit-bharat-rozgar-yojana": {
+    "id": "pm-viksit-bharat-rozgar-yojana",
+    "icon": "💼",
+    "type": "India • EPFO employment incentive",
+    "title": "PM Viksit Bharat Rozgar Yojana – Up to ₹15,000 for Eligible First-Time Employees",
+    "desc": "The ₹15,000 maximum is a conditional EPFO first-time employee incentive, not a general bonus for everyone working in a private job.",
+    "status": "Employment dates 1 Aug 2025–31 Jul 2027 • strict EPFO conditions",
+    "updated": "Checked 25 December 2026",
+    "overview": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) supports new formal employment. Under Part A, an eligible first-time EPFO employee with gross wages up to ₹1,00,000 per month may receive an incentive equivalent to one month's EPF wage, capped at ₹15,000, in two instalments. The employee's joining date must fall within 1 August 2025 to 31 July 2027 and the EPFO contribution / service conditions must be met. It is not an unconditional ₹15,000 bonus for every private-sector worker.",
+    "elig": [
+      "The employee must be a first-time EPFO / exempted-trust contributing member as defined by the scheme; a person with earlier contributory EPF membership is not a first-timer for Part A.",
+      "The date of joining must be from 1 August 2025 through 31 July 2027, inclusive.",
+      "Gross wages at joining must be up to ₹1,00,000 per month.",
+      "The first instalment requires at least six months of continuous employment and the required EPFO contribution records.",
+      "The second instalment requires twelve completed months in the same establishment and completion of the prescribed financial-literacy course."
+    ],
+    "steps": [
+      "Confirm that the employer is covered by EPFO and that the job / joining date falls within the scheme registration period.",
+      "Generate or verify the UAN and complete the required Face Authentication Technology (FAT) process through the official UMANG app.",
+      "Provide the authenticated UAN to the employer so the establishment can file the required EPFO ECR and contributions.",
+      "Complete six months of qualifying service and check the Part A incentive status through the authorised government channel.",
+      "Complete twelve months of service and the prescribed financial-literacy programme to meet the second-instalment conditions.",
+      "Keep bank details Aadhaar-seeded and check the official account / UMANG / EPFO status for any payment update."
+    ],
+    "docs": [
+      "Aadhaar details for UAN face authentication",
+      "UAN and EPFO membership history",
+      "Joining date and employer / establishment details",
+      "Aadhaar-seeded bank account details",
+      "Any financial-literacy completion evidence requested by the scheme"
+    ],
+    "notes": [
+      "The maximum benefit is ₹15,000, not a flat payment to every employee. The actual amount is based on eligible EPF wages and scheme calculations.",
+      "The official UMANG information says employees do not file a separate standalone registration application; eligibility is determined through the EPFO contribution and employer ECR process.",
+      "Leaving employment before the required service period or failing the contribution / authentication conditions can affect eligibility.",
+      "Do not confuse this employee incentive with employer incentives under Part B of PM-VBRY."
+    ],
+    "links": [
+      [
+        "PM-VBRY – Official Labour Ministry Portal",
+        "https://pmvbry.labour.gov.in/",
+        "Official scheme portal"
+      ],
+      [
+        "UMANG – PM-VBRY Part A: First-Time Employees",
+        "https://web.umang.gov.in/landing/scheme/detail/pmvbry-pa.html",
+        "Official eligibility and benefit details"
+      ],
+      [
+        "EPFO – Official Website",
+        "https://www.epfindia.gov.in/",
+        "UAN, EPF membership and contribution information"
+      ]
+    ]
   }
 };
