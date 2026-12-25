@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">BGI Cybercafe Akola — Online Forms and Registration Assistance</title>
+  <desc id="desc">BGI Cybercafe in Akola helps with online forms, certificates, documents and registrations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#21122f"/>
+      <stop offset="0.55" stop-color="#302044"/>
+      <stop offset="1" stop-color="#4a2d63"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f7d574"/>
+      <stop offset="1" stop-color="#e5ad34"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="90" r="220" fill="none" stroke="#76518b" stroke-opacity=".28" stroke-width="4"/>
+  <circle cx="1050" cy="90" r="175" fill="none" stroke="#76518b" stroke-opacity=".18" stroke-width="3"/>
+  <rect x="54" y="46" width="34" height="34" rx="17" fill="url(#gold)"/>
+  <text x="111" y="74" fill="#eadff4" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="3">BGI CYBERCAFE</text>
+  <circle cx="445" cy="65" r="4" fill="#e9b942"/>
+  <text x="470" y="74" fill="#d5c4e4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="2">AKOLA</text>
+  <rect x="54" y="142" width="1092" height="340" rx="28" fill="#321f46" stroke="#76518b" stroke-opacity=".75" stroke-width="2"/>
+  <rect x="54" y="178" width="13" height="268" rx="6" fill="url(#gold)"/>
+  <text x="103" y="258" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">Online Forms, Certificates</text>
+  <text x="103" y="346" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">&amp; Registration Assistance</text>
+  <text x="106" y="413" fill="#f2c85c" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">DOCUMENTS • APPLICATIONS • REGISTRATIONS</text>
+  <text x="56" y="548" fill="#d9cde5" font-family="Arial, Helvetica, sans-serif" font-size="26">Personal help with documents and registrations — all in one place.</text>
+</svg>

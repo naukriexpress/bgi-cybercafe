@@ -130,6 +130,8 @@
 
   function renderCard(svc) {
     const hasVideo = svc.youtube && svc.youtube.trim().length > 0;
+    const servicePageLink = new URL("service.html?id=" + encodeURIComponent(svc.id), location.href).href;
+    const whatsappShareLink = "https://api.whatsapp.com/send?text=" + encodeURIComponent("Check this service: " + svc.title + " | BGI Cybercafe " + servicePageLink);
     return `
       <article class="service-card">
         <div class="service-top">
@@ -140,6 +142,7 @@
           <a class="btn btn-outline" href="service.html?id=${encodeURIComponent(svc.id)}#documents">View details</a>
           <a class="btn btn-primary" href="service.html?id=${encodeURIComponent(svc.id)}#apply">Apply Now</a>
           ${hasVideo ? `<button type="button" class="btn btn-youtube" data-video="${escapeHtml(svc.id)}" aria-label="Watch ${escapeHtml(svc.title)} YouTube guide">▶ YouTube</button>` : ``}
+          <a class="btn btn-share-whatsapp" href="${whatsappShareLink}" target="_blank" rel="noopener noreferrer" aria-label="Share ${escapeHtml(svc.title)} on WhatsApp">WhatsApp Share ↗</a>
         </div>
       </article>
     `;

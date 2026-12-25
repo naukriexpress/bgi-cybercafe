@@ -1,0 +1,70 @@
+# BGI Cybercafe
+
+> BGI Cybercafe is an independent online-form, certificate, licence, document and registration assistance service in Akola, Maharashtra, India. It is not a government department or an official government portal.
+
+## Primary pages
+
+- [Home](https://www.bgicybercafe.world/)
+- [Services](https://www.bgicybercafe.world/#services)
+- [About Us](https://www.bgicybercafe.world/about.html)
+- [Contact Us](https://www.bgicybercafe.world/contact.html)
+- [News & Updates](https://www.bgicybercafe.world/news.html)
+- [Government & Public Service Links](https://www.bgicybercafe.world/government-links.html)
+- [Disclaimer](https://www.bgicybercafe.world/disclaimer.html)
+- [Terms & Conditions](https://www.bgicybercafe.world/terms.html)
+- [Privacy Policy](https://www.bgicybercafe.world/privacy-policy.html)
+
+## Service detail pages — GitHub baseline
+
+- [Bar Council of Maharashtra & Goa – Enrollment](https://www.bgicybercafe.world/service.html?id=svc-0a1f0f14-44fa-4f35-ba2e-16a5b1e7edf3)
+- [Maharashtra Paramedical Council (Verification of Certficate / Permanent Registraion)](https://www.bgicybercafe.world/service.html?id=svc-d4cc55a2-cf35-4e6e-b572-837c351320a4)
+- [Maharashtra Caste Validity Certificate (जात वैधता प्रमाणपत्र)](https://www.bgicybercafe.world/service.html?id=svc-cdf2f3db-417a-48cc-9ce6-92bd16c1e47f)
+- [PAN Card – New Application / Correction](https://www.bgicybercafe.world/service.html?id=svc-b7dd881d-02e6-483f-872b-2f0db7d23a65)
+- [Shop Act Registration – Maharashtra (Shop and Establishment)](https://www.bgicybercafe.world/service.html?id=svc-5fa2dba9-0c27-4218-b7e3-6124de88d002)
+- [Udyam Registration (MSME Certificate)](https://www.bgicybercafe.world/service.html?id=svc-914d5948-646b-4d57-acd5-b09432393bf4)
+- [Maharashtra Character Certificate Application](https://www.bgicybercafe.world/service.html?id=svc-707a3a65-7905-43a8-b48b-800944784a7a)
+- [Maharashtra Gazette Application for Name Change](https://www.bgicybercafe.world/service.html?id=svc-4de5d9c7-acda-4a6a-b3d5-1b804184dbce)
+- [All India Bar Examination (AIBE)](https://www.bgicybercafe.world/service.html?id=svc-7fde4cfe-0709-431e-8355-96212aabdd41)
+- [FSSAI Food Licence Registration](https://www.bgicybercafe.world/service.html?id=svc-95674666-5a7d-411a-925f-87c0625354dc)
+- [EPFO (Employees’ Provident Fund Organisation) – All PF-Related Services](https://www.bgicybercafe.world/service.html?id=svc-0abe47d3-a3fa-4a13-85b4-9bd1c17fb179)
+- [Maharashtra Medical Council, Mumbai – Provisional Registration: Required Documents](https://www.bgicybercafe.world/service.html?id=svc-ebeb9ea7-10d6-4555-801c-9347f1060036)
+- [Bharatratna Dr. Babasaheb Ambedkar Swadhar Yojana – Maharashtra](https://www.bgicybercafe.world/service.html?id=svc-239c72b5-ae20-4ff4-a47b-1da1427ad755)
+- [Maharashtra FL-XC Liquor Permit Online Apply – Annual & Lifetime](https://www.bgicybercafe.world/service.html?id=svc-f2c2aa14-5338-48a4-a444-2c516a812094)
+- [AIBE-XXII 2026 Online Registration Form Filling Service](https://www.bgicybercafe.world/service.html?id=svc-5c526146-23ad-4b14-b2af-42467141316a)
+- [CMYKPY Internship Form Filling Service 2026 – Maharashtra Chief Minister Yuva Karya Prashikshan Yojana](https://www.bgicybercafe.world/service.html?id=svc-bf3f5fe8-51e8-4e67-a3ae-b7bb5067b86b)
+- [MSBTE Migration Certificate Form Filling Service 2026 | ADMLT & Diploma Students](https://www.bgicybercafe.world/service.html?id=svc-75807b0a-13b4-4da4-84f6-72735219e37f)
+- [NEET PG Counselling Registration 2026](https://www.bgicybercafe.world/service.html?id=svc-411744c3-ce76-489a-8269-c16516013f8c)
+- [RRB Railway Recruitment – One Time Registration (OTR)](https://www.bgicybercafe.world/service.html?id=svc-ee6e5394-15e1-4518-a75c-2cddf5444aba)
+- [Disability Certificate Online Apply 2026 – UDID Card Registration](https://www.bgicybercafe.world/service.html?id=svc-f3740f0e-2669-4d64-99f7-9b9ad89ba0e7)
+- [Academic Bank of Credits ID (ABC ID) / APAAR ID Registration](https://www.bgicybercafe.world/service.html?id=svc-ac6b34b7-f8bf-4651-812f-e0ab6d42643e)
+- [New GST Registration Rule 14A – Simplified GST Registration for Small Taxpayers](https://www.bgicybercafe.world/service.html?id=svc-845f2ea3-6af3-42fc-94f9-968030883272)
+- [New Indian Passport Application (Fresh Passport)](https://www.bgicybercafe.world/service.html?id=svc-8a7e99cb-7ba4-4bb2-a893-3a6f961b6b0f)
+
+## Government and public-service information
+
+The Government Links directory contains categories for New & Updated Links, Other Services, Government Services, Government Schemes, Scholarships & Jobs, Grievance & Complaints, SIM & Mobile Services, Electricity Bill, and Revenue & Case Status.
+
+Each directory title opens a detailed guide with its service scope, eligibility notes, process, document checklist, official portal links and important cautions. The directory currently contains 199 resource cards and 168 unique detail guides.
+
+- [Open the full Government Links directory](https://www.bgicybercafe.world/government-links.html)
+- [Sitemap index](https://www.bgicybercafe.world/sitemap.xml)
+- [Static sitemap](https://www.bgicybercafe.world/sitemap-static.xml)
+- [Live Supabase sitemap](https://www.bgicybercafe.world/sitemap-live.xml)
+
+## Separate recruitment and education resource
+
+- [NaukriExpress](https://www.naukriexpress.space/) is a separate jobs, recruitment and education-updates website. It is not part of the BGI Cybercafe domain sitemap.
+
+## Content and data boundaries
+
+- The GitHub baseline currently stores 23 complete service detail records and 119 master-document labels.
+- Additional services and master-document entries created later through the admin panel are managed in Supabase. Public service pages and the live sitemap read the Supabase-managed records; they are not silently copied into the GitHub baseline.
+- The Government Links directory is an independent information guide. It does not issue certificates, decide eligibility, accept government applications or guarantee approvals.
+- Service charges, official fees, eligibility, application windows and portal availability can change. Check the responsible authority's official portal before applying.
+- Never share OTPs, UPI PINs, card security codes or banking passwords.
+
+## Machine-readable discovery
+
+- [robots.txt](https://www.bgicybercafe.world/robots.txt)
+- [Sitemap index](https://www.bgicybercafe.world/sitemap.xml)
+- [Live service and news sitemap](https://www.bgicybercafe.world/sitemap-live.xml)
