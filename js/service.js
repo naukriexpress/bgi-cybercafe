@@ -7,6 +7,12 @@
     return;
   }
   const safe = value => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const setMeta = (kind, key, value) => {
+    let node = document.querySelector('meta[' + kind + '="' + key + '"]');
+    if (!node) { node = document.createElement("meta"); node.setAttribute(kind, key); document.head.append(node); }
+    node.content = String(value ?? "");
+  };
+  const ogImage = "https://www.bgicybercafe.world/assets/bgi-cybercafe-og.jpg";
 
   // Render the saved GitHub snapshot first so this page never waits on a network request.
   // The current Supabase service data is requested in the background and replaces it when ready.
@@ -25,6 +31,42 @@
       document.head.append(canonical);
     }
     canonical.href = "https://www.bgicybercafe.world/service.html?id=" + encodeURIComponent(service.id);
+    const servicePageUrl = canonical.href;
+    const serviceDescription = (service.description || service.tagline || service.title).replace(/\\s+/g, " ").slice(0, 300);
+    setMeta("property", "og:type", "website");
+    setMeta("property", "og:site_name", "BGI Cybercafe");
+    setMeta("property", "og:locale", "en_IN");
+    setMeta("property", "og:title", service.title + " | BGI Cybercafe Akola");
+    setMeta("property", "og:description", serviceDescription.slice(0, 200));
+    setMeta("property", "og:url", servicePageUrl);
+    setMeta("property", "og:image", ogImage);
+    setMeta("property", "og:image:secure_url", ogImage);
+    setMeta("property", "og:image:type", "image/jpeg");
+    setMeta("property", "og:image:width", "600");
+    setMeta("property", "og:image:height", "315");
+    setMeta("property", "og:image:alt", "BGI Cybercafe Akola — Online Forms and Registration Assistance");
+    setMeta("name", "twitter:card", "summary_large_image");
+    setMeta("name", "twitter:title", service.title + " | BGI Cybercafe Akola");
+    setMeta("name", "twitter:description", serviceDescription.slice(0, 200));
+    setMeta("name", "twitter:image", ogImage);
+    const serviceSchema = {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": service.title,
+      "description": serviceDescription,
+      "url": servicePageUrl,
+      "image": ogImage,
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": settings.siteName || "BGI Cybercafe",
+        "url": "https://www.bgicybercafe.world/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Akola", "addressRegion": "Maharashtra", "addressCountry": "IN" }
+      },
+      "areaServed": { "@type": "City", "name": "Akola" }
+    };
+    let serviceLd = document.getElementById("serviceStructuredData");
+    if (!serviceLd) { serviceLd = document.createElement("script"); serviceLd.id = "serviceStructuredData"; serviceLd.type = "application/ld+json"; document.head.append(serviceLd); }
+    serviceLd.textContent = JSON.stringify(serviceSchema).replace(/</g, "\\u003c");
     const docs = service.documents || [];
     const detail = service.detailContent || {};
     const detailButtons = Array.isArray(detail.documents) ? detail.documents : [];
