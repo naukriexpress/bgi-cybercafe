@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Sitemap | BGI Cybercafe Akola</title>
+<meta name="description" content="Browse all BGI Cybercafe pages, online services, government service guides and latest notices from one sitemap.">
+<link rel="canonical" href="https://www.bgicybercafe.world/sitemap.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.sitemap-main{max-width:1120px;margin:0 auto;padding:30px 18px 64px}
+.sitemap-hero{padding:26px;border:1px solid var(--border,#ddd);border-radius:18px;background:var(--card-bg,rgba(255,255,255,.04));margin-bottom:22px}
+.sitemap-hero h1{margin:0 0 8px;font-size:clamp(1.7rem,4vw,2.45rem)}
+.sitemap-hero p{margin:0;color:var(--muted,#777);line-height:1.65}
+.sitemap-tools{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.sitemap-search{flex:1 1 260px;min-width:0;padding:13px 15px;border:1px solid var(--border,#ccc);border-radius:12px;background:var(--surface,#fff);color:inherit;font:inherit}
+.sitemap-xml{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:999px;border:1px solid var(--border,#ccc);text-decoration:none;font-weight:700}
+.sitemap-count{margin:14px 0 22px;color:var(--muted,#777);font-size:.92rem}
+.sitemap-section{margin:22px 0}
+.sitemap-section h2{font-size:1.25rem;margin:0 0 12px}
+.sitemap-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px}
+.sitemap-link{display:block;padding:13px 15px;border:1px solid var(--border,#ddd);border-radius:12px;text-decoration:none;background:var(--card-bg,rgba(255,255,255,.03));min-width:0;overflow-wrap:anywhere}
+.sitemap-link:hover{border-color:var(--accent,#8b6ac8);transform:translateY(-1px)}
+.sitemap-link strong{display:block;font-size:.96rem;line-height:1.4}
+.sitemap-link small{display:block;margin-top:4px;color:var(--muted,#777);font-size:.78rem}
+.sitemap-empty{padding:20px;border:1px dashed var(--border,#ccc);border-radius:12px;color:var(--muted,#777)}
+@media(max-width:600px){.sitemap-main{padding:18px 13px 44px}.sitemap-hero{padding:19px}.sitemap-tools{align-items:stretch}.sitemap-xml{width:100%}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand"><div class="brand-mark">CC</div><div class="brand-text"><div class="name">BGI Cybercafe</div><div class="tag">Aapke documents, ek hi jagah</div></div></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="government-links.html">Government Links</a>
+      <a href="news.html">News &amp; Notices</a>
+      <a href="sitemap.html" aria-current="page">Sitemap</a>
+    </nav>
+    <a href="index.html#services" class="btn btn-primary">View Services</a>
+  </div>
+</header>
+<main class="sitemap-main">
+  <section class="sitemap-hero">
+    <h1>BGI Cybercafe Website Sitemap</h1>
+    <p>All current pages, service details, government and public-service guides, and notices are listed below. Select any title to open its page directly.</p>
+    <div class="sitemap-tools">
+      <input class="sitemap-search" id="sitemapSearch" type="search" placeholder="Search pages, services or government guides…" autocomplete="off" aria-label="Search sitemap">
+      <a class="sitemap-xml" href="sitemap.xml">Open full XML sitemap ↗</a>
+      <a class="sitemap-xml" href="sitemap-static.xml">GitHub static sitemap ↗</a>
+    </div>
+  </section>
+  <p class="sitemap-count" id="sitemapStats" aria-live="polite">Loading sitemap entries…</p>
+  <div id="sitemapSections">
+    <section class="sitemap-section"><h2>Website Pages</h2><div class="sitemap-list" id="sitemapPages"></div></section>
+    <section class="sitemap-section"><h2>Online Services</h2><div class="sitemap-list" id="sitemapServices"></div></section>
+    <section class="sitemap-section"><h2>Government &amp; Public Service Guides</h2><div class="sitemap-list" id="sitemapGovernment"></div></section>
+    <section class="sitemap-section"><h2>News &amp; Notices</h2><div class="sitemap-list" id="sitemapNews"></div></section>
+  </div>
+  <p class="sitemap-empty" id="sitemapNoResults" hidden>No matching pages found. Try another search.</p>
+</main>
+<footer><div class="container"><nav class="footer-links" aria-label="Footer links"><a href="contact.html">Contact Us</a><a href="about.html">About Us</a><a href="disclaimer.html">Disclaimer</a><a href="terms.html">Terms &amp; Conditions</a><a href="privacy-policy.html">Privacy Policy</a></nav><p>© 2026 BGI Cybercafe. All rights reserved.</p></div></footer>
+<script defer src="js/site-data.js"></script>
+<script defer src="js/government-link-details.js"></script>
+<script defer src="js/sitemap.js"></script>
+<script defer src="js/theme.js"></script>
+</body>
+</html>
