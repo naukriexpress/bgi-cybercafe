@@ -1,33 +1,33 @@
-BGI Cybercafe update: News, tags, dark mode and SEO
-==================================================
+BGI Cybercafe — GitHub + Supabase Data Update Guide
+=======================================================
 
-IMPORTANT: Deployment se pehle apne existing Supabase project ke SQL Editor mein
-supabase/seo-news-migration.sql ko poora ek baar Run karein.
-Yeh existing services ko delete nahi karta; services mein tags column
-aur news ke liye nayi table/policies jodta hai. Ab jobs_url setting bhi jodta
-hai. Agar aapne is file ka purana version pehle chalaya tha to naya version
-dobara chalana safe hai (IF NOT EXISTS / policy recreation).
-Purana supabase/setup.sql existing project par dobara Run na karein.
+CURRENT GITHUB BASELINE
+- Existing website HTML, CSS, JavaScript, assets and page content are stored in this GitHub repository.
+- Existing baseline services and full service details are stored in js/site-data.js and js/service-data.js.
+- Existing Government & Public Service directory cards are stored in government-links.html.
+- Government service / scheme guide details are stored in js/government-link-details.js.
+- Existing master document labels are stored in data/master-documents.json.
+- Existing saved notices are stored in js/site-data.js.
+- The human-readable directory is /sitemap.html. XML sitemap files are /sitemap.xml and /sitemap-static.xml.
+- /sitemap-live.xml is generated from Supabase for newly added service/news records; /robots.txt points search engines to /sitemap.xml.
 
-Uske baad is folder ke andar ki sabhi files GitHub repository ke ROOT mein
-upload/replace karein. Folder ko repository ke andar extra nested folder
-ke roop mein upload na karein. Vercel deployment Ready hone dein.
+FUTURE ADMIN UPDATES
+- New services, news/notices, ticker updates and new master-document labels are managed through the authenticated Admin panel and stored in Supabase.
+- Public pages show the GitHub baseline immediately, then merge new service/news records from Supabase.
+- If Supabase is temporarily unavailable, saved GitHub baseline services, details, government guides and notices remain available.
+- Do not place the Supabase service_role/secret key in frontend files. The website uses only its public publishable key.
+- Government directory card/guide content is currently GitHub-managed. To add or revise a government guide, update government-links.html and js/government-link-details.js, then include its URL in sitemap-static.xml.
 
-Check:
-1. /sitemap.xml par XML aur /robots.txt par Sitemap URL aaye.
-2. Admin > News mein title, summary, full details aur optional https source link
-   save karein. Home par news headline kholein; detail page par source button kholein.
-3. Admin > Services mein comma-separated relevant tags jodein. Service card
-   title/description/View details par click karke detail page check karein.
-4. Night mode toggle aur About Us page desktop/mobile par check karein.
-5. Admin > General settings > Latest Job Updates button link mein HTTPS URL
-   save karein. Home page ke hero par animated button khol kar check karein.
-6. Mobile par Menu, service Apply Now > detail > WhatsApp, share buttons,
-   card ka Copy page link aur dark mode ticker ka gold text check karein.
+SNAPSHOT EXPORT
+- The GitHub Actions workflow "Manual snapshot export" can copy current Supabase services, news and master-document labels into GitHub snapshots.
+- The export refuses to replace the baseline if settings/services/news/documents return fewer records than the already saved GitHub baseline.
+- The export does not modify AdSense scripts, publisher IDs or ads.txt.
+- Review the resulting commit and deployment after exporting.
 
-SEO LIMITATION: Static sitemap fixed pages ko list karta hai. Supabase mein
-admin se baad mein add hui services/news ke URLs is static XML mein automatic
-nahin judte. Har service/news ka alag URL browser mein khulta hai, lekin
-Google indexing/ranking ki guarantee tags ya sitemap se nahi milti.
-Future mein dynamically rendered service/news pages aur dynamic sitemap
-banana SEO ke liye agla engineering step hai.
+CHECKS AFTER UPDATES
+1. Open /sitemap.html and click a service and government guide.
+2. Open /sitemap.xml, /sitemap-static.xml and /sitemap-live.xml.
+3. Open a new service/news record from the Admin panel and verify its detail page.
+4. Check the homepage notices popup and /news.html after adding a notice.
+5. Check desktop and mobile navigation.
+6. AdSense code, publisher ID and ads.txt must remain unchanged.
