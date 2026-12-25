@@ -157,6 +157,42 @@ html[data-theme="dark"] .gov-directory-disclaimer a { color:#d2b1ff; }
 .gov-detail-links .gov-resource-link:active { transform:translateY(0); }
 .gov-detail-links .gov-resource-link small { display:none; }
 html[data-theme="dark"] .gov-detail-links .gov-resource-link { color:#261900; }
+/* Explicit dark-theme CTA styling: keep the gold portal buttons visible and readable. */
+html[data-theme="dark"] .gov-detail-content .gov-detail-section .gov-detail-links > a.gov-resource-link,
+html[data-theme="dark"] .gov-detail-content .gov-detail-section .gov-detail-links > a.gov-resource-link:visited {
+  display:inline-flex !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  background-color:#edbd49 !important;
+  background-image:linear-gradient(135deg,#f2c94f 0%,#e8ad32 100%) !important;
+  border-color:#ffdf83 !important;
+  color:#241700 !important;
+  box-shadow:0 4px 12px rgba(0,0,0,.28),0 0 0 1px rgba(255,224,138,.14) !important;
+  text-shadow:none !important;
+}
+html[data-theme="dark"] .gov-detail-content .gov-detail-section .gov-detail-links > a.gov-resource-link span {
+  color:#241700 !important;
+}
+html[data-theme="dark"] .gov-detail-content .gov-detail-section .gov-detail-links > a.gov-resource-link:hover {
+  background-color:#f5d16c !important;
+  background-image:linear-gradient(135deg,#f7d873 0%,#edbd49 100%) !important;
+  border-color:#ffe9a9 !important;
+  color:#201400 !important;
+  box-shadow:0 7px 16px rgba(0,0,0,.34) !important;
+}
+html[data-theme="dark"] .gov-detail-content .gov-detail-section .gov-detail-links > a.gov-resource-link:hover span {
+  color:#201400 !important;
+}
+html[data-theme="dark"] .gov-detail-content .gov-detail-section .gov-detail-links > a.gov-resource-link:focus-visible {
+  outline:3px solid #fff0bd !important;
+  outline-offset:3px;
+}
+html[data-theme="dark"] .gov-detail-content .gov-detail-section .gov-detail-links > a.gov-resource-link:active {
+  background-color:#dfa82c !important;
+  background-image:linear-gradient(135deg,#e9b83d 0%,#d99d20 100%) !important;
+  transform:translateY(0);
+}
+
 .gov-detail-links .gov-resource-link:focus-visible { outline:3px solid #c99a2e; outline-offset:3px; }
 .gov-detail-muted { margin:0 0 12px; color:#655b72; font-size:13px; }
 html[data-theme="dark"] .gov-detail-back { color:#ddc0ff; }
