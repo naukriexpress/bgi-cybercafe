@@ -1114,5 +1114,1343 @@ window.GOVERNMENT_LINK_DETAILS = {
       "Reference guide supplied",
       "https://edu.filmy4app.com/adhar-link-bank-status-chcek/"
     ]
+  },
+  "lpg-ekyc": {
+    "icon": "🔥",
+    "type": "India • LPG / Aadhaar e-KYC",
+    "title": "LPG e-KYC – Complete Aadhaar Face Authentication Safely",
+    "desc": "PMUY beneficiaries can complete face-based Aadhaar authentication through the oil company's official app and Aadhaar FaceRD. Other customers should follow their distributor / OMC's current instructions.",
+    "status": "Provider-specific process • PMUY beneficiaries must follow current instructions",
+    "updated": "Checked 25 December 2026",
+    "overview": "LPG e-KYC is an identity-verification process used by oil marketing companies. The Pradhan Mantri Ujjwala Yojana portal provides a self face-based Aadhaar authentication method using the oil company's mobile app together with Aadhaar FaceRD. IndianOil's 2026 Citizen Charter also lists biometric Aadhaar authentication at cylinder delivery, at an Indane distributor showroom or through the IndianOil ONE app. Customers should verify the requirement with their own provider because the app / process differs by company.",
+    "elig": [
+      "PMUY beneficiaries must follow the current Aadhaar biometric e-KYC instructions issued for the scheme.",
+      "Other LPG consumers should check with their distributor / oil marketing company whether Aadhaar authentication is due for their connection."
+    ],
+    "steps": [
+      "Confirm whether your connection is Indane, Bharatgas or HP Gas.",
+      "Use only the official mobile app / distributor process of that provider.",
+      "For PMUY self face-based authentication, install the oil company's official app and Aadhaar FaceRD from the official app store.",
+      "Follow the app's face authentication steps yourself; check the consumer number and provider details before submitting.",
+      "Keep the successful confirmation or receipt for your records."
+    ],
+    "docs": [
+      "LPG consumer number / connection details",
+      "Aadhaar information for the official authentication process",
+      "Mobile phone with the registered contact / app verification method"
+    ],
+    "notes": [
+      "Never give an Aadhaar OTP or app access to an unknown caller or agent.",
+      "Do not use unofficial e-KYC APKs or links circulated on WhatsApp.",
+      "For PMUY, the official portal specifically explains face-based authentication through the OMC app plus Aadhaar FaceRD."
+    ],
+    "links": [
+      [
+        "PMUY – Self Face-Based e-KYC",
+        "https://www.pmuy.gov.in/e-kyc.html",
+        "Official government instructions"
+      ],
+      [
+        "My LPG – Select Your Provider",
+        "https://www.mylpg.in/",
+        "Official provider directory"
+      ],
+      [
+        "IndianOil Citizen Charter (LPG e-KYC)",
+        "https://www.iocl.com/download/CitizenCharterofLPG21092026.pdf",
+        "Official company service guidance"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/e-kyc-lpg-gas/"
+    ]
+  },
+  "epfo-pf-services": {
+    "icon": "💼",
+    "type": "India • EPFO member services",
+    "title": "EPFO – Check PF Balance, Passbook and Submit a Withdrawal Claim",
+    "desc": "Use EPFO Member e-Sewa or UMANG for member services and eligible online claims. Do not rely on viral 'two-minute UPI PF withdrawal' instructions until EPFO confirms the facility is live.",
+    "status": "Official member portal and UMANG claims • UPI facility not yet officially launched",
+    "updated": "Status checked 25 December 2026",
+    "overview": "EPFO members can use the Unified Member Portal to check account details and submit eligible online claims. The UMANG app also provides EPFO services. Reports about UPI-based PF withdrawals describe trials and a possible end-December 2026 target, but an official EPFO launch date had not been confirmed at the date this guide was checked. A UPI link or third-party app promising instant PF withdrawal should therefore not be treated as an official service.",
+    "elig": [
+      "Members with an activated UAN and verified KYC can use the member portal for the services available to their account.",
+      "Withdrawal eligibility depends on the type of claim, service period, employment status, KYC, bank verification and EPF rules."
+    ],
+    "steps": [
+      "Open EPFO Member e-Sewa and sign in with your UAN and password.",
+      "Check that Aadhaar, PAN and bank KYC details are correct and approved.",
+      "Use the passbook / service history facility to review contributions where available.",
+      "For a permitted withdrawal or advance, choose the relevant online claim service and submit the required form / details.",
+      "Alternatively use UMANG's EPFO services and follow the official claim route.",
+      "Track the claim status on the EPFO / UMANG portal and verify the credited amount in your bank statement."
+    ],
+    "docs": [
+      "Activated UAN and login details",
+      "Aadhaar and PAN as required by claim type",
+      "Verified bank account linked to the UAN",
+      "Date of joining / leaving and other claim-specific information",
+      "Additional documents only where the portal asks for them"
+    ],
+    "notes": [
+      "Do not share UAN password, Aadhaar OTP, ATM PIN, UPI PIN or screen-sharing access with an agent.",
+      "The 'withdraw PF through UPI in two minutes' claim was not an officially launched general service as of 25 December 2026; reports describe trials, not a live public facility.",
+      "Use only the EPFO portal or official UMANG app for current withdrawal services."
+    ],
+    "links": [
+      [
+        "EPFO Unified Member e-Sewa",
+        "https://unifiedportal-mem.epfindia.gov.in/memberinterface/",
+        "Official member account / claim portal"
+      ],
+      [
+        "EPFO Official Website",
+        "https://www.epfindia.gov.in/",
+        "Rules, notices and member support"
+      ],
+      [
+        "UMANG",
+        "https://web.umang.gov.in/",
+        "Official government app services"
+      ]
+    ],
+    "ref": [
+      "Original PF / UMANG references supplied",
+      "https://unifiedportal-mem.epfindia.gov.in/memberinterface/"
+    ]
+  },
+  "udyam-msme-registration": {
+    "icon": "🏭",
+    "type": "India • MSME registration",
+    "title": "Udyam Registration – Official MSME Certificate",
+    "desc": "Register an eligible enterprise free of charge through the Ministry of MSME's official portal. Avoid private websites that charge a government registration fee.",
+    "status": "Official portal • registration is free",
+    "updated": "Checked 25 December 2026",
+    "overview": "Udyam Registration is the Government of India's official MSME registration process. The Ministry's portal states that the registration filing has no fee and requires Aadhaar verification; PAN and GSTIN are also required for the applicable types of organisation under the portal rules. The certificate is generated through the government system after successful validation.",
+    "elig": [
+      "Micro, Small and Medium Enterprises meeting the current investment and turnover classification may register.",
+      "The Aadhaar holder depends on the business structure: proprietor, managing partner or Karta; companies / LLPs / societies and other entities must follow the portal's PAN / GSTIN instructions."
+    ],
+    "steps": [
+      "Open the official Udyam Registration portal.",
+      "Choose new-entrepreneur registration or the appropriate update / re-registration route.",
+      "Complete Aadhaar verification and the PAN validation steps.",
+      "Fill in business, activity, address, bank and employment information accurately.",
+      "Submit the form and note the Udyam Registration Number.",
+      "Download the digitally issued certificate from the official portal."
+    ],
+    "docs": [
+      "Aadhaar of proprietor / managing partner / Karta or authorised signatory as applicable",
+      "PAN details",
+      "GSTIN where applicable under the CGST Act / portal rules",
+      "Business address, bank and activity information"
+    ],
+    "notes": [
+      "Udyam registration on the official Ministry portal is free of charge.",
+      "The Ministry states that no private online or offline agency is authorised to charge a government fee for the Udyam registration process.",
+      "Do not share OTP or banking credentials with an intermediary."
+    ],
+    "links": [
+      [
+        "Udyam Registration – Official Portal",
+        "https://udyamregistration.gov.in/UdyamRegistration.aspx",
+        "Official new registration"
+      ],
+      [
+        "Ministry of MSME – Important Udyam Information",
+        "https://www.udyamregistration.gov.in/Important.aspx",
+        "Official free-registration warning"
+      ],
+      [
+        "Udyam Portal – Login / Print Certificate",
+        "https://udyamregistration.gov.in/",
+        "Official portal"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/udyam-registration-guide/"
+    ]
+  },
+  "pm-surya-ghar": {
+    "icon": "☀️",
+    "type": "India • Residential rooftop solar",
+    "title": "PM Surya Ghar – Muft Bijli Yojana",
+    "desc": "Eligible residential electricity consumers can apply for rooftop solar through the national portal and an approved vendor. Central assistance depends on system capacity and scheme rules.",
+    "status": "Official consumer portal • DISCOM and vendor verification required",
+    "updated": "Checked 25 December 2026",
+    "overview": "PM Surya Ghar: Muft Bijli Yojana supports residential rooftop solar installations. Consumers register on the national portal, select their DISCOM, obtain the required feasibility approval, choose a registered vendor, install the system and complete inspection / net-metering and bank-detail steps. The central financial assistance for residential consumers is based on approved capacity and State category; for general States the published structure is ₹30,000 per kW for the first 2 kW and ₹18,000 for the next 1 kW, capped at ₹78,000 for systems of 3 kW or above.",
+    "elig": [
+      "The applicant must be a residential electricity consumer with a valid consumer number in a participating DISCOM area.",
+      "The rooftop and connection must meet the technical, metering and scheme conditions.",
+      "Central assistance is for eligible residential installations; commercial / industrial connections follow different rules."
+    ],
+    "steps": [
+      "Register on the PM Surya Ghar consumer portal using your State, DISCOM and electricity consumer number.",
+      "Submit the rooftop solar application and wait for feasibility approval.",
+      "Choose a registered vendor from the portal and agree on the system specification and price.",
+      "Complete installation, inspection and net-metering steps through the DISCOM.",
+      "Submit the plant details, installation photographs / required records and bank account information for the CFA claim.",
+      "Track the application and subsidy status on the portal."
+    ],
+    "docs": [
+      "Electricity consumer number / latest bill",
+      "Mobile number for portal registration",
+      "Bank account details as required for subsidy payment",
+      "Any technical / property details requested by the DISCOM or vendor"
+    ],
+    "notes": [
+      "The central subsidy is subject to scheme conditions, verified installation, eligible capacity, registered vendor and DISCOM process.",
+      "Do not pay a person promising guaranteed free installation or an instant subsidy; the consumer's vendor price and central assistance are separate.",
+      "Check the portal's current rates and vendor list before signing an agreement."
+    ],
+    "links": [
+      [
+        "PM Surya Ghar – Consumer Login",
+        "https://consumer.pmsuryaghar.gov.in/consumer/#/login",
+        "Official application portal"
+      ],
+      [
+        "PM Surya Ghar National Portal",
+        "https://pmsuryaghar.gov.in/",
+        "Official scheme information"
+      ],
+      [
+        "MNRE – Scheme Guidelines",
+        "https://www.solarrooftop.pmsuryaghar.gov.in/notification/172_notification.pdf",
+        "Official subsidy / implementation guidance"
+      ]
+    ],
+    "ref": [
+      "Original consumer portal supplied",
+      "https://consumer.pmsuryaghar.gov.in/consumer/#/login"
+    ]
+  },
+  "bihar-ration-card-add-member": {
+    "id": "bihar-ration-card-add-member",
+    "icon": "🍚",
+    "type": "Bihar • Food & Public Distribution",
+    "title": "Add a Family Member to a Bihar Ration Card",
+    "desc": "Use Bihar's Smart PDS 2.0 citizen service to request a family-member addition, deletion or other ration-card update. The older RCMS route has been replaced for these functions.",
+    "status": "Bihar residents only • official Smart PDS 2.0 route",
+    "updated": "Checked 25 December 2026",
+    "overview": "Bihar's Department of Food & Consumer Protection directs citizens to Smart PDS 2.0 for new ration-card applications, adding or removing members, card transfer and surrender. The older epds.bihar.gov.in RCMS / FPSMS facilities for these public functions have been discontinued. Applicants should follow the latest state portal instructions and the relevant Supply Office's verification process.",
+    "elig": [
+      "The applicant must be a Bihar resident and the ration-card household must meet the eligibility rules under the National Food Security Act and State instructions.",
+      "A member addition should be supported by genuine family and identity records; duplicate or ineligible entries may be rejected."
+    ],
+    "steps": [
+      "Open the Smart PDS 2.0 Bihar portal.",
+      "Choose the citizen login route and complete the sign-in / registration step shown by the portal.",
+      "Open the ration-card application service and choose Add Member or the relevant correction option.",
+      "Enter the member's details exactly as they appear on accepted identity records.",
+      "Upload the requested supporting documents, submit the request and keep the acknowledgement for tracking.",
+      "Follow any notice for field verification or contact from the local Supply Office."
+    ],
+    "docs": [
+      "Existing Bihar ration-card number / household details",
+      "Aadhaar or accepted identity information of the person being added",
+      "Proof of relationship / family details requested by the portal",
+      "Mobile number and any supporting certificate specified by the current form"
+    ],
+    "notes": [
+      "Use Smart PDS 2.0 rather than old RCMS add-member instructions: Bihar's own ePDS notice says the old public functions have moved.",
+      "This service is for Bihar, not Maharashtra ration cards.",
+      "Do not pay an agent for guaranteed approval or share OTPs / passwords."
+    ],
+    "links": [
+      [
+        "Bihar Smart PDS 2.0 – Citizen Login",
+        "https://ar.smartpds.nic.in/login",
+        "Official application portal"
+      ],
+      [
+        "Bihar Food & Consumer Protection Department",
+        "https://epds.bihar.gov.in/",
+        "Official department notice and information"
+      ],
+      [
+        "Bihar RCMS / Jan Vitran Ann Portal",
+        "https://rcms.bihar.gov.in/",
+        "Legacy portal reference – check the current Smart PDS notice"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/bihar-ration-card-new-member-add-2026/"
+    ]
+  },
+  "maharashtra-farmer-drought-relief-2000": {
+    "id": "maharashtra-farmer-drought-relief-2000",
+    "icon": "🌾",
+    "type": "Maharashtra • Drought relief announcement",
+    "title": "Maharashtra Farmer Relief – Announced ₹2,000 Monthly Support",
+    "desc": "The State announced additional drought-relief support of ₹2,000 per month for five months, January–May 2027, for eligible farmers in drought-affected areas. This is not a universal farmer payment.",
+    "status": "Announced for January–May 2027 • detailed implementation instructions to be checked",
+    "updated": "Announcement checked 25 December 2026",
+    "overview": "During the Maharashtra Legislature's Winter Session in Nagpur, the Chief Minister announced a ₹57,557-crore drought-relief package. The announcement included ₹2,000 per month for five months from January to May 2027 for eligible farmers in drought-affected areas. The Agriculture Minister later clarified that the proposed aid is separate from PM-Kisan and Namo Shetkari payments. At the time this guide was checked, a dedicated public application form / detailed beneficiary instruction page for this component had not been confirmed.",
+    "elig": [
+      "The announcement concerns farmers in drought-affected areas of Maharashtra; it should not be advertised as a payment available to every farmer in every district.",
+      "The final beneficiary rules, land / crop verification method and any exclusions must be taken from the Government Resolution or department instructions when published."
+    ],
+    "steps": [
+      "Do not submit an application through an unofficial link or pay an agent for registration.",
+      "Keep the farmer's land records, Farmer ID / AgriStack details, bank account and Aadhaar-linked DBT details ready in case the State requires verification.",
+      "Watch the Maharashtra Agriculture Department and district administration notices for the formal implementation process.",
+      "Check the bank account only after the department confirms that the payment batch has been processed."
+    ],
+    "docs": [
+      "Farmer ID / AgriStack information, if required by the final rules",
+      "7/12 and 8A land records",
+      "Aadhaar-linked bank account details",
+      "Crop / drought-affected area verification documents, if required by the official instructions"
+    ],
+    "notes": [
+      "The ₹2,000 amount was announced for five months, January–May 2027; the announcement is not by itself a complete application notification.",
+      "No dedicated official application URL for this specific payment was located at the date of review.",
+      "Do not confuse this announced relief with PM-Kisan or Namo Shetkari's regular benefits."
+    ],
+    "links": [
+      [
+        "Maharashtra Agriculture Department",
+        "https://agri.maharashtra.gov.in/",
+        "Official department updates"
+      ],
+      [
+        "Maharashtra Farmer / MahaDBT Portal",
+        "https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin",
+        "Farmer ID and other notified agriculture schemes"
+      ],
+      [
+        "News On AIR – Drought relief announcement, 15 December 2026",
+        "https://newsonair.gov.in/maharashtra-cm-devendra-fadnavis-announces-%E2%82%B957557-crore-drought-relief-package/",
+        "Announcement coverage – not an application form"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/shetkaryanna-milnar-dar-maha-2000/"
+    ]
+  },
+  "panand-rasta-grievance": {
+    "id": "panand-rasta-grievance",
+    "icon": "🛣️",
+    "type": "Maharashtra • Revenue / Village access roads",
+    "title": "How to File a Panand Road (Farm Access Road) Grievance",
+    "desc": "Raise a complaint about an obstructed village or farm access road through Maharashtra's official Aaple Sarkar Grievance portal. Attach location and land-record evidence.",
+    "status": "Maharashtra • grievance route; no standalone Panand application verified",
+    "updated": "Checked 25 December 2026",
+    "overview": "A Panand road or farm access-road dispute may involve village records, survey boundaries, an existing public right of way, encroachment or a local revenue / Gram Panchayat decision. The Maharashtra Aaple Sarkar Grievance Redressal portal allows citizens to lodge a complaint with the appropriate department, obtain a token number and track progress. It is a grievance channel, not an automatic grant of a new road or a decision on land ownership.",
+    "elig": [
+      "A person affected by obstruction or non-maintenance of an existing village / farm access road may submit a grievance with supporting facts.",
+      "The competent authority will depend on whether the issue concerns revenue records, Gram Panchayat roads, public works or a private land dispute."
+    ],
+    "steps": [
+      "Collect the village, taluka, district, Gat / Survey number and a clear description of the road and obstruction.",
+      "Where available, obtain the 7/12 extract, village map / measurement records, previous orders or Gram Panchayat resolution.",
+      "Take dated photographs and mark the relevant access point / affected survey numbers.",
+      "Open Aaple Sarkar Grievance Redressal, register or log in and choose the closest relevant department / category.",
+      "Submit the complaint and save the token number. Use the portal's tracking and reminder options if the grievance remains unresolved.",
+      "For a boundary or easement dispute, seek advice from the local Tahsildar / revenue office or a qualified lawyer; a grievance submission does not replace a legal order."
+    ],
+    "docs": [
+      "7/12 extract and 8A record, where relevant",
+      "Village map / Gat or Survey number information",
+      "Photographs or video showing the obstruction",
+      "Earlier written applications, panchayat resolutions or revenue orders, if available",
+      "Applicant contact details and exact location of the road"
+    ],
+    "notes": [
+      "Use the grievance portal only for a genuine complaint and give accurate survey / location details.",
+      "The Aaple Sarkar portal generates a token and allows tracking; it does not guarantee that the road will be opened or that a land dispute will be decided in the applicant's favour.",
+      "Avoid describing a private passage as a public Panand road unless the revenue / village record supports that status."
+    ],
+    "links": [
+      [
+        "Aaple Sarkar – Maharashtra Grievance Redressal",
+        "https://grievances.maharashtra.gov.in/en",
+        "Official complaint and tracking portal"
+      ],
+      [
+        "MahaBhulekh – Maharashtra land records",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "Official land-record search"
+      ],
+      [
+        "Maharashtra Land Records Department",
+        "https://bhumiabhilekh.maharashtra.gov.in/",
+        "Survey, mutation and land-record services"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/panand-rasta-takrar-online-kashi-karaychi/"
+    ]
+  },
+  "national-consumer-helpline": {
+    "id": "national-consumer-helpline",
+    "icon": "📣",
+    "type": "India • Consumer protection",
+    "title": "National Consumer Helpline – Register and Track a Complaint",
+    "desc": "Register a pre-litigation consumer grievance with the Department of Consumer Affairs through the portal, app, UMANG, WhatsApp or helpline.",
+    "status": "Government of India service • helpline 1915",
+    "updated": "Checked 25 December 2026",
+    "overview": "The National Consumer Helpline (NCH 2.0) is operated by the Department of Consumer Affairs. It accepts complaints about consumer-related goods and services and forwards them to the concerned company, department, regulator or other organisation. NCH is a pre-litigation grievance mechanism; it does not replace a case before a Consumer Commission and it cannot guarantee a refund or a favourable outcome.",
+    "elig": [
+      "Consumers who have a grievance about a product, service, seller, company or relevant service provider may lodge a complaint.",
+      "The complaint should relate to a consumer issue and include the transaction / order details and evidence where available."
+    ],
+    "steps": [
+      "Open the National Consumer Helpline portal and create an account, or use one of its listed channels.",
+      "Select the suitable issue category and identify the company / seller / service provider.",
+      "Describe the problem, the date of transaction and the resolution requested.",
+      "Upload invoices, receipts, screenshots, warranty records or correspondence if available.",
+      "Submit and retain the unique docket number.",
+      "Track the response online. If the matter is not resolved to your satisfaction, consider the appropriate Consumer Commission route."
+    ],
+    "docs": [
+      "Invoice / bill / order ID or service agreement",
+      "Payment proof",
+      "Warranty / guarantee, if relevant",
+      "Screenshots, email, SMS or written communication with the seller",
+      "A clear summary of the complaint and the relief requested"
+    ],
+    "notes": [
+      "NCH contact numbers: 1915 or 1800-11-4000; listed operating hours are 8 AM–8 PM except national holidays.",
+      "WhatsApp / SMS contact is 8800001915, according to the official portal.",
+      "NCH is a pre-litigation route and does not guarantee remedy. Its official guidance says resolution may take up to 30 days."
+    ],
+    "links": [
+      [
+        "National Consumer Helpline – Register / Track",
+        "https://www.consumerhelpline.gov.in/public/",
+        "Official grievance portal"
+      ],
+      [
+        "NCH Contact Details",
+        "https://www.consumerhelpline.gov.in/public/contact",
+        "Helpline and other filing channels"
+      ],
+      [
+        "UMANG",
+        "https://web.umang.gov.in/",
+        "Government app access"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/national-consumer-helpline/"
+    ]
+  },
+  "ladki-bahin-installment-status": {
+    "id": "ladki-bahin-installment-status",
+    "icon": "👩",
+    "type": "Maharashtra • Women welfare",
+    "title": "Mukhyamantri Majhi Ladki Bahin – Check Instalment and Application Status",
+    "desc": "Use the official Maharashtra portal to review application details, complete any required e-KYC and check payment-related information.",
+    "status": "Maharashtra residents only • portal status varies by beneficiary",
+    "updated": "Checked 25 December 2026",
+    "overview": "Mukhyamantri Majhi Ladki Bahin Yojana provides ₹1,500 per month to eligible women in Maharashtra, subject to the scheme's conditions and verification. If an instalment has not arrived, first check the application status and e-KYC requirement on the State portal. A payment delay can also relate to Aadhaar-bank seeding, DBT activation, account status or a beneficiary verification issue. Only the department and bank can confirm the exact reason for a particular applicant.",
+    "elig": [
+      "Women who meet the Maharashtra scheme's age, residence, income, family and other eligibility rules may be beneficiaries.",
+      "Applicants must satisfy the scheme's Aadhaar / bank verification and e-KYC requirements where directed by the State."
+    ],
+    "steps": [
+      "Open the official Ladki Bahin portal and use Applicant Login with the registered mobile number.",
+      "Open the earlier application / beneficiary details area and review whether the application is approved, pending, rejected, returned for correction or still in draft.",
+      "Check the instalment / transaction details shown in the portal and compare the transaction date and bank account information with the bank statement.",
+      "Open the official e-KYC option if the portal asks for it and follow the Aadhaar authentication steps yourself.",
+      "If the portal shows payment processed but no money is credited, contact the bank and then use the department's official grievance route with the application details."
+    ],
+    "docs": [
+      "Registered mobile number used for the application",
+      "Application / beneficiary reference details",
+      "Aadhaar information for the official e-KYC process",
+      "Bank passbook / statement to verify the receiving account",
+      "Any correction notice or supporting record requested by the portal"
+    ],
+    "notes": [
+      "The published monthly benefit is ₹1,500 for eligible beneficiaries, not an unconditional payment to every applicant.",
+      "Never share Aadhaar OTP, UPI PIN, ATM PIN or bank password with an intermediary.",
+      "Do not trust third-party links claiming to release a pending instalment for a fee."
+    ],
+    "links": [
+      [
+        "Mukhyamantri Majhi Ladki Bahin – Official Portal",
+        "https://ladakibahin.maharashtra.gov.in/",
+        "Official login, e-KYC and status route"
+      ],
+      [
+        "Aaple Sarkar – Maharashtra Grievance Portal",
+        "https://grievances.maharashtra.gov.in/en",
+        "Department grievance route"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/ladki-bahin-yojana-installment-check/"
+    ]
+  },
+  "government-land-encroachment-guidance": {
+    "id": "government-land-encroachment-guidance",
+    "icon": "🏚️",
+    "type": "Maharashtra • Revenue / Government land",
+    "title": "Government Land Encroachment – Check Records Before Seeking Relief",
+    "desc": "There is no blanket online right to regularise every government-land encroachment. Verify the land classification, ownership and any applicable Government Resolution before applying.",
+    "status": "Legal / revenue guidance • case-specific",
+    "updated": "Checked 25 December 2026",
+    "overview": "A claim involving a house or structure on government land must be examined against the land's classification, ownership, purpose, reservation, local authority, encroachment date and the Government Resolutions or statutes applicable to that category. A third-party form or a generic 'regularisation application' does not create ownership rights. Some specific rehabilitation or settlement policies may exist for defined classes of land and eligible occupants, but they are not a universal legalisation scheme.",
+    "elig": [
+      "Eligibility, if any, depends on the exact parcel, its government department / local body, the date and nature of occupation and the policy applicable to that land.",
+      "Land reserved for public use, roads, water bodies, forest, grazing or other protected purposes may be subject to restrictions that prevent regularisation."
+    ],
+    "steps": [
+      "Obtain the 7/12 extract, 8A, property card or other official record for the exact Gat / Survey number.",
+      "Confirm the land's owner, classification, reservation and jurisdiction with the Tahsildar / City Survey / local body.",
+      "Ask the competent revenue authority for the current Government Resolution or written rule that applies to the specific land category and occupation date.",
+      "Submit a representation only if the authority identifies an applicable policy and explains the required documents and process.",
+      "Do not pay an agent or rely on an online 'regularisation certificate' without a verifiable government order.",
+      "For eviction notices, title disputes or high-value property decisions, obtain advice from a qualified Maharashtra property lawyer."
+    ],
+    "docs": [
+      "Latest 7/12 / 8A / property card or government land record",
+      "Survey / Gat number, village map and site plan",
+      "Available house-tax / municipal records and historical evidence of occupation",
+      "Identity and residence documents",
+      "Any notice, prior order or Government Resolution relied on by the applicant"
+    ],
+    "notes": [
+      "Do not state that a house built before a particular year automatically becomes private property.",
+      "No single statewide public self-service form was confirmed that regularises every type of government-land encroachment.",
+      "A revenue representation or grievance does not grant ownership or stop lawful eviction unless the competent authority or court orders it."
+    ],
+    "links": [
+      [
+        "MahaBhulekh – Land Records",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "Official record search"
+      ],
+      [
+        "Maharashtra Land Records Department",
+        "https://bhumiabhilekh.maharashtra.gov.in/",
+        "Land survey / record information"
+      ],
+      [
+        "Aaple Sarkar – Grievance Redressal",
+        "https://grievances.maharashtra.gov.in/en",
+        "Submit a representation to the responsible authority"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/shaskiya-jaminivaril-atikraman-regularize-arj-kasa-karaycha/"
+    ]
+  },
+  "annasaheb-patil-loan-interest": {
+    "id": "annasaheb-patil-loan-interest",
+    "icon": "🏭",
+    "type": "Maharashtra • Self-employment finance",
+    "title": "Annasaheb Patil Mahamandal – Individual Loan Interest Reimbursement",
+    "desc": "Eligible economically weaker applicants can seek reimbursement of business-loan interest under the Mahamandal's IR-I scheme. It is not a cash loan or an unconditional grant.",
+    "status": "Maharashtra • confirm current scheme window on the official portal",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Annasaheb Patil Arthik Magas Vikas Mahamandal supports eligible economically weaker applicants in Maharashtra who want to start or expand a business. Under the Individual Loan Interest Reimbursement Scheme (IR-I), a bank loan for business purposes may be eligible up to ₹15 lakh. The Mahamandal's official scheme page states reimbursement up to 12% interest for up to seven years, capped at ₹4.5 lakh in total, whichever is lower, subject to the scheme rules and successful repayment.",
+    "elig": [
+      "Applicants must satisfy the current Mahamandal's Maharashtra residence, economically weaker category, family-income and age conditions.",
+      "The loan must be for a qualifying business / enterprise purpose and approved by an eligible financial institution.",
+      "The final eligibility / Letter of Intent (LOI) and portal conditions must be checked before taking a loan."
+    ],
+    "steps": [
+      "Open the official Udyog Mahaswayam / Mahamandal portal and read the current IR-I instructions.",
+      "Register as a beneficiary and complete the online eligibility application.",
+      "Upload the project report, income / residence / caste or education records and other documents requested.",
+      "Obtain the eligibility / LOI or other written approval required by the portal before proceeding with the bank-finance steps.",
+      "After the eligible loan is sanctioned and disbursed, repay it as agreed and submit the required repayment / bank certificates to claim interest reimbursement."
+    ],
+    "docs": [
+      "Aadhaar and registered mobile / email",
+      "Residence proof",
+      "Income certificate or ITR as specified by the Mahamandal",
+      "Caste certificate or school-leaving certificate, where requested",
+      "One-page project report",
+      "7/12 / 8A land record or landless declaration, where relevant",
+      "Bank loan sanction / disbursement and repayment documents"
+    ],
+    "notes": [
+      "The official IR-I information describes business loans up to ₹15 lakh and interest reimbursement up to ₹4.5 lakh / 12% for up to 7 years, whichever is lower.",
+      "This is interest reimbursement after meeting the scheme and repayment conditions; it is not ₹15 lakh of free money.",
+      "Do not pay an agent for an LOI or guaranteed loan approval."
+    ],
+    "links": [
+      [
+        "Annasaheb Patil Mahamandal – IR-I Scheme Details",
+        "https://udyog.mahaswayam.gov.in/public/templates/frontend/pages/irr.html",
+        "Official scheme information"
+      ],
+      [
+        "Udyog Mahaswayam – Beneficiary Portal",
+        "https://udyog.mahaswayam.gov.in/",
+        "Official registration and application system"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/annasaheb-patil-karj-yojana/"
+    ]
+  },
+  "maharashtra-poultry-subsidy": {
+    "id": "maharashtra-poultry-subsidy",
+    "icon": "🐓",
+    "type": "Maharashtra • Animal Husbandry entrepreneurship",
+    "title": "Maharashtra Poultry Farming Subsidy – 3,000 / 5,000 Bird Units",
+    "desc": "The 2026 State scheme lists component-based project support for 3,000 or 5,000 indigenous / improved birds. The ₹7 lakh headline is not a universal fixed grant.",
+    "status": "Maharashtra • applications reopened from 21 December 2026; confirm live availability",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra's Department of Animal Husbandry and Dairying published the Mukhyamantri Gramin Pashudhan Udyamita Yojana details updated in 2026. One component supports poultry entrepreneurship with 3,000 or 5,000 indigenous / improved birds, shed, equipment and solar. For the 5,000-bird unit, the listed project cost is ₹19 lakh; the subsidy ceiling is ₹9.50 lakh for general category and ₹14.25 lakh for Scheduled Caste / Scheduled Tribe beneficiaries. A separate 5,000 layer-bird component has different project specifications and must not be mixed with this unit.",
+    "elig": [
+      "Small / marginal farmers, eligible forest-right holders, educated unemployed applicants and women self-help groups are included in the priority categories under the scheme.",
+      "For the 3,000–5,000 bird enterprise component, the applicant needs at least 20 guntha of own land or a registered lease of at least five years, except where the stated forest-right exemption applies.",
+      "Applicants must show two years of poultry experience or government / recognised training; untrained applicants may need to complete the prescribed training before taking the benefit."
+    ],
+    "steps": [
+      "Open the Maharashtra Animal Husbandry Department notice and confirm which poultry component is currently accepting applications.",
+      "Use the department's authorised online application portal when the component appears open.",
+      "Complete the applicant / farm details and upload the required land, experience / training and category documents.",
+      "Wait for selection and the written sanction before constructing the shed or buying equipment / birds.",
+      "The assistance is paid in stages: one part after shed construction and the balance after eligible equipment and bird purchases, subject to verification."
+    ],
+    "docs": [
+      "Aadhaar and mobile number",
+      "7/12 / land proof or registered lease document",
+      "Poultry experience certificate or recognised training certificate",
+      "UDID certificate, if applying in a reserved disability category",
+      "Self-help group membership proof, where relevant",
+      "Bank details and documents listed in the current portal notice"
+    ],
+    "notes": [
+      "For the 5,000-bird unit listed on the official State page, project cost is ₹19 lakh; subsidy is up to ₹9.50 lakh for general category or ₹14.25 lakh for SC/ST applicants, subject to selection and the approved component.",
+      "The advertised ₹7 lakh amount is not a universal entitlement. Do not begin construction or purchase birds before written sanction where prior approval is required.",
+      "The Department published a notice that applications were to reopen from 21 December 2026; check the live portal and district quota before applying."
+    ],
+    "links": [
+      [
+        "Maharashtra Animal Husbandry Department – State-Level Schemes",
+        "https://dahd.maharashtra.gov.in/en/scheme/state-level-innovative-scheme/",
+        "Official scheme information"
+      ],
+      [
+        "MahaBMS – Animal Husbandry Online Applications",
+        "https://ah.mahabms.com/",
+        "Official application portal"
+      ],
+      [
+        "Maharashtra Animal Husbandry Department",
+        "https://dahd.maharashtra.gov.in/",
+        "Latest notices and scheme updates"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/mukhyamantri-gramin-pashudhan-yojana-2026/"
+    ]
+  },
+  "maharashtra-ssc-marksheet": {
+    "id": "maharashtra-ssc-marksheet",
+    "icon": "📄",
+    "type": "Maharashtra • SSC / Class 10 records",
+    "title": "Download Maharashtra SSC (Class 10) Digital Marksheet",
+    "desc": "Use the Maharashtra Board's eMarksheet service or DigiLocker to access eligible SSC marksheets and passing certificates in digital form.",
+    "status": "Maharashtra SSC records available on official eMarksheet / DigiLocker",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Maharashtra State Board of Secondary and Higher Secondary Education provides an eMarksheet portal for verification of SSC and HSC statements of marks and passing certificates. The Board says data from 1990 is available and the portal is integrated with DigiLocker so eligible digital documents can be retrieved and stored in a student's account.",
+    "elig": [
+      "Students whose SSC (Class 10) record is available in the Board's eMarksheet / DigiLocker system may retrieve the digital document.",
+      "If a record is not available or the original marksheet is lost / damaged, follow the Board's duplicate-certificate procedure through the official Board website."
+    ],
+    "steps": [
+      "Open the Maharashtra eMarksheet portal and choose the SSC service / document route.",
+      "Use the requested examination year, seat number and other verification details.",
+      "Alternatively sign in to DigiLocker and look for Maharashtra State Board SSC marksheet / passing certificate in the issued documents or issuer list.",
+      "Download the issued digital document and verify the name, seat number and examination year.",
+      "If the document is missing or details are wrong, contact the school or Board rather than editing the PDF."
+    ],
+    "docs": [
+      "SSC examination year and seat number",
+      "Student name and other matching record details",
+      "DigiLocker account / verification details if using DigiLocker",
+      "School / Board records if a correction or duplicate certificate is required"
+    ],
+    "notes": [
+      "The eMarksheet portal provides verification and digital access; it is not a route to alter the Board's original marks record.",
+      "Do not use edited / forged marksheet PDFs for admission, employment or official verification.",
+      "For a duplicate physical marksheet, follow the Board's separate duplicate-certificate procedure."
+    ],
+    "links": [
+      [
+        "Maharashtra Board eMarksheet",
+        "https://www.boardmarksheet.maharashtra.gov.in/emarksheet/",
+        "Official SSC / HSC marksheet portal"
+      ],
+      [
+        "DigiLocker",
+        "https://www.digilocker.gov.in/",
+        "Official digital document wallet"
+      ],
+      [
+        "Maharashtra State Board – FAQs",
+        "https://mahahsscboard.in/en/Frequentlyaskedquestions",
+        "Official duplicate marksheet guidance"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/10th-marksheet-download/"
+    ]
+  },
+  "farm-machinery-subsidy": {
+    "id": "farm-machinery-subsidy",
+    "icon": "🚜",
+    "type": "Maharashtra • Agriculture mechanisation",
+    "title": "Farm Machinery and Tractor Subsidy – MahaDBT Farmer Portal",
+    "desc": "Apply for eligible farm machinery / implements through the MahaDBT Farmer portal. The subsidy percentage depends on the component, category, approved rates and current rules; 80% is not a universal rate.",
+    "status": "Maharashtra farmers • application and selection subject to scheme window",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra's MahaDBT Farmer portal provides financial assistance for selected farm machinery and implements to support mechanisation, especially for small and marginal farmers and areas with lower farm power. The official scheme page requires Aadhaar and land records and says the applicant can receive subsidy for only one selected component (tractor or machinery / equipment) under the stated rules. Actual assistance may differ according to the approved rates, area, equipment specification and ceiling.",
+    "elig": [
+      "The farmer must meet the selected component's eligibility and land-record requirements.",
+      "Aadhaar, 7/12 and 8A records are listed as core documents; SC/ST applicants may need a caste certificate.",
+      "The portal's component and previous-benefit rules may restrict repeat assistance for the same item."
+    ],
+    "steps": [
+      "Open the MahaDBT Farmer portal and sign in using the required Farmer ID / applicant method.",
+      "Select Farm Mechanisation and review the currently available implements / tractor component.",
+      "Check the official benefit document and category-specific conditions before applying.",
+      "Submit the application and wait for selection / pre-sanction.",
+      "Purchase only after the required pre-sanction and follow the portal's invoice, inspection and upload instructions."
+    ],
+    "docs": [
+      "Aadhaar card / Farmer ID",
+      "7/12 extract and 8A certificate",
+      "Caste certificate for eligible SC/ST applicants",
+      "Equipment quotation and testing certificate from an approved agency, where required",
+      "Self-declaration and pre-sanction letter",
+      "GST invoice from an eligible vendor after approval, as required by the portal"
+    ],
+    "notes": [
+      "Do not advertise a blanket 80% subsidy. Assistance varies by component, beneficiary category and government ceiling.",
+      "The MahaDBT FAQ says subsidy is indicative at pre-sanction and the final amount may vary with approved rates, actual invoice, area and specifications.",
+      "Do not purchase equipment before the portal's required pre-sanction."
+    ],
+    "links": [
+      [
+        "MahaDBT Farmer Portal",
+        "https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin",
+        "Official application portal"
+      ],
+      [
+        "MahaDBT – Farm Mechanisation Scheme Details",
+        "https://www.mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51A23C0254248DAFF28",
+        "Official component eligibility"
+      ],
+      [
+        "MahaDBT – Farmer FAQ",
+        "https://mahadbt.maharashtra.gov.in/Farmer/Grievance_Farmer/GetFAQDetails",
+        "Official subsidy and invoice guidance"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/farm-machinery-subsidy/"
+    ]
+  },
+  "maharashtra-cow-buffalo-scheme": {
+    "id": "maharashtra-cow-buffalo-scheme",
+    "icon": "🐄",
+    "type": "Maharashtra • Dairy livestock support",
+    "title": "Maharashtra Cow / Buffalo Purchase Support – Check the Correct Unit Scheme",
+    "desc": "The ₹1.50 lakh headline is not a guaranteed grant per animal. Official Maharashtra scheme records describe different two-animal and five-animal units with category-specific support.",
+    "status": "Maharashtra • district / category / budget conditions apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra Animal Husbandry records include a district-level scheme for two indigenous / crossbred milch cows or two buffaloes for eligible SC, TSP and OTSP categories. The published unit cost is ₹1,56,850 for two cow units and ₹1,79,258 for two buffaloes; the listed subsidy for Scheduled Caste / Tribe beneficiaries is 75%. A separate State-level 2026 entrepreneurship scheme describes a five-cow / buffalo project with assistance of ₹5,67,590 for general category and ₹8,51,385 for SC/ST beneficiaries. These are separate components and the amount should not be described as ₹1.5 lakh for every applicant.",
+    "elig": [
+      "The district-level two-animal unit page identifies eligible BPL / marginal / small landholders, educated unemployed youth and women self-help groups, with SC / TSP / OTSP category requirements.",
+      "The separate five-animal State scheme identifies small / marginal farmers and women self-help groups; category and selection conditions apply.",
+      "The current district quota, application window and the applicant's exact eligible category must be confirmed with the local Animal Husbandry office."
+    ],
+    "steps": [
+      "Open the Maharashtra Animal Husbandry Department's scheme information and identify whether the two-animal district scheme or the five-animal State scheme applies.",
+      "Ask the District Deputy Commissioner / Taluka Livestock Development Officer whether applications are open in your district and what quota is available.",
+      "Prepare landholding / category and bank documents, then apply through the portal specified in the current notice.",
+      "Wait for selection and written sanction before purchasing animals, shed materials or insurance."
+    ],
+    "docs": [
+      "Aadhaar and mobile number",
+      "7/12 / landholding details, where required",
+      "Caste / category certificate for the applicable SC / TSP / OTSP component",
+      "Bank account details",
+      "Self-help group membership or income / BPL proof where required",
+      "Documents listed by the current district notice"
+    ],
+    "notes": [
+      "The published ₹1,56,850 / ₹1,79,258 figures are unit costs for two animals, not a universal ₹1.5 lakh cash grant.",
+      "The 2026 five-animal scheme has different project and subsidy ceilings; do not combine these amounts with the district scheme.",
+      "Scheme status is subject to available funds, district selection and written approval."
+    ],
+    "links": [
+      [
+        "Maharashtra Animal Husbandry – District-Level Schemes",
+        "https://dahd.maharashtra.gov.in/en/scheme/district-level-schemes/",
+        "Official two-cow / two-buffalo scheme details"
+      ],
+      [
+        "Maharashtra Animal Husbandry – State-Level Schemes",
+        "https://dahd.maharashtra.gov.in/",
+        "Official current scheme notices"
+      ],
+      [
+        "MahaBMS – Animal Husbandry Portal",
+        "https://ah.mahabms.com/",
+        "Official application route when open"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/pashusavardhan-yojana/"
+    ]
+  },
+  "lek-ladki-yojana": {
+    "id": "lek-ladki-yojana",
+    "icon": "👧",
+    "type": "Maharashtra • Girl-child welfare",
+    "title": "Lek Ladki Yojana – Maharashtra",
+    "desc": "Eligible yellow / orange ration-card families may receive staged assistance totalling up to ₹1,01,000 for a girl child born on or after 1 April 2023.",
+    "status": "Maharashtra • application through Anganwadi / WCD authorities",
+    "updated": "Checked 25 December 2026",
+    "overview": "Lek Ladki Yojana is a Maharashtra Government scheme for eligible girl children in yellow and orange ration-card families. The support is paid in stages: ₹5,000 after birth, ₹6,000 on admission to Class 1, ₹7,000 on admission to Class 6, ₹8,000 on admission to Class 11 and ₹75,000 after the girl completes 18 years, totalling up to ₹1,01,000 subject to all conditions.",
+    "elig": [
+      "The girl child must be born on or after 1 April 2023 under the published scheme condition.",
+      "The family must be resident in Maharashtra and hold a valid yellow or orange ration card.",
+      "Annual family income must not exceed ₹1 lakh.",
+      "The girl's bank account / guardian records and the scheme's family-planning conditions must meet the current instructions."
+    ],
+    "steps": [
+      "Contact the nearest Anganwadi Centre or local Women & Child Development office and request the Lek Ladki application form.",
+      "Complete the form with the girl's birth details, ration-card information and family records.",
+      "Attach the required documents and submit through the Anganwadi Supervisor / prescribed local authority.",
+      "The Anganwadi worker and department verify the application and stage-specific eligibility.",
+      "Keep the acknowledgement and contact the Anganwadi Centre for status and the next benefit stage."
+    ],
+    "docs": [
+      "Girl child's birth certificate",
+      "Yellow / orange ration card",
+      "Income certificate (annual family income within the scheme limit)",
+      "Aadhaar of the girl child / guardian as required",
+      "Maharashtra residence proof",
+      "Bank passbook copy",
+      "School certificate for later education-stage instalments",
+      "Family-planning certificate where the rules require it"
+    ],
+    "notes": [
+      "The total ₹1,01,000 is paid in stages, not as a single amount immediately after applying.",
+      "The application form is available through the Anganwadi / WCD route; do not pay anyone for a free form.",
+      "The State may apply separate conditions for the first / second girl child, twins and later benefit stages."
+    ],
+    "links": [
+      [
+        "Zilla Parishad Gadchiroli – Lek Ladki Scheme Information",
+        "https://zpgadchiroli.maharashtra.gov.in/en/scheme/department-of-women-and-child-welfare/",
+        "Government eligibility and document information"
+      ],
+      [
+        "Maharashtra Women & Child Development Department",
+        "https://womenchild.maharashtra.gov.in/",
+        "Official department"
+      ],
+      [
+        "Nearest Anganwadi Centre",
+        "https://womenchild.maharashtra.gov.in/",
+        "Local application and status assistance"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/lek-ladki-yojana-maharashtra/"
+    ]
+  },
+  "mukhyamantri-yuva-karya-prashikshan": {
+    "id": "mukhyamantri-yuva-karya-prashikshan",
+    "icon": "🎓",
+    "type": "Maharashtra • Skill training / employment",
+    "title": "Mukhyamantri Yuva Karya Prashikshan Yojana (Ladka Bhau)",
+    "desc": "A Maharashtra work-training programme with qualification-based monthly stipends. The latest application notice checked for this directory is closed; watch the official portal for a new cycle.",
+    "status": "Latest listed 2026 application window closed on 30 September 2026",
+    "updated": "Status checked 25 December 2026",
+    "overview": "Mukhyamantri Yuva Karya Prashikshan Yojana is intended to improve employability through practical training with participating establishments. Maharashtra district information describes a six-month training period and monthly DBT stipend of ₹6,000 for Class 12 pass, ₹8,000 for ITI / Diploma and ₹10,000 for Degree / Postgraduate candidates. SARTHI's July 2026 notice lists the application window as closed on 30 September 2026, so this guide does not present the old form as currently open.",
+    "elig": [
+      "Candidate should be a Maharashtra resident and generally in the 18–35 age group under the scheme instructions.",
+      "Minimum qualification is Class 12 / ITI / Diploma / Graduation / Postgraduation, depending on the training role.",
+      "Candidate must meet the Aadhaar, bank-linking and jobseeker-registration conditions shown in the current portal notice."
+    ],
+    "steps": [
+      "Register / maintain a jobseeker profile on the Maharashtra Rojgar Mahaswayam portal.",
+      "Check the current CMYKPY notice and whether a fresh application period has been announced.",
+      "When the window is open, select an eligible training opportunity and complete the required online application.",
+      "Follow the employer / establishment verification and attendance instructions for the training period.",
+      "Stipend is subject to attendance, eligibility and the scheme's DBT requirements."
+    ],
+    "docs": [
+      "Aadhaar card and linked mobile number",
+      "Maharashtra residence proof",
+      "Class 12 / ITI / Diploma / Degree / PG qualification records",
+      "Bank account details suitable for DBT",
+      "Jobseeker registration and other documents requested for the selected opportunity"
+    ],
+    "notes": [
+      "The stipend amounts are ₹6,000 / ₹8,000 / ₹10,000 per month by qualification in the published district scheme information; this is training support, not a permanent government salary.",
+      "The SARTHI listing checked shows the July 2026 application notice as closed on 30 September 2026. Wait for a new official notice before applying.",
+      "Never pay a placement agent for a guaranteed stipend or job."
+    ],
+    "links": [
+      [
+        "Rojgar Mahaswayam – Jobseeker Portal",
+        "https://rojgar.mahaswayam.gov.in/",
+        "Official candidate registration / training portal"
+      ],
+      [
+        "SARTHI – CMYKPY announcement status",
+        "https://sarthi.maharashtra.gov.in/announcement/skill",
+        "Official notice / application window status"
+      ],
+      [
+        "Nashik District – Scheme details",
+        "https://nashik.gov.in/en/scheme/mukhyamantri-yuva-karya-prashikshan-yojana/",
+        "Government eligibility and stipend information"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/ladka-bhau-yojana-maharashtra-online-apply/"
+    ]
+  },
+  "maharashtra-bullock-pair-subsidy": {
+    "id": "maharashtra-bullock-pair-subsidy",
+    "icon": "🐂",
+    "type": "Maharashtra • Animal Husbandry",
+    "title": "Maharashtra Indigenous Bullock Pair Purchase Assistance",
+    "desc": "The Department lists support after purchase of an eligible indigenous bullock pair: up to ₹84,027 for general category and ₹1,26,040 for SC/ST categories under the specified scheme.",
+    "status": "Maharashtra • beneficiary and district conditions apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "Maharashtra Animal Husbandry's scheme information lists assistance for eligible farmers / livestock keepers purchasing an indigenous bullock pair. The listed subsidy is 50% up to ₹84,027 for general category and 75% up to ₹1,26,040 for Scheduled Caste / Scheduled Tribe applicants. The beneficiary group and documents are restricted by the scheme; the amount is not a universal cash grant to every farmer.",
+    "elig": [
+      "The published scheme identifies small / marginal farmers, forest-right holders and registered sugarcane-cutting workers among the eligible groups.",
+      "Beneficiary selection is prioritised according to the scheme's landholding / category rules; the local department must confirm the current district quota.",
+      "The applicant must meet the required land / registration and livestock purchase conditions."
+    ],
+    "steps": [
+      "Open the Animal Husbandry Department's current scheme page and confirm the bullock-pair component is open in your district.",
+      "Contact the local Taluka Livestock Development Officer / District Animal Husbandry office for the selection and purchase procedure.",
+      "Prepare landholding / forest-right / sugarcane-worker records and category documents, as applicable.",
+      "Purchase only after following the official selection / sanction instructions and provide the bills, insurance and verification documents requested.",
+      "Track the subsidy through the authorised department process."
+    ],
+    "docs": [
+      "Aadhaar and bank details",
+      "7/12 extract / landholding proof, where required",
+      "Forest-right document or registered sugarcane-worker proof, where applicable",
+      "Caste certificate for SC/ST benefit",
+      "Purchase invoice and insurance documents",
+      "Any further documents listed in the current Government Resolution"
+    ],
+    "notes": [
+      "The maximum listed amount of ₹1,26,040 applies to SC/ST applicants at the 75% rate; the general-category figure is ₹84,027 at 50%.",
+      "Do not purchase animals before checking whether prior selection / sanction is required.",
+      "The exact current application window and beneficiary list should be confirmed with the district Animal Husbandry office."
+    ],
+    "links": [
+      [
+        "Maharashtra Animal Husbandry Department",
+        "https://dahd.maharashtra.gov.in/",
+        "Official scheme information and Government Resolution"
+      ],
+      [
+        "MahaBMS – Animal Husbandry Applications",
+        "https://ah.mahabms.com/",
+        "Official portal when the component is open"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/pashusavardhan-yojana-apply-online/"
+    ]
+  },
+  "maharashtra-goat-sheep-subsidy": {
+    "id": "maharashtra-goat-sheep-subsidy",
+    "icon": "🐐",
+    "type": "Maharashtra • Goat / sheep entrepreneurship",
+    "title": "Maharashtra Goat and Sheep Rearing – 50+5 Unit Scheme",
+    "desc": "The 2026 State scheme lists a 50 female + 5 male goat / sheep unit. The maximum assistance is ₹5.69 lakh for general category and ₹8.53 lakh for SC/ST applicants, subject to selection.",
+    "status": "Maharashtra • applications / district quotas must be checked",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Maharashtra Department of Animal Husbandry's State-level scheme information lists a 50+5 goat / sheep entrepreneurship unit. The published project cost is approximately ₹11,38,554, including livestock, three-year insurance, shed, chaff cutter and solar equipment. The subsidy is 50% (₹5,69,277) for general category and 75% (₹8,53,915) for SC/ST category. The ₹8.50 lakh headline therefore applies to a specific beneficiary category and selected unit, not to every applicant.",
+    "elig": [
+      "The State scheme page lists small / marginal landholders and women self-help groups among the intended beneficiaries.",
+      "Selection criteria and reservations apply; the local department must verify the applicant category and available unit allocation.",
+      "Applicants must meet the current animal husbandry training / livestock and project requirements listed in the latest GR."
+    ],
+    "steps": [
+      "Read the Maharashtra Animal Husbandry Department's latest 2026 State-level scheme information and GR.",
+      "Check the 50+5 goat / sheep component, beneficiary category and district allocation with the local veterinary / livestock office.",
+      "Apply through the official MahaBMS portal only when the component is available.",
+      "Wait for selection and written sanction before purchasing animals or constructing the shed.",
+      "Complete the staged purchase, insurance and inspection requirements and submit the documents for DBT."
+    ],
+    "docs": [
+      "Aadhaar and bank details",
+      "Landholding / eligibility proof",
+      "Animal husbandry training or experience documents if required by the current component",
+      "Self-help group membership certificate, if applicable",
+      "UDID certificate if applying under the relevant disability reservation",
+      "Project / shed details, insurance and purchase documents as requested"
+    ],
+    "notes": [
+      "Official 2026 listed ceiling: ₹5,69,277 general category; ₹8,53,915 SC/ST category for the 50+5 unit.",
+      "The subsidy is released in stages after the required shed / equipment work and livestock purchase; it is not an advance cash payment.",
+      "The Department's December 2026 notice says applications for the broader scheme were to reopen from 21 December 2026; verify the live component and quota before applying."
+    ],
+    "links": [
+      [
+        "Maharashtra Animal Husbandry – State-Level Schemes",
+        "https://dahd.maharashtra.gov.in/en/scheme/state-level-innovative-scheme/",
+        "Official 2026 scheme information"
+      ],
+      [
+        "MahaBMS – Animal Husbandry Applications",
+        "https://ah.mahabms.com/",
+        "Official application portal"
+      ],
+      [
+        "Maharashtra Animal Husbandry Department",
+        "https://dahd.maharashtra.gov.in/",
+        "Latest scheme notices"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied",
+      "https://edu.filmy4app.com/mukhyamantri-gramin-pashudhan-yojana/"
+    ]
+  },
+  "pmmvy-maternity-benefit": {
+    "id": "pmmvy-maternity-benefit",
+    "icon": "🤱",
+    "type": "India • Maternity benefit",
+    "title": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "desc": "The current central scheme provides ₹5,000 for the first child and ₹6,000 for a second child if the second child is a girl, subject to eligibility and conditions—not a universal ₹16,000 payment.",
+    "status": "Central scheme • applications through PMMVY portal / Anganwadi / ASHA",
+    "updated": "Checked 25 December 2026",
+    "overview": "Pradhan Mantri Matru Vandana Yojana (PMMVY) is a maternity-benefit programme of the Ministry of Women and Child Development. Eligible beneficiaries receive ₹5,000 for the first child in two instalments, while a second child benefit of ₹6,000 is available in one instalment when the second child is a girl. The amount and timing depend on pregnancy registration, antenatal check-ups, birth registration and immunisation conditions. The ₹16,000 figure in the supplied headline is not the PMMVY amount.",
+    "elig": [
+      "The applicant must be a pregnant / lactating woman who meets the scheme's eligibility conditions and exclusions.",
+      "Benefits are available for the first child and, under the current rules, for the second child if the child is a girl.",
+      "Aadhaar, bank / post-office DBT details and pregnancy / health-record conditions apply under the PMMVY guidelines."
+    ],
+    "steps": [
+      "Register pregnancy at an Anganwadi Centre or an approved health facility and complete the required antenatal check-ups.",
+      "Open the PMMVY portal or request help from the local Anganwadi / ASHA worker to submit the online application.",
+      "For the first instalment, meet the pregnancy-registration and ANC conditions shown by the portal.",
+      "After birth, register the child and complete the required first-cycle immunisation to claim the next eligible instalment.",
+      "For the second girl-child benefit, follow the portal's pregnancy-registration, birth-registration and immunisation conditions.",
+      "Use Search / Track Status on the official portal to review application and payment status."
+    ],
+    "docs": [
+      "Beneficiary Aadhaar and bank / post-office account details",
+      "Pregnancy registration / MCP card or RCH registration number",
+      "Antenatal check-up record",
+      "Child birth-registration certificate",
+      "Child immunisation record",
+      "Mobile number and any additional documents requested by the portal"
+    ],
+    "notes": [
+      "PMMVY benefit shown by the Ministry: ₹5,000 for the first child and ₹6,000 for the second child if a girl, subject to all conditions.",
+      "The ₹5,000 first-child benefit is paid in two instalments; the ₹6,000 second-girl benefit is a single instalment after required conditions.",
+      "Do not advertise this as ₹16,000 to every pregnant woman. Janani Suraksha Yojana may provide a separate institutional-delivery incentive under its own rules."
+    ],
+    "links": [
+      [
+        "PMMVY – Official Application Portal",
+        "https://pmmvy.wcd.gov.in/",
+        "Official application and status portal"
+      ],
+      [
+        "Ministry of Women & Child Development – PMMVY",
+        "https://www.wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
+        "Official benefit and eligibility rules"
+      ],
+      [
+        "NHM Maharashtra – PMMVY",
+        "https://nhm.maharashtra.gov.in/en/scheme/pradhan-mantri-matru-vandana-yojana/",
+        "Maharashtra implementation information"
+      ]
+    ],
+    "ref": [
+      "Reference headline supplied; benefit amount corrected against official PMMVY rules",
+      "https://edu.filmy4app.com/prasuti-sahayata-yojana-online-apply/"
+    ]
+  },
+  "mp-ladli-behna-status": {
+    "id": "mp-ladli-behna-status",
+    "icon": "🌼",
+    "type": "Madhya Pradesh • Women welfare",
+    "title": "Madhya Pradesh Mukhyamantri Ladli Behna Yojana",
+    "desc": "The scheme provides ₹1,500 per month to eligible women. Use the official portal to check application and payment status; fresh registration is currently reported closed.",
+    "status": "Madhya Pradesh only • new enrolment not currently open",
+    "updated": "Checked 25 December 2026",
+    "overview": "Madhya Pradesh's Mukhyamantri Ladli Behna Yojana provides monthly financial assistance to eligible resident women. Current public reporting indicates the monthly benefit is ₹1,500 and the existing beneficiary portal can be used to check application / payment status. Fresh registrations are reported as closed at the time of this review, so applicants should not rely on third-party forms promising immediate new enrolment.",
+    "elig": [
+      "The applicant must satisfy Madhya Pradesh residence and the scheme's age / marital-status conditions; married women, widows, divorcees and abandoned women are among the eligible groups under scheme rules.",
+      "Family income, income-tax, government-employment / pension and other household exclusion conditions apply.",
+      "Samagra ID, Aadhaar e-KYC and DBT-enabled bank account details must match."
+    ],
+    "steps": [
+      "Open the official Ladli Behna portal.",
+      "Choose Application and Payment Status.",
+      "Enter the Ladli Behna application number or Samagra Member ID and the captcha.",
+      "Complete the OTP verification on the registered mobile number.",
+      "Review the application status and payment details shown on the portal.",
+      "If payment is delayed, check Samagra e-KYC and Aadhaar-bank / DBT seeding with the relevant bank / authority."
+    ],
+    "docs": [
+      "Samagra Member ID / Family ID",
+      "Aadhaar details",
+      "Registered mobile number",
+      "Bank account information and DBT status",
+      "Residence / family-income information as required by the scheme"
+    ],
+    "notes": [
+      "The monthly benefit reported for eligible beneficiaries is ₹1,500.",
+      "Fresh registrations are currently reported closed; check the portal for an official new registration notice before applying.",
+      "This is a Madhya Pradesh scheme, not a Maharashtra benefit."
+    ],
+    "links": [
+      [
+        "Madhya Pradesh Ladli Behna – Official Portal",
+        "https://cmladlibahna.mp.gov.in/",
+        "Official status / scheme portal"
+      ],
+      [
+        "Madhya Pradesh Government",
+        "https://mp.gov.in/",
+        "Official State government information"
+      ]
+    ],
+    "ref": [
+      "Original official portal supplied",
+      "https://cmladlibahna.mp.gov.in/"
+    ]
+  },
+  "google-earth-historical-imagery": {
+    "id": "google-earth-historical-imagery",
+    "icon": "🌍",
+    "type": "Digital tool • Non-government service",
+    "title": "View Historical Satellite Images with Google Earth",
+    "desc": "Use Google Earth's Historical Imagery timeline to compare available past satellite / aerial images for a place. Image dates and coverage vary by location.",
+    "status": "Google Earth tool • not an official land-record or survey certificate",
+    "updated": "Checked 25 December 2026",
+    "overview": "Google Earth allows users to explore available historical satellite and aerial imagery on a timeline. The imagery is collected from different providers and is not real-time. The dates available for a particular village, city or property differ by location and may cover different seasons or years. Historical imagery is useful for visual reference, but it is not a legal survey, boundary certificate or proof of ownership.",
+    "elig": [
+      "Anyone with access to Google Earth may view historical imagery where the timeline has coverage.",
+      "Some locations have limited dates or no older imagery; there is no guarantee that the exact year requested will be available."
+    ],
+    "steps": [
+      "Open Google Earth on the web or Google Earth Pro on desktop.",
+      "Search for the city, village or location you want to inspect.",
+      "Switch the map base to Satellite if required and select Historical Imagery / the clock icon.",
+      "Use the timeline slider to browse the dates available for that location.",
+      "Note that imagery date may be a range rather than an exact date and may change as you move around the map.",
+      "Use official land maps and survey records for legal boundaries or ownership questions."
+    ],
+    "docs": [
+      "No documents are needed to view public imagery."
+    ],
+    "notes": [
+      "Google Earth images are not live and may be mosaics made from photos taken on different dates.",
+      "Historical imagery is not a cadastral map, official property measurement or legal ownership record.",
+      "For land disputes, obtain certified maps / records from the Maharashtra Land Records Department."
+    ],
+    "links": [
+      [
+        "Google Earth – Open the Map",
+        "https://earth.google.com/web/",
+        "Official Google Earth tool"
+      ],
+      [
+        "Google Earth Help – View a Map Over Time",
+        "https://support.google.com/earth/answer/148094",
+        "Official historical-imagery instructions"
+      ],
+      [
+        "Google Earth Help – How Images Are Collected",
+        "https://support.google.com/earth/answer/6327779",
+        "Imagery date and coverage explanation"
+      ]
+    ],
+    "ref": [
+      "Original Google Earth link supplied",
+      "https://earth.google.com/web/"
+    ]
+  },
+  "haryana-cycle-assistance": {
+    "id": "haryana-cycle-assistance",
+    "icon": "🚲",
+    "type": "Haryana • Labour welfare",
+    "title": "Haryana Labour Welfare Board – Bicycle Assistance",
+    "desc": "The official Hisar district listing shows cycle assistance up to the actual cost of a new cycle, capped at ₹3,000—not ₹5,000—for qualifying registered workers.",
+    "status": "Haryana registered workers only • eligibility and service conditions apply",
+    "updated": "Checked 25 December 2026",
+    "overview": "Haryana Labour Welfare Department's district information lists financial assistance for purchasing a new cycle. The entry specifies two years of service, a maximum monthly wage ceiling of ₹18,000, and one application during the worker's entire service. The listed assistance is up to the actual cost of the new cycle, capped at ₹3,000. This is a Haryana worker-welfare benefit, not an all-India public scheme.",
+    "elig": [
+      "The worker must be covered by the relevant Haryana Labour Welfare Board rules / registration conditions.",
+      "The district listing specifies at least two years of service and a maximum monthly wage ceiling of ₹18,000.",
+      "The benefit may be claimed only once during the entire service period."
+    ],
+    "steps": [
+      "Open the Haryana Labour Department portal and locate the worker welfare scheme / online application service.",
+      "Confirm that the worker and employer records are registered and that the service / wage requirements are met.",
+      "Prepare the employee and employer certificates and purchase-related information requested by the live application.",
+      "Submit online through the official route and retain the acknowledgement."
+    ],
+    "docs": [
+      "Employee certificate",
+      "Employer certificate",
+      "Ration card",
+      "ESI card, where applicable",
+      "Salary slip",
+      "Undertaking and any purchase record requested by the portal"
+    ],
+    "notes": [
+      "The Hisar district government listing gives ₹3,000 as the assistance ceiling / amount, not ₹5,000.",
+      "This is limited to eligible Haryana workers under the stated wage and service conditions.",
+      "Check the live Haryana Labour portal for current forms and whether the worker category is covered."
+    ],
+    "links": [
+      [
+        "Haryana Labour Department",
+        "https://hrylabour.gov.in/",
+        "Official registration / welfare portal"
+      ],
+      [
+        "District Hisar – Labour Welfare Schemes",
+        "https://hisar.gov.in/labour-welfare/",
+        "Government eligibility and assistance details"
+      ]
+    ],
+    "ref": [
+      "Reference link supplied",
+      "https://hrylabour.gov.in/login/welfare"
+    ]
+  },
+  "azim-premji-scholarship-2026": {
+    "id": "azim-premji-scholarship-2026",
+    "icon": "🎓",
+    "type": "Private scholarship • Selected States only",
+    "title": "Azim Premji Scholarship – 2026 Cohort",
+    "desc": "A private foundation scholarship of ₹30,000 per year for eligible girl students entering the first year of an undergraduate degree / diploma. Maharashtra is not in the current eligible-State list.",
+    "status": "Round 2 application: 10–31 January 2027 • State eligibility restricted",
+    "updated": "Checked 25 December 2026",
+    "overview": "The Azim Premji Scholarship supports eligible girl students from disadvantaged backgrounds who are starting the first year of a recognised undergraduate degree or diploma in the 2026–27 academic session. The Foundation lists an annual award of ₹30,000 for the full duration of the first degree / diploma. Round 1 is closed; the Foundation says Round 2 applications will be submitted between 10 and 31 January 2027. The published eligible-State list does not include Maharashtra.",
+    "elig": [
+      "Girl students who passed both Class 10 and Class 12 as regular students from a government school / college in one of the listed eligible States / UTs.",
+      "The applicant must have entered the first year of a recognised regular undergraduate degree or diploma course (2–5 years) in academic year 2026–27.",
+      "The eligible-State list includes Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chhattisgarh, Delhi, Jharkhand, Karnataka, Madhya Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Puducherry, Rajasthan, Sikkim, Telangana, Tripura, Uttar Pradesh and Uttarakhand.",
+      "The current 2026 cohort list does not include Maharashtra."
+    ],
+    "steps": [
+      "Open the Foundation's official applications page and read the current 2026 cohort eligibility conditions.",
+      "If your State / education records are eligible, complete the pre-registration and upload the required documents.",
+      "Submit the application during Round 2 from 10 to 31 January 2027.",
+      "Use the official portal to check the shortlist / application status."
+    ],
+    "docs": [
+      "Recent passport photograph",
+      "Class 10 and Class 12 marksheets / passing records",
+      "Proof of first-year admission in a recognised degree / diploma course",
+      "Identity and other documents requested by the Foundation's portal"
+    ],
+    "notes": [
+      "Award amount is ₹30,000 per year for the duration of the first undergraduate degree / diploma, subject to selection and continued eligibility.",
+      "Maharashtra is not included in the published 2026 cohort eligible-State list; Maharashtra-based applicants should not assume eligibility.",
+      "The Foundation states that no application fee is charged. Beware of fake agents and payment requests."
+    ],
+    "links": [
+      [
+        "Azim Premji Foundation – Application and Eligibility",
+        "https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/applications/",
+        "Official scholarship / application page"
+      ],
+      [
+        "Azim Premji Scholarship – Main Programme",
+        "https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/",
+        "Official programme details"
+      ]
+    ],
+    "ref": [
+      "Original official scholarship link supplied",
+      "https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/"
+    ]
+  },
+  "mp-post-matric-scholarship-2025-26": {
+    "id": "mp-post-matric-scholarship-2025-26",
+    "icon": "📚",
+    "type": "Madhya Pradesh • Post-matric scholarship",
+    "title": "MP Post-Matric Scholarship – 2025–26 Academic Year",
+    "desc": "Use the Madhya Pradesh Scholarship Portal 2.0 for SC, ST and OBC scholarship information. The supplied 2025–26 cycle is a previous academic year; current application availability must be checked.",
+    "status": "2025–26 is a previous academic year • fresh window not confirmed",
+    "updated": "Checked 25 December 2026",
+    "overview": "Madhya Pradesh Scholarship Portal 2.0 is the State's online platform for post-matric and other scholarship schemes for eligible students, including SC, ST and OBC categories. The supplied reference is specifically labelled 2025–26. Since the current date is December 2026, this page should be treated as an earlier academic-year reference; do not assume that its application window remains open or that its rules automatically apply to 2026–27.",
+    "elig": [
+      "Eligibility depends on the student's Madhya Pradesh domicile, category, course, institution recognition, family income and the exact post-matric scheme.",
+      "SC, ST and OBC post-matric schemes may use different forms, income limits and verification routes."
+    ],
+    "steps": [
+      "Open the official Madhya Pradesh Scholarship Portal 2.0.",
+      "Select the relevant department / category and academic year; check whether 2025–26 records are in renewal / status mode or whether the 2026–27 cycle is available.",
+      "Read the current scheme specification before registering or renewing.",
+      "Submit only through the portal and complete institution verification as instructed.",
+      "Keep the application ID and check the portal for objection / correction notices."
+    ],
+    "docs": [
+      "Samagra ID / student identity details as required by the scheme",
+      "Madhya Pradesh domicile / residence proof",
+      "Caste certificate, where applicable",
+      "Income certificate",
+      "Previous examination marksheet",
+      "Current admission / fee details and bank account information"
+    ],
+    "notes": [
+      "The user-supplied article is labelled 2025–26. Treat it as archived unless the official portal explicitly shows an open application / renewal window.",
+      "A course or institution may not be eligible for every scheme; check the portal's live rules.",
+      "This is a Madhya Pradesh scheme, not a Maharashtra scholarship."
+    ],
+    "links": [
+      [
+        "MP Scholarship Portal 2.0",
+        "https://hescholarship.mp.gov.in/Index.aspx",
+        "Official State scholarship portal"
+      ],
+      [
+        "MP Scholarship Portal – Legacy / application information",
+        "https://scholarshipportal.mp.nic.in/",
+        "Legacy portal address; follow live portal instructions"
+      ],
+      [
+        "Madhya Pradesh Government",
+        "https://mp.gov.in/",
+        "Official State government portal"
+      ]
+    ],
+    "ref": [
+      "Reference guide supplied – 2025–26 cycle",
+      "https://edu.filmy4app.com/mp-post-matric-scholarship-2025-26/"
+    ]
   }
 };
