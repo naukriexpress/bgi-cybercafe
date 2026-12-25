@@ -4,10 +4,29 @@
  const x=items[id], root=document.getElementById("guideSections");
  const title=document.getElementById("guideTitle"), intro=document.getElementById("guideIntro");
  const safe=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+ const setMeta=(kind,key,value)=>{let node=document.querySelector('meta['+kind+'="'+key+'"]');if(!node){node=document.createElement("meta");node.setAttribute(kind,key);document.head.append(node);}node.content=String(value??"");};
+ const ogImage="https://www.bgicybercafe.world/assets/bgi-cybercafe-og.jpg";
  if(!x||!root){title.textContent="Guide not found";intro.textContent="This guide may have moved. Return to the Government Links directory.";root.innerHTML='<p><a class="btn btn-primary" href="government-links.html">Open Government Links</a></p>';return;}
  document.title=x.title+" | BGI Cybercafe";
  const md=document.querySelector('meta[name="description"]'); if(md)md.content=x.desc;
  const canonical=document.querySelector('link[rel="canonical"]'); if(canonical)canonical.href=location.href;
+ setMeta("property","og:type","article");
+ setMeta("property","og:site_name","BGI Cybercafe");
+ setMeta("property","og:locale","en_IN");
+ setMeta("property","og:title",x.title+" | BGI Cybercafe Akola");
+ setMeta("property","og:description",x.desc||x.overview);
+ setMeta("property","og:url",location.href);
+ setMeta("property","og:image",ogImage);
+ setMeta("property","og:image:width","600");
+ setMeta("property","og:image:height","315");
+ setMeta("name","twitter:card","summary_large_image");
+ setMeta("name","twitter:title",x.title+" | BGI Cybercafe Akola");
+ setMeta("name","twitter:description",x.desc||x.overview);
+ setMeta("name","twitter:image",ogImage);
+ const guideSchema={"@context":"https://schema.org","@type":"Article","headline":x.title,"description":x.desc||x.overview,"mainEntityOfPage":location.href,"image":ogImage,"publisher":{"@type":"Organization","name":"BGI Cybercafe","url":"https://www.bgicybercafe.world/"}};
+ let guideLd=document.getElementById("guideStructuredData");
+ if(!guideLd){guideLd=document.createElement("script");guideLd.id="guideStructuredData";guideLd.type="application/ld+json";document.head.append(guideLd);}
+ guideLd.textContent=JSON.stringify(guideSchema).replace(/</g,"\\u003c");
  title.textContent=x.title; intro.textContent=x.overview;
  document.getElementById("guideType").textContent=x.type;
  document.getElementById("guideStatus").textContent=x.status;
