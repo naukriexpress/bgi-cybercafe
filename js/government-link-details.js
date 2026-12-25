@@ -7577,7 +7577,6 @@ window.GOVERNMENT_LINK_DETAILS = {
       ]
     ]
   },
-{
   "erickshaw-mobile-bms-control": {
     "id": "erickshaw-mobile-bms-control",
     "icon": "🛺",
@@ -8786,5 +8785,4 @@ window.GOVERNMENT_LINK_DETAILS = {
       ]
     ]
   }
-}
 };
