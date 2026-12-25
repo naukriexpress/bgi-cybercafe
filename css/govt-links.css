@@ -136,3 +136,9 @@ html[data-theme="dark"] .gov-detail-section { background:linear-gradient(155deg,
 html[data-theme="dark"] .gov-detail-section h2 { color:#f4efff; }
 html[data-theme="dark"] .gov-detail-links .gov-resource-link small { color:#c9bbdc; }
 @media(max-width:560px){.gov-detail-section{padding:16px}.gov-detail-links .gov-resource-link{flex:1 1 100%}}
+
+/* Clickable headings across New & Updated Links */
+.gov-resource-title-link { color:inherit; text-decoration:none; text-decoration-thickness:1px; text-underline-offset:3px; }
+.gov-resource-title-link:hover { color:var(--purple-700); text-decoration:underline; }
+.gov-resource-title-link:focus-visible { outline:3px solid var(--gold); outline-offset:3px; border-radius:3px; }
+html[data-theme="dark"] .gov-resource-title-link:hover { color:#e2c4ff; }
