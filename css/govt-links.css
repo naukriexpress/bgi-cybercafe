@@ -109,3 +109,30 @@ html[data-theme="dark"] .gov-directory-disclaimer a { color:#d2b1ff; }
   .gov-resource-card { padding:15px; }
 }
 @media (prefers-reduced-motion:reduce) { .govt-link-tile { transition:none; } }
+
+/* Government link full-detail guides */
+.gov-detail-hero { padding-bottom:10px; }
+.gov-detail-back { display:inline-flex; margin:0 0 12px; color:#6d3bb8; font-size:13px; font-weight:750; text-decoration:none; }
+.gov-detail-back:hover { text-decoration:underline; }
+.gov-detail-badges { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.gov-detail-scope,.gov-detail-status { display:inline-flex; border:1px solid #d5c6e7; border-radius:999px; padding:6px 10px; background:#fff; color:#51316f; font-size:11px; font-weight:750; }
+.gov-detail-status { border-color:#ddc68d; background:#fff9e9; color:#795716; }
+.gov-detail-updated { margin:0; color:#81748f; font-size:11px; }
+.gov-detail-content { max-width:980px; padding:8px 0 54px; }
+.gov-detail-section { margin:18px 0; padding:22px; border:1px solid #e0d4ef; border-radius:16px; background:#fff; box-shadow:0 8px 22px -19px rgba(46,15,85,.35); }
+.gov-detail-section h2 { margin:0 0 13px; color:#392052; font-size:19px; }
+.gov-detail-list { margin:0; padding-left:21px; color:#5f566e; }
+.gov-detail-list li { margin:0 0 9px; padding-left:3px; line-height:1.6; }
+.gov-detail-list li:last-child { margin-bottom:0; }
+.gov-detail-links { display:flex; flex-wrap:wrap; gap:9px; }
+.gov-detail-links .gov-resource-link { flex-direction:column; align-items:flex-start; min-width:190px; font-size:12px; }
+.gov-detail-links .gov-resource-link small { color:#78688b; font-size:10px; font-weight:600; }
+.gov-detail-muted { margin:0 0 12px; color:#655b72; font-size:13px; }
+html[data-theme="dark"] .gov-detail-back { color:#ddc0ff; }
+html[data-theme="dark"] .gov-detail-scope { background:#352443; border-color:#684d7e; color:#f4efff; }
+html[data-theme="dark"] .gov-detail-status { background:#3a3023; border-color:#8c7140; color:#f2d69a; }
+html[data-theme="dark"] .gov-detail-updated,html[data-theme="dark"] .gov-detail-list,html[data-theme="dark"] .gov-detail-muted { color:#c9bbdc; }
+html[data-theme="dark"] .gov-detail-section { background:linear-gradient(155deg,#2b2039,#241a34); border-color:#493657; }
+html[data-theme="dark"] .gov-detail-section h2 { color:#f4efff; }
+html[data-theme="dark"] .gov-detail-links .gov-resource-link small { color:#c9bbdc; }
+@media(max-width:560px){.gov-detail-section{padding:16px}.gov-detail-links .gov-resource-link{flex:1 1 100%}}
