@@ -7576,5 +7576,1215 @@ window.GOVERNMENT_LINK_DETAILS = {
         "Central scheme and guidelines"
       ]
     ]
+  },
+{
+  "erickshaw-mobile-bms-control": {
+    "id": "erickshaw-mobile-bms-control",
+    "icon": "🛺",
+    "type": "Vehicle technology • Model-dependent • Not a government service",
+    "title": "E-Rickshaw Mobile App: Battery Monitoring and Supported Controls",
+    "desc": "A compatible Bluetooth BMS may display battery information; mobile start/stop features depend on the exact vehicle and controller model.",
+    "status": "Compatibility depends on the vehicle, BMS and controller manufacturer",
+    "updated": "Information checked 25 December 2026",
+    "overview": "A mobile phone cannot universally start or stop every e-rickshaw. The supplied reference article describes an Android app that connects to a compatible Smart Bluetooth Battery Management System (BMS) and displays battery information such as charge, voltage, current and temperature. It says some supported BMS models may expose additional control features. This is a vehicle-specific technology guide, not a government service or a universal remote-control method. Confirm compatibility with the vehicle manufacturer or authorised dealer before installing or pairing any app.",
+    "elig": [
+      "The e-rickshaw must contain a compatible Bluetooth-enabled BMS and the required controller firmware.",
+      "The phone, app version and BMS model must be supported by the manufacturer.",
+      "Battery monitoring and remote start/stop are different features; monitoring support does not prove that remote control is available.",
+      "Use only the app and pairing instructions supplied or approved by the vehicle / BMS manufacturer."
+    ],
+    "steps": [
+      "Find the e-rickshaw make, model, model year and battery/BMS label. Do not guess the BMS model.",
+      "Ask the authorised dealer or manufacturer whether that exact BMS and controller support mobile pairing and remote controls.",
+      "Obtain the app download link and permission list from the manufacturer or authorised dealer. Avoid APK files from unknown websites.",
+      "Pair the phone with the vehicle exactly as described in the manufacturer's manual, with the vehicle parked in a safe location.",
+      "Use battery monitoring only for readings supported by the BMS. Test any control feature only under the manufacturer's safety procedure.",
+      "Do not attempt to bypass immobilisers, ignition wiring, anti-theft systems or safety interlocks. Never trigger a remote command while the vehicle is moving."
+    ],
+    "docs": [
+      "E-rickshaw make, model and year",
+      "Battery and BMS model / label information",
+      "Manufacturer's user manual or authorised dealer contact",
+      "A compatible smartphone and the manufacturer's verified app link"
+    ],
+    "notes": [
+      "The supplied article is a third-party reference and is not an official government instruction or an endorsement of the app.",
+      "Its statement that some Smart BMS models may support control must not be advertised as a feature of every e-rickshaw.",
+      "Do not enter vehicle, account or payment credentials into an app unless the manufacturer confirms that the app is genuine."
+    ],
+    "links": [
+      [
+        "Third-party reference article supplied for this directory",
+        "https://edu.filmy4app.com/how-to-start-and-stop-e-rickshaw-using-mobile/",
+        "General explanation only; verify every step with the vehicle manufacturer"
+      ]
+    ]
+  },
+  "sanchar-saathi-tafcop-guide": {
+    "id": "sanchar-saathi-tafcop-guide",
+    "icon": "📲",
+    "type": "Government of India • Department of Telecommunications",
+    "title": "Check Mobile Connections Registered in Your Name – Sanchar Saathi",
+    "desc": "Use the DoT's TAFCOP service to review mobile connections shown against your identity and report connections you do not recognise.",
+    "status": "Official DoT citizen service",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Department of Telecommunications provides the Know Your Mobile Connections facility through Sanchar Saathi (also known as TAFCOP). It helps a subscriber view mobile connections issued in their name across telecom service providers and flag a connection that they do not recognise. The portal's current verification and request-status instructions control the process. This is a review and reporting service; it is not a substitute for contacting the relevant telecom operator where a number is active or disputed.",
+    "elig": [
+      "The person should have access to the mobile number and OTP verification method requested by the official portal.",
+      "Use the facility for connections associated with your own identity; do not attempt to access another person's telecom records.",
+      "The portal may display only the details made available by the telecom department's current system."
+    ],
+    "steps": [
+      "Open the official Sanchar Saathi website and choose the Know Your Mobile Connections / TAFCOP citizen service.",
+      "Enter your mobile number and complete the OTP verification shown on the official page.",
+      "Review the listed connections carefully, including the operator and number details displayed.",
+      "Use the portal's reporting option for a connection you do not recognise or no longer use, and select the reason requested.",
+      "Save the acknowledgement / request reference and check its status using the portal's tracking facility.",
+      "Contact the telecom operator if you need clarification or disconnection follow-up."
+    ],
+    "docs": [
+      "A mobile number that can receive the portal OTP",
+      "Your identity details as requested by the official portal",
+      "The connection details you wish to flag, if any"
+    ],
+    "notes": [
+      "Do not share an OTP or a screenshot containing full personal details with an agent or an unknown caller.",
+      "A connection appearing in the list does not by itself prove fraud; review it and use the official reporting process.",
+      "Use the official sancharsaathi.gov.in domain. Avoid look-alike websites and paid intermediaries."
+    ],
+    "links": [
+      [
+        "Sanchar Saathi – Department of Telecommunications",
+        "https://www.sancharsaathi.gov.in/Home/index.jsp",
+        "Official citizen services and TAFCOP entry point"
+      ],
+      [
+        "Department of Telecommunications",
+        "https://dot.gov.in/",
+        "Government department information"
+      ]
+    ]
+  },
+  "ceir-lost-stolen-mobile-guide": {
+    "id": "ceir-lost-stolen-mobile-guide",
+    "icon": "📵",
+    "type": "Government of India • DoT / C-DOT CEIR",
+    "title": "Block a Lost Phone or Unblock a Recovered Phone – CEIR",
+    "desc": "Submit a lost/stolen handset blocking request or request unblocking after recovery through the official CEIR service.",
+    "status": "Official CEIR service • police complaint and OTP verification may be required",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Central Equipment Identity Register (CEIR), available through the Department of Telecommunications' Sanchar Saathi service, supports blocking a lost or stolen handset and unblocking it after it is recovered. The official user manual asks users to arrange a police complaint (FIR or lost report), identity proof and a new SIM for the mobile connection so that OTP verification can be completed. A purchase invoice is optional in the manual. Keep the CEIR request ID because it is used to track the request.",
+    "elig": [
+      "For blocking, the applicant should be the user / owner reporting the lost or stolen handset and should have the required police complaint or lost report.",
+      "A replacement SIM for the affected mobile connection is required for OTP verification as described in the CEIR user manual.",
+      "For unblocking, the handset must have been recovered and the applicant must follow the CEIR portal's recovery / unblocking instructions.",
+      "The identity and request information must match the details submitted when the handset was blocked."
+    ],
+    "steps": [
+      "Report the loss or theft to the local police and obtain the FIR / lost report acknowledgement required for the CEIR request.",
+      "Get a replacement SIM for the same mobile connection from the telecom operator so that you can receive the verification OTP.",
+      "Open CEIR / Sanchar Saathi and select Block Lost / Stolen Mobile. Enter the handset and applicant details exactly as requested.",
+      "Upload the police complaint and identity proof; add the purchase invoice if available and requested.",
+      "Submit the request and save the CEIR request ID. Use the portal to check request status.",
+      "If the handset is recovered, open the Un-Block Found Mobile service and submit the original request details and recovery information as requested.",
+      "Follow the portal response and retain the acknowledgement. Contact the police / telecom operator where a separate report or SIM action is required."
+    ],
+    "docs": [
+      "Police complaint, FIR or lost-report acknowledgement",
+      "Identity proof of the applicant",
+      "Replacement SIM for the affected mobile connection to receive OTP",
+      "IMEI number(s) of the handset",
+      "Purchase invoice, if available (optional as stated in the CEIR manual)",
+      "Original CEIR request ID for status or unblocking"
+    ],
+    "notes": [
+      "Blocking the handset IMEI does not replace filing a police complaint or securing the mobile number with the telecom operator.",
+      "A dual-SIM handset may have more than one IMEI; follow the portal's instructions for every IMEI listed for the device.",
+      "Never publish your full IMEI, OTP or identity document on social media.",
+      "The official user manual describes the block and unblock process; the live CEIR portal may update its fields and checks."
+    ],
+    "links": [
+      [
+        "CEIR – Block or Unblock a Mobile Handset",
+        "https://www.ceir.gov.in/",
+        "Official lost / stolen phone service"
+      ],
+      [
+        "Sanchar Saathi",
+        "https://www.sancharsaathi.gov.in/",
+        "Department of Telecommunications citizen portal"
+      ],
+      [
+        "CEIR Mobile User Manual (PDF)",
+        "https://www.ceir.gov.in/HelpDocuments/English/CEIR_Mobile_User_Manual_English_v03.pdf",
+        "Official process and document checklist"
+      ]
+    ]
+  },
+  "imei-handset-genuineness-guide": {
+    "id": "imei-handset-genuineness-guide",
+    "icon": "🔍",
+    "type": "Government of India • DoT / CEIR",
+    "title": "Check a Mobile Phone's IMEI and Handset Genuineness",
+    "desc": "Check the handset's IMEI information through the official Sanchar Saathi / CEIR service before buying a used or new phone.",
+    "status": "Official device verification facility",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Department of Telecommunications' CEIR / Sanchar Saathi service includes a Know Genuineness of Your Mobile Handset facility. The official manual explains that a 15-digit IMEI can be found in the phone settings, on the device packaging or invoice, or by dialling *#06#. The portal can return handset information and status. This check is a useful precaution before purchase, but it is not a substitute for checking the seller, invoice, warranty and device condition.",
+    "elig": [
+      "Anyone checking a handset should have its correct 15-digit IMEI number.",
+      "For a dual-SIM phone, check each IMEI displayed by the device.",
+      "Do not use a publicly shared IMEI from another person's device."
+    ],
+    "steps": [
+      "On the phone, open Settings and find About Phone / IMEI information, or dial *#06# to display the IMEI.",
+      "Compare the IMEI shown on the phone with the box label and purchase invoice where available.",
+      "Open the official CEIR / Sanchar Saathi portal and select Know Genuineness of Your Mobile Handset.",
+      "Enter the 15-digit IMEI or use the scan option if it is offered, then submit the check.",
+      "Review the returned device information and any invalid, blacklisted or duplicate-status warning.",
+      "Do not buy or use a handset that the official portal identifies as blacklisted, invalid or suspicious; contact the seller and seek clarification."
+    ],
+    "docs": [
+      "The handset and its 15-digit IMEI",
+      "Original box label and purchase invoice, if available",
+      "Seller details and written proof of purchase for a second-hand device"
+    ],
+    "notes": [
+      "The CEIR manual also documents an SMS route: type KYM followed by the 15-digit IMEI and send it to 14422; confirm the current instruction on the official portal before use.",
+      "Do not share the full IMEI in public posts or with unknown callers.",
+      "A clean IMEI result does not prove that the seller owns the device or that the device has no other defects or financial dispute."
+    ],
+    "links": [
+      [
+        "CEIR / Sanchar Saathi – Official Portal",
+        "https://www.ceir.gov.in/",
+        "IMEI genuineness and handset services"
+      ],
+      [
+        "CEIR Mobile User Manual (PDF)",
+        "https://www.ceir.gov.in/HelpDocuments/English/CEIR_Mobile_User_Manual_English_v03.pdf",
+        "Official IMEI-check instructions"
+      ]
+    ]
+  },
+  "telecom-fraud-communication-report-guide": {
+    "id": "telecom-fraud-communication-report-guide",
+    "icon": "⚠️",
+    "type": "Government of India • Department of Telecommunications",
+    "title": "Report Suspected Fraud Calls, SMS or WhatsApp Communications",
+    "desc": "Use Sanchar Saathi's citizen reporting route for suspected telecom-related fraud communications and check the portal's current reporting conditions.",
+    "status": "Official reporting facility • use the current portal instructions",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Sanchar Saathi provides citizen-facing tools to report suspected misuse of telecom resources and suspected fraudulent communications. Use the official portal's relevant reporting option and provide accurate information about the communication. Reporting a suspicious call is not the same as registering a police FIR or reporting an unauthorised bank transaction; where money has been lost or an account is compromised, contact the bank and the appropriate cybercrime / police channel without delay.",
+    "elig": [
+      "The person submitting a report should have received or observed the suspicious communication and provide truthful details.",
+      "The exact type of report and submission window are governed by the current Sanchar Saathi page.",
+      "Do not submit a report based only on an unverified rumour or another person's private communication."
+    ],
+    "steps": [
+      "Open the official Sanchar Saathi website and select the reporting service that matches the incident.",
+      "Read the page's scope, time limit and instructions before entering any information.",
+      "Provide the caller / sender number, communication type, date and other evidence requested by the portal.",
+      "Submit the report and save any acknowledgement shown by the system.",
+      "If money has been lost, also contact your bank and the official national cybercrime reporting channel immediately; do not wait for the telecom report to be processed."
+    ],
+    "docs": [
+      "Caller or sender number and approximate date / time",
+      "Screenshot or message details, after hiding unrelated personal information",
+      "Transaction or bank complaint reference if money was lost"
+    ],
+    "notes": [
+      "The Sanchar Saathi report does not itself freeze a bank account or guarantee recovery of money.",
+      "Never share OTPs, UPI PINs, passwords or remote-access permissions with a caller claiming to be from DoT, police or a bank.",
+      "Use the official Sanchar Saathi domain and avoid copied forms on private websites."
+    ],
+    "links": [
+      [
+        "Sanchar Saathi – Official Portal",
+        "https://www.sancharsaathi.gov.in/",
+        "Department of Telecommunications citizen services"
+      ],
+      [
+        "National Cyber Crime Reporting Portal",
+        "https://cybercrime.gov.in/",
+        "Report cybercrime using the official government portal"
+      ]
+    ]
+  },
+  "maharashtra-police-online-ecomplaint-guide": {
+    "id": "maharashtra-police-online-ecomplaint-guide",
+    "icon": "👮",
+    "type": "Maharashtra • Maharashtra Police Citizen Portal",
+    "title": "File an Online Police Complaint in Maharashtra",
+    "desc": "Use the Maharashtra Police Citizen Portal's e-Complaint facility. The complaint is referred to the concerned police station for follow-up.",
+    "status": "Official Maharashtra Police citizen portal",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Maharashtra Police provides an online e-Complaint facility through its Citizen Portal. The police department's published guidance says an online complaint is referred to the concerned police station, where the complainant may be contacted for clarification or a statement. The Maharashtra Police notice explains the electronic complaint process under the Bharatiya Nagarik Suraksha Sanhita (BNSS), including signature / confirmation steps where an e-FIR is to be registered. An online complaint is not a guarantee that every submission will automatically become an FIR.",
+    "elig": [
+      "Use the portal for a genuine incident or information within the scope of the citizen e-Complaint facility.",
+      "Provide accurate contact details so the concerned police station can contact you.",
+      "For an urgent threat, violence or an offence requiring immediate police action, contact the police emergency service or visit the nearest police station instead of waiting for an online response."
+    ],
+    "steps": [
+      "Open the official Maharashtra Police Citizen Portal.",
+      "Choose the e-Complaint option and read the declaration and instructions shown on the portal.",
+      "Select the relevant complaint category and enter the incident details, location, date and contact information accurately.",
+      "Attach supporting material only where the portal permits and where it is relevant to the complaint.",
+      "Submit the complaint and save the acknowledgement / reference number.",
+      "Respond if the concerned police station contacts you for clarification or to record your statement.",
+      "Follow the police officer's instructions for signing or confirming the complaint if an e-FIR registration process applies."
+    ],
+    "docs": [
+      "Applicant name and a working contact number",
+      "Incident date, time and place",
+      "Clear description of what happened",
+      "Names / descriptions of involved persons, witnesses or vehicles, if known",
+      "Relevant photographs, documents or transaction records, where available",
+      "Existing police acknowledgement or report number, if any"
+    ],
+    "notes": [
+      "The Maharashtra Police portal states that the online complaint is referred to the concerned police station and the complainant may be called for clarification or a statement.",
+      "The Police Department's e-Complaint notice refers to the BNSS framework effective from 1 July 2024 and explains the signature / confirmation step for e-FIR registration.",
+      "False or fabricated complaints may attract legal action. Do not use this service for threats, harassment or knowingly false allegations.",
+      "For a cognizable offence, follow the legal procedure and the police station's direction; do not treat an online acknowledgement as proof that an FIR has been registered."
+    ],
+    "links": [
+      [
+        "Maharashtra Police Citizen Portal",
+        "https://citizen.mahapolice.gov.in/",
+        "Online complaint and citizen services"
+      ],
+      [
+        "Maharashtra Police – e-Complaint Guidance (PDF)",
+        "https://www.mahapolice.gov.in/uploads/citizen_portal_ecomplaint1.pdf",
+        "Department notice on online e-Complaint / e-FIR process"
+      ],
+      [
+        "Maharashtra Police – Citizen FAQ",
+        "https://citizen.mahapolice.gov.in/Citizen/MH/FAQ.aspx",
+        "FIR, non-cognizable reports and complaint guidance"
+      ]
+    ]
+  },
+  "maharashtra-ration-card-grievance-guide": {
+    "id": "maharashtra-ration-card-grievance-guide",
+    "icon": "🍚",
+    "type": "Maharashtra • Food, Civil Supplies and Consumer Protection Department",
+    "title": "Register a Ration Card or Fair Price Shop Complaint – Maharashtra",
+    "desc": "Submit a grievance about ration-card records, ration distribution or a Fair Price Shop through the Maharashtra RCMS grievance facility.",
+    "status": "Official Maharashtra RCMS grievance facility • helplines 1800-22-4950 and 1967",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Maharashtra's Food, Civil Supplies and Consumer Protection Department provides an online grievance facility through the Ration Card Management System (RCMS). The official portal offers grievance registration with a ration-card number and a route without a ration-card number. The portal notes that Aadhaar-linked mobile OTP authentication is required. The Department also publishes toll-free help numbers 1800-22-4950 and 1967; the One Nation One Ration Card helpline is 14445.",
+    "elig": [
+      "A Maharashtra resident may use the relevant RCMS grievance category for a ration-card or Public Distribution System issue.",
+      "The portal provides a route with a ration-card number for verified and approved cards, and a separate route without a ration-card number.",
+      "The portal requires Aadhaar-linked mobile authentication for OTP where specified.",
+      "A complaint should describe a real issue such as an incorrect household entry, delayed service, non-receipt of entitled ration or a Fair Price Shop concern."
+    ],
+    "steps": [
+      "Open the official Maharashtra RCMS portal and select Online Grievance / Grievance Registration.",
+      "Choose the grievance route available for your situation: with a verified ration-card number or without a ration-card number.",
+      "Select the State, District and Taluka / Sub-Division requested by the form.",
+      "Enter the applicant's name and contact details as required and complete the OTP authentication.",
+      "Describe the issue factually. Include the ration-card number or Fair Price Shop details only in the secure official form.",
+      "Submit the complaint and save the acknowledgement / grievance reference.",
+      "Use the portal's Know Your Grievance Status feature or the Department's helpline to follow up."
+    ],
+    "docs": [
+      "Ration-card number and copy, if applicable",
+      "Aadhaar-linked mobile access for OTP where required",
+      "Fair Price Shop name / number and village or area",
+      "Relevant month, entitlement, receipt, e-PoS slip or transaction details",
+      "A concise description and supporting evidence"
+    ],
+    "notes": [
+      "The official RCMS portal says the card-number route is for verified and approved ration cards; it also provides a route without a ration-card number.",
+      "Do not post Aadhaar, full ration-card details or OTP in public comments.",
+      "For ration distribution and PDS grievances, use the Food Department / RCMS route rather than a generic private 'Jan Sunwai for all States' website.",
+      "The duplicate ration-card complaint item in the supplied list is consolidated into this single service; there is one relevant grievance workflow, not two separate complaint portals."
+    ],
+    "links": [
+      [
+        "Maharashtra RCMS – Online Grievance",
+        "https://rcms.mahafood.gov.in/indexV.aspx",
+        "Official complaint registration and status"
+      ],
+      [
+        "Maharashtra Food Department – Grievance Redressal",
+        "https://mahafood.gov.in/en/grievance-redressal/",
+        "Department helplines and grievance information"
+      ],
+      [
+        "National Food Security Portal – Maharashtra",
+        "https://www.nfsa.gov.in/State/MH",
+        "State ration-card and PDS contact information"
+      ]
+    ]
+  },
+  "maharashtra-aaple-sarkar-grievance-guide": {
+    "id": "maharashtra-aaple-sarkar-grievance-guide",
+    "icon": "🏛️",
+    "type": "Maharashtra • Aaple Sarkar Grievance Redressal",
+    "title": "Submit and Track a Maharashtra Government Complaint – Aaple Sarkar",
+    "desc": "Register a grievance about an eligible Maharashtra government department or public service, then track it using the token number.",
+    "status": "Maharashtra grievance portal • stated resolution period: 21 working days",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Government of Maharashtra's Aaple Sarkar Grievance Redressal Portal is a one-stop channel for complaints about State Government services. The portal generates a token number after submission, provides status tracking and allows feedback on the resolution. The official portal states that grievances are to be addressed within 21 working days and provides an escalation route when the citizen is dissatisfied. Its checklist distinguishes District Level issues (such as village, taluka and district office functioning) from Mantralaya Level policy matters.",
+    "elig": [
+      "The issue should relate to a Maharashtra Government department, office or public service covered by the portal.",
+      "Choose the level and department that have jurisdiction over the issue.",
+      "For village, taluka or district office service problems, the portal instructs users to select District Level; policy matters should be routed to Mantralaya Level."
+    ],
+    "steps": [
+      "Open the official Aaple Sarkar Grievance Redressal Portal.",
+      "Register or log in using the citizen option and complete the verification shown on the website.",
+      "Read the filing checklist and select the correct department, grievance category and level.",
+      "Write a short, factual complaint. Mention earlier application or service-request numbers and the date of the interaction where relevant.",
+      "Upload relevant records if the portal requests or permits them, then submit the grievance.",
+      "Save the generated token number and use Track Grievance to monitor progress.",
+      "After a response, submit feedback. If dissatisfied or unresolved, use the portal's escalation / reminder options and follow the current instructions."
+    ],
+    "docs": [
+      "Applicant name and contact details",
+      "Department, office and service involved",
+      "Application, certificate, complaint or service-request reference number, if available",
+      "Dates and a factual description of the issue",
+      "Copies of relevant acknowledgements, notices or correspondence"
+    ],
+    "notes": [
+      "The portal's stated target is 21 working days; this is not a guarantee that every matter will be decided in the citizen's favour.",
+      "The portal advises District Level for village, taluka and district office issues and Mantralaya Level for policy-related grievances.",
+      "For a ration-card distribution complaint, the Food Department's dedicated RCMS grievance route may be more specific.",
+      "Technical support shown on the portal: 1800 120 8040."
+    ],
+    "links": [
+      [
+        "Aaple Sarkar – Maharashtra Grievance Portal",
+        "https://grievances.maharashtra.gov.in/en",
+        "Register, track, remind and escalate a grievance"
+      ],
+      [
+        "Maharashtra Rural Development Department – Grievance Redressal",
+        "https://rdd.maharashtra.gov.in/en/grievance-redressal/",
+        "Rural Development complaint route"
+      ]
+    ]
+  },
+  "pmo-cpgrams-public-grievance-guide": {
+    "id": "pmo-cpgrams-public-grievance-guide",
+    "icon": "🇮🇳",
+    "type": "Government of India • CPGRAMS / Prime Minister's Office",
+    "title": "Write to the Prime Minister / Register a Public Grievance – CPGRAMS",
+    "desc": "Use the PMO's official 'Write to the Prime Minister' route, which directs citizens to CPGRAMS for online grievance registration and tracking.",
+    "status": "Official Government of India grievance channel",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Prime Minister of India's official FAQ states that citizens wishing to send a grievance to the Prime Minister / PMO should use the 'Write to the Prime Minister' interaction on PMIndia. The citizen is guided to the Centralized Public Grievance Redress and Monitoring System (CPGRAMS), where the grievance is registered and a unique registration number is generated. CPGRAMS is the central public-grievance platform for complaints concerning Ministries, Departments and relevant authorities. The PMO FAQ also explains that the grievance may be forwarded to the Ministry, Department or State Government responsible for the subject.",
+    "elig": [
+      "Use the portal for a public grievance concerning a Central Government Ministry / Department or an issue within CPGRAMS scope.",
+      "A grievance concerning a State Government service may be forwarded to the relevant State authority where appropriate; a State-specific portal may be more direct.",
+      "The complaint should identify the department, service, dates and prior reference numbers where available."
+    ],
+    "steps": [
+      "Open the official PMIndia website and choose Interact with the Prime Minister / Write to the Prime Minister, or open the official CPGRAMS portal directly.",
+      "Register or log in using the portal's citizen process.",
+      "Select the relevant ministry / department and grievance category.",
+      "Write a clear factual complaint, including previous representations and reference numbers.",
+      "Upload relevant documents where the portal permits and submit the grievance.",
+      "Save the unique registration number and use View Status to follow the case.",
+      "If the grievance is forwarded to another authority, follow up with that authority using the same reference details."
+    ],
+    "docs": [
+      "Applicant contact and identity details as requested by the portal",
+      "Department / authority concerned",
+      "Previous application or complaint reference numbers",
+      "Dates, factual description and the relief requested",
+      "Relevant notices, acknowledgement receipts or supporting documents"
+    ],
+    "notes": [
+      "The PMO FAQ states that the 'Write to the Prime Minister' route leads to CPGRAMS registration and generates a unique registration number.",
+      "A grievance submitted to PMO may be forwarded to the authority that has jurisdiction; it is not personally adjudicated by the Prime Minister.",
+      "Do not use this portal for immediate police emergencies, court appeals or private disputes that fall outside public grievance jurisdiction.",
+      "Do not submit the same complaint repeatedly without checking its existing registration status."
+    ],
+    "links": [
+      [
+        "CPGRAMS – Central Public Grievance Portal",
+        "https://pgportal.gov.in/",
+        "Register and track public grievances"
+      ],
+      [
+        "PMIndia – Write to the Prime Minister",
+        "https://www.pmindia.gov.in/",
+        "Official PMO route to CPGRAMS"
+      ],
+      [
+        "PMO – Public Grievance FAQ",
+        "https://www.pmindia.gov.in/en/frequently-asked-questions-faq-2/",
+        "Official explanation of grievance submission"
+      ]
+    ]
+  },
+  "maharashtra-gram-panchayat-sarpanch-grievance-guide": {
+    "id": "maharashtra-gram-panchayat-sarpanch-grievance-guide",
+    "icon": "🏘️",
+    "type": "Maharashtra • Rural Development & Panchayat Raj Department",
+    "title": "Complain About a Gram Panchayat or Sarpanch – Maharashtra",
+    "desc": "Use the Maharashtra Rural Development grievance route for eligible complaints about Gram Panchayat services and local rural administration.",
+    "status": "Official Maharashtra Rural Development grievance route",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Maharashtra Rural Development and Panchayat Raj Department publishes a grievance-redressal route for citizens' complaints about services under the department. Its portal describes online submission, generation of a unique token, status tracking, a stated 21-working-day resolution period, feedback and escalation where the citizen is dissatisfied. For a complaint involving a Gram Panchayat, Sarpanch or village-level service, select the category and authority that actually handles the issue; not every allegation is decided by the same office.",
+    "elig": [
+      "The complaint should concern a Gram Panchayat, Panchayat Samiti, Zilla Parishad or a service under Maharashtra's Rural Development and Panchayat Raj Department.",
+      "The applicant should identify the village, Gram Panchayat and service / decision being challenged.",
+      "For allegations of corruption, criminal conduct or financial misconduct, a general service grievance may not be the only or correct legal route; use the appropriate competent authority as well."
+    ],
+    "steps": [
+      "Open the Maharashtra Rural Development Department's official Grievance Redressal page or the linked Aaple Sarkar portal.",
+      "Choose the relevant department / category and select the appropriate local level for the complaint.",
+      "Identify the Gram Panchayat, village, office or service and describe the issue chronologically.",
+      "Mention any application number, Gram Sabha resolution, tax receipt, work order or previous representation relevant to the complaint.",
+      "Upload documents or photographs only where permitted and avoid unrelated personal data.",
+      "Submit the grievance and save the generated token number.",
+      "Track the grievance. Use the feedback / escalation option if the response is unsatisfactory."
+    ],
+    "docs": [
+      "Village name, Gram Panchayat name and Taluka / District",
+      "Applicant contact details",
+      "Description of the event, decision or service problem with dates",
+      "Copies of applications, receipts, Gram Sabha minutes or relevant orders, if available",
+      "Photographs or other supporting records, where relevant and lawfully obtained"
+    ],
+    "notes": [
+      "The Rural Development Department states a 21-working-day resolution target and provides escalation / feedback steps; this is not a guaranteed outcome.",
+      "A complaint should be factual and supported by documents. Do not publish private phone numbers, Aadhaar numbers or unverified accusations.",
+      "For policy matters, choose the higher department level; for local office functioning, follow the Aaple Sarkar filing checklist.",
+      "Where the issue involves a crime or immediate threat, contact the police separately."
+    ],
+    "links": [
+      [
+        "Rural Development & Panchayat Raj Department – Grievance Redressal",
+        "https://rdd.maharashtra.gov.in/en/grievance-redressal/",
+        "Official department complaint guidance"
+      ],
+      [
+        "Aaple Sarkar – Maharashtra Grievance Portal",
+        "https://grievances.maharashtra.gov.in/en",
+        "Submit, track and escalate complaints"
+      ],
+      [
+        "Maharashtra Government",
+        "https://maharashtra.gov.in/",
+        "Department and district directory"
+      ]
+    ]
+  },
+  "national-consumer-helpline-guide": {
+    "id": "national-consumer-helpline-guide",
+    "icon": "🛍️",
+    "type": "Government of India • Department of Consumer Affairs",
+    "title": "Register a Consumer Complaint – National Consumer Helpline",
+    "desc": "Raise a pre-litigation consumer grievance about products or services through the Department of Consumer Affairs' official channel.",
+    "status": "National Consumer Helpline • 1915",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The National Consumer Helpline (NCH) is the Department of Consumer Affairs' consumer grievance channel. Consumers can submit a complaint about a product or service and share the transaction details and supporting records. The helpline is a pre-litigation grievance mechanism; if the matter is not resolved, consumers may consider the formal Consumer Commission route through the appropriate official platform.",
+    "elig": [
+      "The complainant should be a consumer or an authorised person raising a genuine consumer transaction issue.",
+      "The complaint should identify the seller, service provider, product or service and the relief requested.",
+      "Keep invoices, payment proof and previous correspondence where available."
+    ],
+    "steps": [
+      "Open the official National Consumer Helpline portal.",
+      "Register or sign in using the available consumer process, or use the published helpline 1915.",
+      "Select the relevant sector and grievance category.",
+      "Enter the seller / company details, transaction date, amount and a concise description of the issue.",
+      "Upload the invoice, warranty, payment confirmation or correspondence if requested.",
+      "Submit the complaint and save the docket / acknowledgement number.",
+      "Track the response and retain the record. If unresolved, review the formal Consumer Commission filing route."
+    ],
+    "docs": [
+      "Purchase invoice, order ID or service agreement",
+      "Payment proof and transaction date",
+      "Warranty or service request record, if applicable",
+      "Emails, messages or written complaint to the seller",
+      "A clear description of the remedy requested"
+    ],
+    "notes": [
+      "The National Consumer Helpline is a grievance channel and does not guarantee a refund or replacement.",
+      "Use the formal Consumer Commission process for matters requiring adjudication where the helpline route does not resolve the dispute.",
+      "Do not share bank OTPs, card CVV or UPI PIN in a complaint or with a caller claiming to be an NCH agent."
+    ],
+    "links": [
+      [
+        "National Consumer Helpline",
+        "https://consumerhelpline.gov.in/public/",
+        "Official consumer grievance portal"
+      ],
+      [
+        "Department of Consumer Affairs",
+        "https://consumeraffairs.nic.in/",
+        "Government consumer-protection information"
+      ]
+    ]
+  },
+  "mahadiscom-electricity-complaint-guide": {
+    "id": "mahadiscom-electricity-complaint-guide",
+    "icon": "⚡",
+    "type": "Maharashtra • MSEDCL / Mahavitaran",
+    "title": "Register an Electricity Complaint with Mahavitaran – Maharashtra",
+    "desc": "Raise a billing, supply or service complaint with MSEDCL through its consumer channels and keep the complaint reference for follow-up.",
+    "status": "MSEDCL customer care: 1912 / 19120 / 1800-233-3435 / 1800-212-3435",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Maharashtra State Electricity Distribution Company Limited (MSEDCL / Mahavitaran) states that consumers can register billing, power-supply and service complaints through its portal, mobile app, toll-free number and listed social channels. Complaints are recorded in its CRM system and assigned to the concerned field officer. Its official contact page lists 1912, 19120, 1800-233-3435 and 1800-212-3435. A consumer should retain the service request or complaint number and follow the instructions for escalation if it is not resolved.",
+    "elig": [
+      "The complaint should relate to an MSEDCL electricity connection or service area.",
+      "Keep the 12-digit consumer number and billing unit (BU) details available where requested.",
+      "Use the correct category for power failure, billing, meter, payment or service issues."
+    ],
+    "steps": [
+      "Open Mahavitaran Web Self Service or the official MSEDCL contact page.",
+      "Sign in or select the relevant consumer service; the portal may require the consumer number and OTP.",
+      "Choose the complaint / service-request category that matches the issue.",
+      "Describe the problem, affected connection and date. Attach a bill or supporting evidence if requested.",
+      "Submit the request and save the complaint / service-request number.",
+      "Track the status through the same portal or contact the official customer-care numbers.",
+      "If the issue is not resolved, follow MSEDCL's published grievance escalation procedure and the applicable Consumer Grievance Redressal Forum route."
+    ],
+    "docs": [
+      "12-digit MSEDCL consumer number and billing unit, where requested",
+      "Latest electricity bill",
+      "Registered mobile number for OTP / updates",
+      "Photograph of meter or fault, if relevant and safe to obtain",
+      "Previous complaint number, if the issue is recurring"
+    ],
+    "notes": [
+      "MSEDCL customer-care numbers published on its official site include 1912, 19120, 1800-233-3435 and 1800-212-3435.",
+      "For a power-failure complaint, follow the current missed-call / SMS instructions on MSEDCL's contact page; the listed SMS format is NOPOWER followed by the 12-digit consumer number.",
+      "Never approach an unauthorised person to reconnect supply or open a meter. Electrical repairs should be handled by authorised personnel."
+    ],
+    "links": [
+      [
+        "MSEDCL – Web Self Service",
+        "https://wss.mahadiscom.in/wss/wss?Lang=English",
+        "Consumer account, service requests and complaint status"
+      ],
+      [
+        "MSEDCL – Contact Us",
+        "https://www.mahadiscom.in/en/contact-us/",
+        "Official complaint numbers and methods"
+      ],
+      [
+        "MSEDCL – Home",
+        "https://www.mahadiscom.in/en/home/",
+        "Official utility information"
+      ]
+    ]
+  },
+  "mahadiscom-bill-payment-history-guide": {
+    "id": "mahadiscom-bill-payment-history-guide",
+    "icon": "🧾",
+    "type": "Maharashtra • MSEDCL / Mahavitaran Web Self Service",
+    "title": "View, Pay and Download a Mahavitaran Electricity Bill",
+    "desc": "Use MSEDCL Web Self Service to view and pay a current bill, download earlier bills and review payment history.",
+    "status": "Official MSEDCL Web Self Service",
+    "updated": "Information checked 25 December 2026",
+    "overview": "MSEDCL's Web Self Service (WSS) portal allows consumers to manage their consumer numbers online. Its published help information says users can view and pay the latest bill through My Account, review earlier bills and payment history, view consumer information and raise or track service requests. A registered WSS account is used for account features; OTP verification may be sent to the mobile number registered against the consumer number.",
+    "elig": [
+      "The service is for an MSEDCL / Mahavitaran consumer connection.",
+      "Keep the consumer number and billing unit (BU) details available.",
+      "To view billing and payment history, use the registered WSS account and the OTP method shown by the portal."
+    ],
+    "steps": [
+      "Open the official Mahavitaran WSS portal.",
+      "For account-based services, select New User Registration if you do not already have a login and complete the form.",
+      "Add the consumer number to your account using the instructions and OTP sent to the registered mobile number.",
+      "Open My Account to view the current bill and payment option.",
+      "Use the earlier-bill or payment-history screens to review past records and download the available bill details.",
+      "Before paying, compare the consumer number, billing period and amount shown on the portal.",
+      "Save the official payment receipt / transaction reference after successful payment."
+    ],
+    "docs": [
+      "MSEDCL consumer number and BU code, if requested",
+      "Mobile number registered with the electricity connection",
+      "WSS username and password, if already registered",
+      "Payment method supported by the official portal"
+    ],
+    "notes": [
+      "MSEDCL says facilities without registration are also available for selected tasks, while billing history and payment history require login.",
+      "Use the receipt generated by MSEDCL to verify a payment; a bank debit or wallet screenshot alone may not confirm that the utility has posted the payment.",
+      "This is the Maharashtra MSEDCL portal. Uttar Pradesh consumers must use UPPCL or their own distribution company."
+    ],
+    "links": [
+      [
+        "Mahavitaran Web Self Service",
+        "https://wss.mahadiscom.in/wss/wss?Lang=English",
+        "View/pay bills, earlier bills and payment history"
+      ],
+      [
+        "MSEDCL Official Website",
+        "https://www.mahadiscom.in/en/home/",
+        "Utility services and consumer information"
+      ]
+    ]
+  },
+  "mahadiscom-new-connection-service-guide": {
+    "id": "mahadiscom-new-connection-service-guide",
+    "icon": "🔌",
+    "type": "Maharashtra • MSEDCL / Mahavitaran",
+    "title": "Apply for a New Electricity Connection or Load Change – Maharashtra",
+    "desc": "Start a new-connection or load-related request through MSEDCL's official portal and follow the current document checklist shown for your category.",
+    "status": "Official MSEDCL consumer service • conditions vary by connection type",
+    "updated": "Information checked 25 December 2026",
+    "overview": "MSEDCL lists online consumer facilities for new electricity connections and requests such as load enhancement. The required form, technical documents, charges and processing steps depend on the connection type, premises, load and applicable regulations. Use the portal's current instructions rather than a generic document list from a third-party site. Existing consumers can also manage service requests through the Web Self Service portal.",
+    "elig": [
+      "Applicants must apply to the distribution licensee serving the premises; this guide is for MSEDCL / Mahavitaran areas.",
+      "New connection, load enhancement, category change and other service requests are separate request types.",
+      "The applicant must have lawful access to the premises and meet the applicable electricity-supply and safety requirements."
+    ],
+    "steps": [
+      "Open the official MSEDCL website or Web Self Service portal.",
+      "Choose New Connection or the appropriate existing-consumer service request.",
+      "Read the instructions for the selected connection category and load before starting the form.",
+      "Enter applicant, premises, contact and load details exactly as supported by the records.",
+      "Upload the documents requested by the current portal checklist and pay only the official charges displayed.",
+      "Submit the application and save its acknowledgement / application number.",
+      "Track the application and complete any inspection, wiring or technical requirements communicated by MSEDCL."
+    ],
+    "docs": [
+      "Applicant identity and contact details",
+      "Premises ownership / occupancy or other accepted right-to-use evidence, as applicable",
+      "Premises address and connection details",
+      "Load requirement and category information",
+      "Electrical installation / contractor or test documents where required by the portal",
+      "Any category-specific declaration or consent requested by MSEDCL"
+    ],
+    "notes": [
+      "Do not assume the same documents or charges apply to every domestic, commercial, agricultural or industrial connection.",
+      "Never pay an unofficial agent or personal UPI ID for a new connection.",
+      "Use the application receipt to track the request and raise a service complaint through official MSEDCL channels if the application stalls."
+    ],
+    "links": [
+      [
+        "MSEDCL Web Self Service",
+        "https://wss.mahadiscom.in/wss/wss?Lang=English",
+        "New connection and existing consumer service requests"
+      ],
+      [
+        "MSEDCL Official Website",
+        "https://www.mahadiscom.in/en/home/",
+        "Current connection information and instructions"
+      ],
+      [
+        "MSEDCL Contact Us",
+        "https://www.mahadiscom.in/en/contact-us/",
+        "Customer-care contacts"
+      ]
+    ]
+  },
+  "uppcl-bill-relief-ots-guide": {
+    "id": "uppcl-bill-relief-ots-guide",
+    "icon": "⚡",
+    "type": "Uttar Pradesh • UPPCL • State-specific scheme",
+    "title": "UPPCL Electricity Bill Relief / One-Time Settlement (OTS) – Uttar Pradesh",
+    "desc": "Check UPPCL's current official bill-relief notice. The 2025–26 Bijli Bill Rahat Yojana window is over; do not reuse its old terms as a live offer.",
+    "status": "2025–26 scheme closed • verify the next cycle's signed UPPCL order",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The supplied electricity-relief link belongs to Uttar Pradesh Power Corporation Limited (UPPCL), not Maharashtra Mahavitaran. UPPCL's signed order for Bijli Bill Rahat Yojana 2025–26 stated an implementation period from 1 December 2025 to 28 February 2026 for specified domestic and commercial categories and eligible arrears / theft-assessment cases. That period has ended. News reporting dated 25 December 2026 refers to a 2026–27 bill-settlement initiative, but this review did not locate the final signed UPPCL circular for that new cycle. Therefore, users must check the current official UPPCL notice before registering, paying a deposit or relying on any concession.",
+    "elig": [
+      "The 2025–26 scheme was for specified UPPCL consumer categories and was not a nationwide or Maharashtra scheme.",
+      "Eligibility and any current OTS benefit must be confirmed from the latest UPPCL signed order and the consumer's account details.",
+      "Do not assume that every outstanding bill, connection type or legal / recovery case qualifies."
+    ],
+    "steps": [
+      "Confirm that the electricity connection is served by a UPPCL distribution company in Uttar Pradesh.",
+      "Open the official UPPCL consumer portal and its latest notices / updates.",
+      "Download the current signed scheme order and check the applicable load, consumer category, arrears, payment window and exclusions.",
+      "Enter the account number and district only on the official UPPCL portal if a current registration facility is open.",
+      "Review the displayed principal, surcharge, registration amount and payment schedule before submitting.",
+      "Save the official acknowledgement and payment receipt. Contact UPPCL customer care or the relevant DISCOM if the account calculation is disputed."
+    ],
+    "docs": [
+      "UPPCL account number and district",
+      "Latest electricity bill / arrears details",
+      "Registered mobile number for portal OTP or account verification",
+      "Any recovery, assessment or dispute reference relevant to the account"
+    ],
+    "notes": [
+      "The official UPPCL 2025–26 order gave a scheme period of 1 December 2025 to 28 February 2026; it is not an active 2026–27 application window.",
+      "The 2025–26 signed order included specified load and category restrictions. Its discounts and conditions must not be copied into a later scheme.",
+      "As at 25 December 2026, reports of a new 2026–27 initiative are not a substitute for the signed UPPCL circular. This guide intentionally does not state unverified discount percentages or eligibility.",
+      "This service is for Uttar Pradesh only. Maharashtra consumers should use Mahavitaran / MSEDCL."
+    ],
+    "links": [
+      [
+        "UPPCL Consumer Portal",
+        "https://consumer.uppcl.org/wss/",
+        "Official Uttar Pradesh bill, account and consumer services"
+      ],
+      [
+        "UPPCL – 2025–26 Bill Relief Order (PDF)",
+        "https://uppcl.org/site/writereaddata/UploadNews/pdf/C_202511211058338533.pdf",
+        "Historical signed order; period has ended"
+      ],
+      [
+        "UPPCL Official Website",
+        "https://uppcl.org/",
+        "Check the latest notices for any new OTS order"
+      ]
+    ]
+  },
+  "uppcl-bill-payment-self-generation-guide": {
+    "id": "uppcl-bill-payment-self-generation-guide",
+    "icon": "🧾",
+    "type": "Uttar Pradesh • UPPCL consumer services",
+    "title": "Pay an Electricity Bill or Generate a Self Bill – UPPCL Uttar Pradesh",
+    "desc": "Use the UPPCL consumer portal for bill payment and the Self Bill Generation option where it is available for the connection.",
+    "status": "Official UPPCL portal • Uttar Pradesh only",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The supplied bill-payment and login links point to Uttar Pradesh Power Corporation Limited's consumer portal. The portal lists bill payment, bill history and a Self Bill Generation facility, along with account and service-request options. These are Uttar Pradesh services and should not be labelled as Maharashtra electricity services. Availability of self-bill generation may depend on the consumer type and the instructions displayed after entering the account details.",
+    "elig": [
+      "The electricity connection must be under UPPCL or the relevant Uttar Pradesh distribution company.",
+      "The consumer should have the account number and district details requested by the portal.",
+      "Self Bill Generation should be used only when the portal offers the option for that connection and the consumer is permitted to submit a self-reading."
+    ],
+    "steps": [
+      "Open the official UPPCL consumer portal.",
+      "For bill payment, choose Pay Bill / Quick Bill Payment and enter the district and account number or the alternate method shown.",
+      "Review the consumer name, account and bill amount before proceeding to payment.",
+      "For a self-generated bill, sign in through the official portal and choose Self Bill Generation if it is enabled for the connection.",
+      "Enter only the meter readings and other information requested by the official form; follow the portal's reading / photo rules.",
+      "Submit the self-bill request and review the generated bill before making payment.",
+      "Save the transaction receipt and check the bill-payment history or request status."
+    ],
+    "docs": [
+      "UPPCL account number and district",
+      "Registered mobile number / portal login where required",
+      "Current meter reading and meter details for eligible self-bill requests",
+      "Payment method supported by the official portal"
+    ],
+    "notes": [
+      "The supplied self-bill-generation URL is a UPPCL login route and is not an MSEDCL / Mahavitaran facility.",
+      "Do not guess a meter reading or submit a reading for a meter you do not control.",
+      "If the portal does not show Self Bill Generation for the account, contact UPPCL / the local DISCOM instead of using an unrelated third-party form."
+    ],
+    "links": [
+      [
+        "UPPCL Consumer Services",
+        "https://consumer.uppcl.org/wss/",
+        "Official consumer dashboard"
+      ],
+      [
+        "UPPCL – Pay Bill",
+        "https://consumer.uppcl.org/wss/pay_bill",
+        "Official online bill payment"
+      ],
+      [
+        "UPPCL – Consumer Login",
+        "https://consumer.uppcl.org/wss/auth/login",
+        "Self Bill Generation and account services"
+      ]
+    ]
+  },
+  "ecourts-case-search-status-next-date-guide": {
+    "id": "ecourts-case-search-status-next-date-guide",
+    "icon": "⚖️",
+    "type": "India • eCourts Services – District and Taluka Courts",
+    "title": "Search Court Cases, Check Case Status and Next Hearing Date – eCourts",
+    "desc": "Search available district and taluka court cases by party name, CNR, case number or other supported details, then review case history and hearing information.",
+    "status": "Official eCourts Services • search results depend on correct court and party details",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The eCourts Services portal allows users to search district and taluka court matters by CNR number and, where a CNR is not available, by case number, filing number, party name, advocate name, FIR number or Act. The official help guide says a party-name search requires selection of the court complex, a party-name entry and the registration year; users can choose Pending, Disposed or Both. A case history can include status, hearing history and orders. Searching online is a useful way to find records, but it cannot certify that no case exists anywhere in India.",
+    "elig": [
+      "The user should know the likely State, District, Court Complex or court jurisdiction.",
+      "For a CNR search, use the complete 16-character alphanumeric CNR without spaces or hyphens.",
+      "For party-name search, use at least three characters or the full name, and enter the correct case registration year.",
+      "The search is limited to records available in the eCourts system and the court details selected."
+    ],
+    "steps": [
+      "Open the official eCourts Case Status page.",
+      "Select the State, District, Court Complex and Establishment where the matter may have been filed.",
+      "Choose Search by Petitioner / Respondent to look for a case filed by or against a person; enter the name and registration year.",
+      "Select Pending, Disposed or Both. If the case status is unknown, select Both and complete the captcha.",
+      "Alternatively, search using the 16-character CNR or the case type, case number and year.",
+      "Open the matching result and review the parties, case details, status, hearing history and orders.",
+      "Check the latest hearing-history entry for the next listing date and verify any important date with the court / advocate."
+    ],
+    "docs": [
+      "Person's full name and common spelling variants",
+      "Likely State, District and court complex",
+      "Case registration year, if known",
+      "CNR number, case type and case number, if available",
+      "FIR number or advocate details if using those search options"
+    ],
+    "notes": [
+      "A search with no result does not prove that a person has no case. The matter may be in another court, use a different spelling, be newly filed, be in a different system or not be publicly searchable.",
+      "eCourts case search is not a title-clearance certificate, police verification or legal background-check certificate.",
+      "A next hearing date can change. Confirm an important court date from the latest official order, cause list or the advocate / court registry.",
+      "The official eCourts guide lists Case Details, Case Status, Hearing History and Orders in the case-history view."
+    ],
+    "links": [
+      [
+        "eCourts – Case Status",
+        "https://services.ecourts.gov.in/ecourtindia_v6/?p=casestatus/index",
+        "Search by party name, case number or other fields"
+      ],
+      [
+        "eCourts Services – Help and User Guide",
+        "https://services.ecourts.gov.in/App/apphelp.html",
+        "Official search and case-history instructions"
+      ],
+      [
+        "eCourts Services – FAQ",
+        "https://services.ecourts.gov.in/App/appfaq.html",
+        "CNR, case status and hearing-history information"
+      ]
+    ]
+  },
+  "maharashtra-eqjcourts-revenue-case-guide": {
+    "id": "maharashtra-eqjcourts-revenue-case-guide",
+    "icon": "🏛️",
+    "type": "Maharashtra • Revenue and quasi-judicial courts",
+    "title": "Check Maharashtra Revenue Court Case Status – e-QJCourts",
+    "desc": "Use the Maharashtra e-QJCourts portal for revenue and quasi-judicial matters handled by Collector, SDO and Taluka-level revenue offices.",
+    "status": "Official Maharashtra revenue-court portal",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Maharashtra district administration pages direct citizens to e-QJCourts for revenue-court matters. The Thane District service description says the portal monitors cases at Collector Office, Sub-Divisional Office and Taluka offices and provides case status, next hearing dates and final judgments. This is different from the national eCourts system for regular district and higher-court cases. Use the portal relevant to the revenue authority that has jurisdiction over the land or dispute.",
+    "elig": [
+      "The case should be a revenue or quasi-judicial matter before a Maharashtra revenue authority.",
+      "The relevant Collector, Sub-Divisional Officer or Taluka-level court must fall within the portal's coverage.",
+      "Users should have the case number, party name, district or other identifying details requested by the portal."
+    ],
+    "steps": [
+      "Open the official e-QJCourts portal through the Maharashtra district administration service link.",
+      "Choose the relevant district / revenue court or search option shown on the current portal.",
+      "Enter the case or party details exactly as recorded in the notice or acknowledgement.",
+      "Review the displayed case status, next hearing date and order information where publicly available.",
+      "Download or save the available order / case details for your records.",
+      "If a case cannot be located or a public search option is not available, contact the concerned Collector, SDO or Tahsil office using the case reference."
+    ],
+    "docs": [
+      "Revenue case number or application reference",
+      "District, Taluka and concerned revenue office",
+      "Names of applicant / respondent as shown in the case record",
+      "Any hearing notice, order or previous acknowledgement"
+    ],
+    "notes": [
+      "e-QJCourts concerns Maharashtra revenue / quasi-judicial cases; it does not search every civil, criminal or High Court case.",
+      "A blank search result should not be treated as a legal confirmation that a plot has no dispute.",
+      "For ordinary civil litigation concerning land, use eCourts as well; for title and encumbrance checks, obtain the relevant land and registration records and legal advice."
+    ],
+    "links": [
+      [
+        "Maharashtra e-QJCourts",
+        "https://eqjcourts.gov.in/startup/default.php",
+        "Revenue-court case status and orders"
+      ],
+      [
+        "Nagpur District – e-QJCourts",
+        "https://nagpur.gov.in/service/e-qjcourts/",
+        "Official district service link"
+      ],
+      [
+        "Thane District – Revenue Court e-QJCourts",
+        "https://thane.nic.in/en/service/revenue-court-e-disnic/",
+        "Portal scope and offices covered"
+      ]
+    ]
+  },
+  "up-vaad-disputed-land-case-guide": {
+    "id": "up-vaad-disputed-land-case-guide",
+    "icon": "🌾",
+    "type": "Uttar Pradesh • Revenue Court Computerized Management System (RCCMS)",
+    "title": "Check Whether a Plot Is in a Revenue Case – Uttar Pradesh VAAD Portal",
+    "desc": "Use Uttar Pradesh's RCCMS / VAAD portal to search revenue-court matters, including disputed plot / gata information and party-wise cases.",
+    "status": "Uttar Pradesh only • not a Maharashtra or all-India property search",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The supplied VAAD link belongs to Uttar Pradesh's Revenue Court Computerized Management System (RCCMS). The official portal lists case-status search options including computerized case number, case number and year, party name, hearing / listing date, revenue village and disputed plot / gata status. It is intended for Uttar Pradesh revenue-court proceedings. For land in Maharashtra, use Maharashtra e-QJCourts for revenue matters and eCourts for ordinary judicial cases instead.",
+    "elig": [
+      "The land or revenue case must fall within Uttar Pradesh's revenue-court system.",
+      "The user should know the relevant district, tehsil, village, plot / gata or party details as requested by the portal.",
+      "The portal's result covers records available in RCCMS; it is not a nationwide property-title search."
+    ],
+    "steps": [
+      "Open the official Uttar Pradesh RCCMS / VAAD portal.",
+      "Choose the relevant search option, such as Disputed Plot, Case Number, Party Name or computerized case number.",
+      "Select or enter the district, tehsil, revenue village, plot / gata or party details requested by the selected search.",
+      "Submit the search and review matching cases, dates, court details and orders.",
+      "Open the relevant case record and save the case number / order reference.",
+      "For an important property transaction, independently verify land records, registration entries and the current status with the relevant revenue office or a qualified property lawyer."
+    ],
+    "docs": [
+      "Uttar Pradesh district and tehsil",
+      "Revenue village and plot / gata number, where relevant",
+      "Party names or case number / registration year",
+      "Any order, notice or property record available to the applicant"
+    ],
+    "notes": [
+      "This portal is for Uttar Pradesh only. The original vaad.up.nic.in address supplied in the request is not the preferred current link; the official RCCMS portal is vaad.up.gov.in.",
+      "A VAAD result does not establish clear title, ownership or the absence of every possible civil, criminal, bank or private encumbrance.",
+      "For Maharashtra land, use e-QJCourts and eCourts rather than Uttar Pradesh's VAAD service."
+    ],
+    "links": [
+      [
+        "Uttar Pradesh RCCMS / VAAD – English",
+        "https://vaad.up.gov.in/en-in/Default_Eng.aspx",
+        "Official case status, party-wise and disputed-plot search"
+      ],
+      [
+        "Uttar Pradesh RCCMS – Main Portal",
+        "https://vaad.up.gov.in/",
+        "Official revenue-court portal"
+      ],
+      [
+        "Uttar Pradesh Government",
+        "https://up.gov.in/",
+        "State government information"
+      ]
+    ]
+  },
+  "maharashtra-mahabhulekh-712-property-card-guide": {
+    "id": "maharashtra-mahabhulekh-712-property-card-guide",
+    "icon": "🌾",
+    "type": "Maharashtra • Land Records Department",
+    "title": "View Maharashtra 7/12, 8A and Property Card Records",
+    "desc": "Use MahaBhulekh to view available Maharashtra land-record extracts after selecting the correct district, taluka and village.",
+    "status": "Official Maharashtra land-record portal",
+    "updated": "Information checked 25 December 2026",
+    "overview": "MahaBhulekh is the Maharashtra land-record portal used to view 7/12 extracts, 8A records and property cards where the relevant record is available. Users must select the correct district, taluka, village and record type. A displayed extract is a land-record entry; it should not be treated on its own as a final legal opinion on ownership, title or the absence of disputes.",
+    "elig": [
+      "The service applies to Maharashtra land records available in the portal.",
+      "The user should know the district, taluka, village and survey / group number or property-card details.",
+      "Some official or digitally signed uses may require a separate digitally signed record service."
+    ],
+    "steps": [
+      "Open the official MahaBhulekh portal.",
+      "Select the division, district, taluka and village.",
+      "Choose the relevant record type, such as 7/12, 8A or Property Card.",
+      "Search using the survey / group number or the name-based option made available by the portal.",
+      "Check the holder names, area, assessment and other record entries carefully.",
+      "For a digitally signed copy or official transaction, follow the linked Mahabhumi service and fee instructions."
+    ],
+    "docs": [
+      "District, Taluka and Village",
+      "Survey / Group Number or Property Card reference",
+      "Holder name, if using a name-based search",
+      "Mobile / payment details only if a linked paid / signed service requires them"
+    ],
+    "notes": [
+      "A free view-only extract may not be accepted wherever a digitally signed record is specifically required.",
+      "Land-record entries can be disputed or subject to mutation and court proceedings; verify the latest record and connected orders before a transaction.",
+      "A 7/12 extract is not a substitute for the sale deed, title search or encumbrance review."
+    ],
+    "links": [
+      [
+        "MahaBhulekh – Maharashtra Land Records",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "View 7/12, 8A and property-card records"
+      ],
+      [
+        "Mahabhumi – Integrated Land Records Dashboard",
+        "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard",
+        "Digitally signed and related land services"
+      ]
+    ]
+  },
+  "maharashtra-mahabhumi-land-maps-guide": {
+    "id": "maharashtra-mahabhumi-land-maps-guide",
+    "icon": "🗺️",
+    "type": "Maharashtra • Mahabhumi / Land Records",
+    "title": "Find Maharashtra Land Maps and Integrated Land Record Services",
+    "desc": "Open the Mahabhumi dashboard for official map, record and linked land-revenue services available for the selected area.",
+    "status": "Official Maharashtra land-records dashboard",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Maharashtra Mahabhumi dashboard brings together land-record services and linked facilities. Availability of a map or record depends on the location, survey information and the service shown on the portal. Use the dashboard to find the applicable official service rather than relying on an unofficial map or a third-party land-record printout.",
+    "elig": [
+      "The land must be within Maharashtra and have the district / village / survey details needed by the selected service.",
+      "Some services may require a login, payment, digitally signed record or separate application.",
+      "A map view and a legally certified survey / demarcation are not the same service."
+    ],
+    "steps": [
+      "Open the official Mahabhumi dashboard.",
+      "Choose the land-map or relevant record service shown for your location.",
+      "Select the district, taluka, village and survey / group number as requested.",
+      "Review the map and record identifiers to confirm that the correct parcel has been selected.",
+      "Use the service's download / payment option where a certified or digitally signed copy is required.",
+      "For boundary disputes or official measurement, apply through the relevant land-records / e-Mojni process rather than relying only on a screen map."
+    ],
+    "docs": [
+      "District, Taluka and Village",
+      "Survey / Group Number or property-card reference",
+      "Applicant contact details where the portal requires registration",
+      "Payment and application information for paid services, if applicable"
+    ],
+    "notes": [
+      "An online map is a reference view; it is not a substitute for an official measurement, demarcation order or registered conveyance.",
+      "Check the record date and survey number before relying on downloaded information.",
+      "For a dispute over boundaries, use the official measurement process and preserve the application acknowledgement."
+    ],
+    "links": [
+      [
+        "Mahabhumi – Maharashtra Land Records Dashboard",
+        "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard",
+        "Official integrated map and records services"
+      ],
+      [
+        "MahaBhulekh",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "7/12, 8A and property-card search"
+      ]
+    ]
+  },
+  "maharashtra-ehakk-mutation-guide": {
+    "id": "maharashtra-ehakk-mutation-guide",
+    "icon": "📝",
+    "type": "Maharashtra • Land Records / e-Hakk",
+    "title": "Apply for or Track a Maharashtra Land Mutation – e-Hakk",
+    "desc": "Use the official land-records route for mutation-related requests and follow the current taluka / village instructions.",
+    "status": "Official Maharashtra land-record service • scrutiny by the competent revenue office",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Mutation (ferfar) is the process of updating the revenue record after a relevant event such as a transfer, inheritance or other legally recognised change. Maharashtra's land-records department provides online e-Hakk and linked mutation facilities. The exact form, supporting record and verification path depend on the reason for mutation and the local record. An online submission does not itself transfer ownership or guarantee that a mutation will be certified.",
+    "elig": [
+      "The applicant should have a valid basis for requesting the specific record change, such as a registered document, inheritance or another accepted legal event.",
+      "The request must relate to the correct village and survey / group number.",
+      "The competent Talathi / Circle / revenue office reviews the application and supporting records under the applicable process."
+    ],
+    "steps": [
+      "Open the Maharashtra Land Records / e-Hakk service from the official department portal.",
+      "Select the relevant mutation reason and enter district, taluka, village and survey details.",
+      "Enter applicant and interested-party information exactly as supported by the source documents.",
+      "Upload the deed, inheritance or other supporting records requested for the selected mutation reason.",
+      "Submit the application and save the acknowledgement / mutation reference.",
+      "Track notices, objections and verification steps. Respond within the period stated in any notice.",
+      "After the order is passed, verify the updated 7/12 or property-card entry on the official portal."
+    ],
+    "docs": [
+      "Registered sale deed / transfer document or other legally relevant supporting record",
+      "Death certificate and heirship / succession documents where the mutation is based on inheritance",
+      "Existing 7/12, 8A or property-card record",
+      "Applicant identity and contact details",
+      "Any affidavit, consent or additional document required for the selected mutation category"
+    ],
+    "notes": [
+      "Mutation updates the revenue record; it does not replace a registered deed or determine every ownership dispute.",
+      "If an objection or competing claim is filed, the revenue authority may require further inquiry or a hearing.",
+      "Use only the documents required for the selected mutation type; there is no single universal checklist for every case."
+    ],
+    "links": [
+      [
+        "Maharashtra Land Records – Official Portal",
+        "https://bhumiabhilekh.maharashtra.gov.in/",
+        "e-Hakk and mutation-related services"
+      ],
+      [
+        "Mahabhumi Dashboard",
+        "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard",
+        "Integrated land-record services"
+      ],
+      [
+        "MahaBhulekh",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "Verify the updated land-record entry"
+      ]
+    ]
+  },
+  "maharashtra-e-mojni-land-measurement-guide": {
+    "id": "maharashtra-e-mojni-land-measurement-guide",
+    "icon": "📏",
+    "type": "Maharashtra • Land Records / e-Mojni",
+    "title": "Apply for Land Measurement – Maharashtra e-Mojni",
+    "desc": "Find the official land-measurement route and check the application category, fee and document list for the parcel.",
+    "status": "Official Maharashtra land-measurement process • timelines vary by application and office",
+    "updated": "Information checked 25 December 2026",
+    "overview": "e-Mojni is Maharashtra's land-measurement service route. The applicant should identify the parcel and choose the measurement category relevant to the purpose, such as boundary measurement or another survey request. Fees, notices, scheduling and required papers depend on the type of measurement and the competent land-records office. An online request is not proof that a boundary has been physically measured or marked.",
+    "elig": [
+      "The request must relate to land within Maharashtra and should be filed by an owner, interested party or other applicant permitted under the current rules.",
+      "The applicant should identify the correct survey / group number and location.",
+      "Where other holders or adjoining landholders are affected, the department may issue notices as required by the procedure."
+    ],
+    "steps": [
+      "Open the official Mahabhumi / Land Records portal and select the e-Mojni service.",
+      "Choose the correct measurement category and read the latest instructions.",
+      "Enter district, taluka, village and survey / group number details.",
+      "Enter applicant information and the purpose / scope of measurement.",
+      "Upload the documents required by the current form and pay the official fee shown.",
+      "Submit the application and save the acknowledgement / measurement request number.",
+      "Track the appointment, notice and measurement status through the portal or the concerned Land Records Office.",
+      "Keep the final measurement record / map and order safely after the process is completed."
+    ],
+    "docs": [
+      "Existing 7/12, 8A or property-card record",
+      "Survey / Group Number and village information",
+      "Registered deed or other proof of interest, where required",
+      "Applicant identity and contact details",
+      "Previous measurement map or order, if available",
+      "Other papers required by the selected measurement category"
+    ],
+    "notes": [
+      "The fee and expected completion time can differ by measurement type and the current department schedule.",
+      "A map or boundary shown on a website does not replace an official field measurement.",
+      "If the parcel is already subject to a court or revenue dispute, disclose relevant case / order details where the application asks for them."
+    ],
+    "links": [
+      [
+        "Mahabhumi – Official Maharashtra Land Records Dashboard",
+        "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard",
+        "Access e-Mojni and related services"
+      ],
+      [
+        "Maharashtra Land Records Department",
+        "https://bhumiabhilekh.maharashtra.gov.in/",
+        "Official department information"
+      ],
+      [
+        "MahaBhulekh",
+        "https://bhulekh.mahabhumi.gov.in/",
+        "View current land-record extracts"
+      ]
+    ]
+  },
+  "bombay-high-court-services-guide": {
+    "id": "bombay-high-court-services-guide",
+    "icon": "🏛️",
+    "type": "Maharashtra • Bombay High Court",
+    "title": "Bombay High Court – Case Information, Cause Lists and Notices",
+    "desc": "Use the Bombay High Court's official website for court notices, cause lists and available case-information services.",
+    "status": "Official High Court website",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Bombay High Court website publishes court-related information such as notices, cause lists, judgments and links to case-information services. A user should select the correct bench and case type and check the latest daily cause list or case record. District and taluka court matters should be searched through the national eCourts Services district-court portal. A listed cause-list date is subject to court updates and orders.",
+    "elig": [
+      "The matter should be before the Bombay High Court or one of its benches.",
+      "The user should know the case number, party name, advocate or other details required by the selected search service.",
+      "Choose the correct bench and case category before relying on a result."
+    ],
+    "steps": [
+      "Open the official Bombay High Court website.",
+      "Select the relevant bench and open the case status, cause list, judgment or notice section.",
+      "Enter the case or party information requested by the official page.",
+      "Review the current case entry, listing date and any published order.",
+      "Check the latest cause list and orders again before attending court or relying on a hearing date.",
+      "Save or download the official order / cause-list document for reference."
+    ],
+    "docs": [
+      "Case number and year, if available",
+      "Bench / court location",
+      "Party name or advocate details, if required",
+      "Earlier order or notice reference"
+    ],
+    "notes": [
+      "The Bombay High Court portal covers High Court matters, not every district-court or revenue-court proceeding.",
+      "A cause list can be revised; confirm the latest official list and any subsequent judicial order.",
+      "For District and Taluka court cases, use eCourts Services rather than assuming the High Court search includes them."
+    ],
+    "links": [
+      [
+        "Bombay High Court – Official Website",
+        "https://bombayhighcourt.nic.in/",
+        "Case information, cause lists, judgments and notices"
+      ],
+      [
+        "eCourts Services – District and Taluka Courts",
+        "https://services.ecourts.gov.in/",
+        "National district-court case search"
+      ]
+    ]
   }
+}
 };
