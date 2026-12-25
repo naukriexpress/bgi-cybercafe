@@ -1,6 +1,7 @@
 const SUPABASE_URL = "https://vyuxfwibjlxiyplvbwgi.supabase.co";
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_tbDwEcDrQCpjCJPYo3AyNg_Cmf2YdER";
 const STATIC_SERVICE_IDS = new Set(require("../data/sitemap-static-service-ids.json"));
+const STATIC_NEWS_IDS = new Set(require("../data/sitemap-static-news-ids.json"));
 const SITE_ORIGIN = "https://www.bgicybercafe.world";
 const SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9";
 
@@ -57,7 +58,7 @@ module.exports = async function handler(req, res) {
     }
     for (const row of newsRows) {
       const id = String(row.id || "").trim();
-      if (!id || !/^[A-Za-z0-9._-]{1,160}$/.test(id)) continue;
+      if (!id || STATIC_NEWS_IDS.has(id) || !/^[A-Za-z0-9._-]{1,160}$/.test(id)) continue;
       addUrl(SITE_ORIGIN + "/news-detail.html?id=" + encodeURIComponent(id));
     }
     const body = '<?xml version="1.0" encoding="UTF-8"?>\n' +
