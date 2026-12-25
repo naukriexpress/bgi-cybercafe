@@ -2452,5 +2452,441 @@ window.GOVERNMENT_LINK_DETAILS = {
       "Reference guide supplied – 2025–26 cycle",
       "https://edu.filmy4app.com/mp-post-matric-scholarship-2025-26/"
     ]
+  },
+  "aadhaar-download-guide": {
+    "id": "aadhaar-download-guide",
+    "icon": "🪪",
+    "type": "UIDAI • Identity document",
+    "title": "Download e-Aadhaar Online – UIDAI",
+    "desc": "Download a password-protected, digitally signed Aadhaar PDF through UIDAI's MyAadhaar service using an Aadhaar number, Enrolment ID or another supported reference.",
+    "status": "Free service • UIDAI official portal",
+    "updated": "Information checked 25 December 2026",
+    "overview": "e-Aadhaar is the electronic PDF version of Aadhaar issued and digitally signed by the Unique Identification Authority of India. UIDAI confirms that e-Aadhaar is equally valid as the physical Aadhaar letter. It can be downloaded through the MyAadhaar portal or the official Aadhaar mobile app. A Masked Aadhaar is also available; it displays only the last four digits of the Aadhaar number.",
+    "elig": [
+      "The Aadhaar must already have been generated. If enrolment is still being processed, first check the enrolment status.",
+      "For the usual OTP download, the mobile number must be registered with Aadhaar and available to receive verification.",
+      "Use one of the identifiers accepted on the portal, such as Aadhaar Number, Enrolment ID (EID) or Virtual ID (VID)."
+    ],
+    "steps": [
+      "Open UIDAI's official MyAadhaar download page.",
+      "Choose the identifier option and enter the Aadhaar Number, EID or VID exactly as shown in your record.",
+      "Enter the CAPTCHA and request the verification code. Complete authentication using the registered mobile OTP or another method currently offered by UIDAI.",
+      "Select Download Aadhaar. Choose Masked Aadhaar when you do not need all digits visible.",
+      "Save the PDF on a private device. Open it in a PDF reader and check the digital signature / QR code before using it.",
+      "Share the file only with an organisation that genuinely requires Aadhaar proof."
+    ],
+    "docs": [
+      "Aadhaar Number, Enrolment ID or another identifier accepted by the portal",
+      "Access to the mobile number registered with Aadhaar for OTP verification, unless using another UIDAI-supported method",
+      "A PDF reader to open the downloaded document"
+    ],
+    "notes": [
+      "The e-Aadhaar PDF is password-protected. UIDAI's stated format is the first four letters of the name in CAPITAL letters followed by the year of birth (YYYY). For short names, follow UIDAI's examples.",
+      "Masked Aadhaar hides the first eight digits and displays only the last four.",
+      "Downloading e-Aadhaar through UIDAI is free. Avoid websites or agents asking for payment.",
+      "Never disclose Aadhaar OTP, TOTP or the full Aadhaar number to an unknown caller or unofficial website.",
+      "If the registered mobile is unavailable, use UIDAI's authorised update / Aadhaar Seva Kendra route instead of an unofficial download service."
+    ],
+    "links": [
+      [
+        "Download e-Aadhaar – MyAadhaar",
+        "https://myaadhaar.uidai.gov.in/genricDownloadAadhaar/en",
+        "Official UIDAI download"
+      ],
+      [
+        "UIDAI – Aadhaar Online Services",
+        "https://www.uidai.gov.in/en/aadhaar-online-services",
+        "Official e-Aadhaar, update and PVC services"
+      ],
+      [
+        "UIDAI – My Aadhaar",
+        "https://uidai.gov.in/en/my-aadhaar",
+        "Official resident services"
+      ],
+      [
+        "Aadhaar Handbook for Residents – e-Aadhaar instructions",
+        "https://www.uidai.gov.in/images/LR_Aadhaar_Handbook_2026.pdf",
+        "Official PDF guide"
+      ],
+      [
+        "UIDAI Contact & Support",
+        "https://uidai.gov.in/en/contact-support.html",
+        "Official help and support"
+      ]
+    ],
+    "ref": [
+      "UIDAI official guidance",
+      "https://www.uidai.gov.in/en/aadhaar-online-services"
+    ]
+  },
+  "eci-voter-services-guide": {
+    "id": "eci-voter-services-guide",
+    "icon": "🗳️",
+    "type": "Election Commission of India • Voter services",
+    "title": "Voter Registration, Correction, e-EPIC and Electoral Roll",
+    "desc": "Use the Election Commission of India's Citizen Service Portal to enrol as a voter, update an existing record, check your name, download e-EPIC or track an application.",
+    "status": "Official ECI portal • choose the correct form",
+    "updated": "Information checked 25 December 2026",
+    "overview": "The Election Commission of India provides voter services through its Voters' Services Portal. The online system covers new voter registration, overseas elector registration, deletion / objection, correction or shifting of an existing entry, electoral-roll search, e-EPIC download and application tracking. The appropriate form depends on the elector's situation; using the wrong form can delay processing.",
+    "elig": [
+      "For general voter registration, the applicant must be an Indian citizen and meet the age requirement on one of the qualifying dates used for electoral-roll revision: 1 January, 1 April, 1 July or 1 October.",
+      "Form 6 is for new general voter registration. Form 6A is for eligible overseas Indian electors who have not acquired foreign citizenship.",
+      "Form 7 is used for deletion / objection. Form 8 covers correction, shifting of residence, replacement EPIC or marking of disability, as applicable."
+    ],
+    "steps": [
+      "Open the official ECI Voters' Services Portal and sign in or create an account.",
+      "Search the electoral roll first to confirm whether the person is already enrolled and avoid duplicate registration.",
+      "Choose the correct form: Form 6 for a new general elector; Form 6A for an eligible overseas elector; Form 7 for deletion / objection; Form 8 for correction, shifting or replacement EPIC.",
+      "Enter constituency, personal details and contact information accurately. Upload the proof documents requested by the live form.",
+      "Submit the application and save the acknowledgement / reference number.",
+      "Use Track Application Status to follow the request. The Electoral Registration Officer / BLO may complete verification before approval.",
+      "After approval, use the portal's e-EPIC facility when the digital voter card is available."
+    ],
+    "docs": [
+      "Recent photograph, where requested",
+      "Age proof accepted by the current ECI form",
+      "Ordinary residence proof accepted by the form",
+      "Existing EPIC details for correction, shifting or replacement requests",
+      "Overseas elector documents for Form 6A, as specified by ECI"
+    ],
+    "notes": [
+      "A voter ID card and an electoral-roll entry are related but not identical. The elector must be correctly enrolled in the relevant constituency roll to vote there.",
+      "Do not submit a second Form 6 if the person is already registered. Use Form 8 for the relevant correction or shifting request.",
+      "No agent can guarantee approval; the competent Electoral Registration Officer checks the form and supporting records.",
+      "ECI's voter helpline number is 1950. Confirm current local contact details on the official portal."
+    ],
+    "links": [
+      [
+        "ECI Voters' Services Portal",
+        "https://voters.eci.gov.in/",
+        "Official application, correction and tracking"
+      ],
+      [
+        "Search Your Name in the Electoral Roll",
+        "https://electoralsearch.eci.gov.in/",
+        "Official voter search"
+      ],
+      [
+        "Election Commission – How to Register to Vote",
+        "https://www.eci.gov.in/faq/en/how-to-register",
+        "Official form guidance"
+      ],
+      [
+        "ECI Main Website",
+        "https://www.eci.gov.in/",
+        "Official notices and voter information"
+      ]
+    ],
+    "ref": [
+      "Election Commission of India – official voter guidance",
+      "https://www.eci.gov.in/faq/en/how-to-register"
+    ]
+  },
+  "aaple-sarkar-citizen-services": {
+    "id": "aaple-sarkar-citizen-services",
+    "icon": "🏛️",
+    "type": "Government of Maharashtra • Citizen services",
+    "title": "Aaple Sarkar – Apply for Maharashtra Government Services",
+    "desc": "Create a citizen profile, apply for notified services, track an application and verify an authenticated certificate through Maharashtra's public-service portal.",
+    "status": "Maharashtra • service availability depends on department and local rules",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Aaple Sarkar is the Government of Maharashtra's citizen portal for services notified under the Maharashtra Right to Public Services Act, 2015. Citizens can create a profile, select an available department service, submit information and documents, pay the prescribed fee where applicable, and track the application using its Application ID. The portal also provides authenticated-certificate verification and information about appeals for delayed or unjustifiably rejected services.",
+    "elig": [
+      "The applicant must meet the conditions of the particular certificate, licence or public service selected.",
+      "Some services require Maharashtra residence, a specific district / local jurisdiction, a category certificate or other supporting evidence.",
+      "Not every government service is available online through Aaple Sarkar. The portal identifies notified services and displays notices when a service is handled through another government platform."
+    ],
+    "steps": [
+      "Open Aaple Sarkar and choose New User registration if you do not already have a profile.",
+      "Complete the identity / mobile verification option displayed by the portal and create your login. Enter names, dates and addresses exactly as recorded in supporting documents.",
+      "Sign in and use the department / service list or search facility to find the required service.",
+      "Read eligibility, document checklist, designated officer and time limit before completing the form.",
+      "Attach legible documents and pay the fee shown by the portal, if applicable.",
+      "Save the Application ID and acknowledgement. Use Track your Application to monitor progress.",
+      "After approval, download the authenticated certificate and use certificate verification with its 18-digit barcode where applicable."
+    ],
+    "docs": [
+      "Identity proof and mobile verification details",
+      "Address / residence proof where required",
+      "Service-specific records such as income, caste, age, land, education or family documents",
+      "Recent photograph or declaration where the service requires it",
+      "Application fee receipt / payment reference, if a fee is charged"
+    ],
+    "notes": [
+      "Documents, fees and processing time are service-specific; do not use one generic checklist for every certificate.",
+      "The portal says a physical visit is generally not required unless the law or selected service requires one.",
+      "Some services have moved to the MAITRI portal. Follow the current routing notice on Aaple Sarkar rather than an old saved link.",
+      "Under the Right to Public Services framework, eligible citizens may use the prescribed first / second appeal route and the RTS Commission route for qualifying delays or wrongful rejection.",
+      "Aaple Sarkar lists a 24x7 citizen call centre at 1800 120 8040; verify the latest contact details on the portal."
+    ],
+    "links": [
+      [
+        "Aaple Sarkar – Citizen Login / Registration",
+        "https://aaplesarkar.mahaonline.gov.in/en/Login/",
+        "Official Maharashtra citizen portal"
+      ],
+      [
+        "Department Notified Services and Time Limits",
+        "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices_RTS",
+        "Official service list"
+      ],
+      [
+        "RTS Commission",
+        "https://rts.maharashtra.gov.in/",
+        "Appeal and commission information"
+      ],
+      [
+        "MAITRI Portal",
+        "https://maitri.maharashtra.gov.in/",
+        "Official platform for services moved from Aaple Sarkar"
+      ]
+    ],
+    "ref": [
+      "Aaple Sarkar – Government of Maharashtra",
+      "https://aaplesarkar.mahaonline.gov.in/en/Login/"
+    ]
+  },
+  "mahadbt-2026-27-student-guide": {
+    "id": "mahadbt-2026-27-student-guide",
+    "icon": "🎓",
+    "type": "Maharashtra • Scholarships and direct benefit",
+    "title": "MahaDBT 2.0 – Maharashtra Scholarship Application Guide",
+    "desc": "For Academic Year 2026–27, fresh and renewal scholarship applications must be submitted through MahaDBT 2.0. The earlier portal remains relevant for specified 2025–26 and sent-back cases.",
+    "status": "AY 2026–27 applications routed to MahaDBT 2.0",
+    "updated": "Portal notice checked 25 December 2026",
+    "overview": "MahaDBT is the Government of Maharashtra's Direct Benefit Transfer platform for post-matric scholarships, fee reimbursement and other notified welfare schemes. The portal currently distinguishes by academic year: fresh and renewal applications for 2026–27 are accepted only through MahaDBT 2.0. The older MahaDBT 1.0 portal remains relevant for specified 2025–26 fresh applications and earlier sent-back applications within the notice period. Students should select the academic year and scheme carefully before starting an application.",
+    "elig": [
+      "Eligibility varies by scheme, department, category, domicile, family income, course, institution recognition and previous academic performance.",
+      "Students should confirm that their course and college are mapped to the selected scheme before submitting.",
+      "Bank account, Aadhaar and other identity information must meet the current portal verification rules."
+    ],
+    "steps": [
+      "Open MahaDBT 2.0 for a fresh or renewal application for Academic Year 2026–27.",
+      "Register / sign in using the current portal's applicant registration process and complete the profile.",
+      "Select the department and scheme matching the student's category, course, institution and academic year.",
+      "Read the scheme-specific criteria and document checklist. Confirm that the course and college are available in the portal.",
+      "Complete the form, upload clear documents and submit. Save the application number.",
+      "Monitor the dashboard for institute scrutiny, department remarks, sent-back corrections or sanction status.",
+      "For a 2025–26 application or a case returned for correction under the earlier portal, read the live MahaDBT 1.0 notice before using that login."
+    ],
+    "docs": [
+      "Aadhaar / identity information as required by the portal",
+      "Maharashtra domicile / residence proof, where required",
+      "Caste certificate and validity certificate where required by the scheme",
+      "Income certificate for the applicable financial year",
+      "Previous examination marksheet",
+      "Current admission / fee receipt and bonafide certificate",
+      "Bank passbook / account details and other scheme-specific records"
+    ],
+    "notes": [
+      "The official notice checked on 25 December 2026 states that all fresh and renewal applications for AY 2026–27 must use MahaDBT 2.0.",
+      "The same notice says MahaDBT 1.0 is active for AY 2025–26 fresh applications up to 31 December 2026 and for specified sent-back cases from earlier academic years.",
+      "A course-not-eligible or course-not-visible message should be checked with the institution and scheme department. Do not select an unrelated course merely to pass the form.",
+      "Submitting an application does not guarantee approval or immediate payment. Institute and department verification are part of the process."
+    ],
+    "links": [
+      [
+        "MahaDBT 2.0 – Academic Year 2026–27",
+        "https://mahadbt2.maharashtra.gov.in/",
+        "Official current application portal"
+      ],
+      [
+        "MahaDBT 1.0 – Previous academic-year / sent-back cases",
+        "https://mahadbt.maharashtra.gov.in/Login/Login",
+        "Official earlier portal"
+      ],
+      [
+        "MahaDBT – Official notices and help videos",
+        "https://mahadbt.maharashtra.gov.in/Home/Index",
+        "Portal guidance and important notices"
+      ]
+    ],
+    "ref": [
+      "MahaDBT – Official portal notice",
+      "https://mahadbt.maharashtra.gov.in/Home/Index"
+    ]
+  },
+  "digilocker-issued-documents-guide": {
+    "id": "digilocker-issued-documents-guide",
+    "icon": "📁",
+    "type": "Digital India • Verified documents",
+    "title": "DigiLocker – Fetch and Download Government-Issued Documents",
+    "desc": "Access digitally issued marksheets, certificates and identity documents from participating authorities, then securely share or verify the official record.",
+    "status": "Free citizen service • issuer availability varies",
+    "updated": "Information checked 25 December 2026",
+    "overview": "DigiLocker is a Government of India digital document wallet under the Ministry of Electronics and Information Technology. Citizens can create an account, verify their identity, search for an issuer and fetch a document directly from that issuer's system. Records in Issued Documents are different from files personally uploaded to Drive: issued records contain issuer-linked information that can be electronically verified. An uploaded scan is useful for storage but does not become an issuer-authenticated certificate merely by uploading it.",
+    "elig": [
+      "Any citizen can create a basic DigiLocker account using a supported mobile-number registration route.",
+      "A verified account using Aadhaar or another supported Government ID unlocks additional facilities for fetching issued documents and sharing verified credentials.",
+      "The required document must be available from an issuer integrated with DigiLocker, and the details entered must match that issuer's records."
+    ],
+    "steps": [
+      "Open the official DigiLocker website or its official mobile app.",
+      "Create an account using the mobile number and verification option shown by the service.",
+      "Complete identity verification if you need access to issued documents or verified-account features.",
+      "Use Search / Browse Documents to find the issuing department, board or organisation.",
+      "Select the document type and enter the requested details, such as roll number, examination year or registration number.",
+      "Fetch the record and check it under Issued Documents, not just Drive / Uploaded Documents.",
+      "Download the available PDF or use DigiLocker's secure sharing / verification option when an institution requests the digital record."
+    ],
+    "docs": [
+      "Mobile number for account creation and OTP",
+      "Aadhaar or another supported Government ID for identity verification where required",
+      "Issuer-specific details such as examination year, roll number, registration number, driving-licence number or certificate number"
+    ],
+    "notes": [
+      "DigiLocker is free for citizens. Be cautious of private websites charging a fee to create an account.",
+      "Issued documents fetched from an authorised issuer are digitally verifiable and treated at par with corresponding originals under applicable law. User-uploaded scans are not issuer-issued records.",
+      "A document may not appear if the issuing authority has not integrated it, has not released the record or the entered information does not match.",
+      "For Maharashtra SSC / HSC marksheets, use the Maharashtra Board eMarkSheet issuer route; the Board portal states that records from 1990 are available and are integrated with DigiLocker."
+    ],
+    "links": [
+      [
+        "DigiLocker – Official Login / Registration",
+        "https://www.digilocker.gov.in/",
+        "Official citizen service"
+      ],
+      [
+        "DigiLocker – Official FAQ",
+        "https://www.digilocker.gov.in/web/about/faq",
+        "Account, issued documents and legal validity"
+      ],
+      [
+        "Maharashtra Board eMarkSheet",
+        "https://www.boardmarksheet.maharashtra.gov.in/emarksheet/",
+        "SSC / HSC digital marksheets"
+      ],
+      [
+        "DigiLocker – About the Platform",
+        "https://www.digilocker.gov.in/web/about/about-digilocker",
+        "MeitY platform information"
+      ]
+    ],
+    "ref": [
+      "DigiLocker – Official FAQ",
+      "https://www.digilocker.gov.in/web/about/faq"
+    ]
+  },
+  "pm-kisan-registration-status-guide": {
+    "id": "pm-kisan-registration-status-guide",
+    "icon": "🌾",
+    "type": "Government of India • Farmer income support",
+    "title": "PM-KISAN – New Farmer Registration, eKYC and Payment Status",
+    "desc": "Eligible landholding farmer families may receive ₹6,000 per year in three DBT instalments. Use the official PM-KISAN Farmers Corner to register, complete eKYC and check status.",
+    "status": "eKYC mandatory • State land-record verification applies",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a Central Sector income-support scheme. Eligible landholding farmer families receive ₹6,000 per year in three equal instalments of ₹2,000, transferred directly to a beneficiary bank account. The family definition and exclusion rules apply: cultivating another person's land by itself does not establish eligibility. State / UT authorities verify farmer and land-record information before benefits are released.",
+    "elig": [
+      "The eligible unit is a landholding farmer family, defined under the scheme as husband, wife and minor children who own cultivable land as per State / UT land records.",
+      "Institutional landholders are excluded. Other exclusions include specified constitutional / elected office holders, certain serving or retired government employees, pensioners receiving the notified pension threshold, income-tax payers and practising registered professionals, subject to the detailed guidelines and exceptions.",
+      "The State must verify landholding and applicant details. Tenant farmers or persons cultivating land that is not recorded in their eligible family landholding generally do not qualify solely on the basis of cultivation."
+    ],
+    "steps": [
+      "Open the official PM-KISAN portal and choose New Farmer Registration in Farmers Corner.",
+      "Select the applicant type and complete Aadhaar / mobile verification as instructed.",
+      "Enter personal, bank and land-record details accurately. Names and ownership information should match the State's records.",
+      "Submit the self-registration and note the acknowledgement / registration number.",
+      "Complete State / district / block verification before expecting beneficiary approval.",
+      "Complete eKYC. The portal states that eKYC is mandatory; available methods include OTP-based eKYC and authorised biometric / app-assisted routes.",
+      "Use Know Your Status to check registration, eligibility, eKYC and payment details. Where available, the page may show transaction reference, bank and credit status."
+    ],
+    "docs": [
+      "Aadhaar details and access to its registered mobile / supported authentication method",
+      "Land records such as 7/12, 8A or the State landholding record",
+      "Bank account and IFSC details for DBT",
+      "Mobile number and applicant / family information",
+      "Any additional declaration or land verification requested by the State authority"
+    ],
+    "notes": [
+      "The scheme benefit is ₹6,000 per eligible family per year in three ₹2,000 instalments; it is not a monthly payment.",
+      "eKYC is mandatory. If OTP-based verification is not possible, use the authorised biometric / mobile-app route or visit an authorised CSC as directed by the portal.",
+      "The PM-KISAN portal flags suspected cases, including land ownership acquired after 1 February 2019 or more than one family member receiving benefits, for verification. Check Know Your Status for the reason shown in a particular case.",
+      "Do not pay an agent for guaranteed registration or instalment release. Never share bank PINs, OTPs or passwords."
+    ],
+    "links": [
+      [
+        "PM-KISAN – Official Farmers Corner",
+        "https://pmkisan.gov.in/",
+        "New Farmer Registration and scheme services"
+      ],
+      [
+        "PM-KISAN – Know Your Status",
+        "https://www.pmkisan.gov.in/beneficiarystatus_new.aspx",
+        "Registration and payment status"
+      ],
+      [
+        "PM-KISAN – eKYC Information",
+        "https://www.pmkisan.gov.in/KnowAboutEKYC.aspx",
+        "Official eKYC instructions"
+      ],
+      [
+        "PM-KISAN – Operational Guidelines",
+        "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+        "Eligibility, family definition and exclusions"
+      ]
+    ],
+    "ref": [
+      "PM-KISAN – Official scheme portal",
+      "https://pmkisan.gov.in/"
+    ]
+  },
+  "maharashtra-marriage-registration-guide": {
+    "id": "maharashtra-marriage-registration-guide",
+    "icon": "💍",
+    "type": "Maharashtra • Urban local-body service",
+    "title": "Marriage Registration in Maharashtra – Municipal Online Service",
+    "desc": "Urban residents can use the MahaULB citizen portal to check marriage registration, correction and certificate re-issue services. The local body verifies records and fees.",
+    "status": "Maharashtra urban local bodies • service availability depends on ULB",
+    "updated": "Information checked 25 December 2026",
+    "overview": "Maharashtra's MahaULB platform includes citizen services for Marriage Registration and Certificate, correction of a marriage record and re-issue of a certificate. The citizen application captures applicant information, marriage details, witness information and a document checklist. The local municipal authority / Urban Local Body verifies the application and processes the certificate. The portal route is intended for participating urban local bodies; rural areas and cases governed by a different statutory process may need the relevant local Registrar or other competent authority.",
+    "elig": [
+      "The applicant must apply to the competent local authority for the place / jurisdiction relevant to the marriage and meet the applicable legal requirements.",
+      "The couple must provide truthful marriage, identity, age, address and witness details as requested by the selected local body.",
+      "Required documents, fees, appointments and physical verification can differ by municipal corporation, council or Nagar Panchayat."
+    ],
+    "steps": [
+      "Open the official MahaULB citizen portal and select the relevant Urban Local Body / municipal area.",
+      "Create a citizen account or sign in using the registration and OTP process displayed by the portal.",
+      "Open Marriage Registration and Certificate. Confirm that the selected local body is responsible for the relevant jurisdiction.",
+      "Complete the applicant information, marriage details, application information and witness details sections.",
+      "Upload or present the documents shown in the portal checklist. Review names, dates and addresses before submission.",
+      "Pay the fee displayed by the official portal, if applicable, and save the receipt / application reference.",
+      "Attend any document verification or appointment required by the local body. Track the application and download / collect the certificate after approval."
+    ],
+    "docs": [
+      "Identity and age proof of both spouses, as specified by the local authority",
+      "Address / residence proof and details of the relevant municipal jurisdiction",
+      "Marriage date and place details, and supporting proof required by the local body",
+      "Photographs / marriage photographs if requested",
+      "Witness identity and address details",
+      "Additional declaration, affidavit or record shown in the current MahaULB checklist"
+    ],
+    "notes": [
+      "This is a preparation guide, not a universal document list. Follow the checklist shown for the selected ULB before submitting.",
+      "Do not use the Uttar Pradesh IGRS marriage-registration link for a Maharashtra municipal application.",
+      "The MahaULB manual includes separate services for new registration, correction and re-issue of a marriage certificate.",
+      "For rural areas or a case outside the selected urban local body, contact the competent local Registrar / Gram Panchayat or registration authority."
+    ],
+    "links": [
+      [
+        "MahaULB – Maharashtra Urban Local Bodies Citizen Portal",
+        "https://mahaulb.in/MahaULB/index",
+        "Official citizen login and services"
+      ],
+      [
+        "MahaULB – Marriage Module User Manual",
+        "https://mahaulb.in/MahaULB/pdf/manual/marriage-registeration.pdf",
+        "Official process and application fields"
+      ],
+      [
+        "Aaple Sarkar – Maharashtra Citizen Services",
+        "https://aaplesarkar.mahaonline.gov.in/en/Login/",
+        "Other notified Maharashtra public services"
+      ]
+    ],
+    "ref": [
+      "MahaULB – official marriage module manual",
+      "https://mahaulb.in/MahaULB/pdf/manual/marriage-registeration.pdf"
+    ]
   }
 };
