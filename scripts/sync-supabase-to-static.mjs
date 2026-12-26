@@ -23,6 +23,30 @@ const manifestPath = "data/content-snapshot-manifest.json";
 const manifest = JSON.parse(await fs.readFile(manifestPath, "utf8"));
 const expected = manifest.baseline_counts || {};
 
+const [governmentDetailsSource, governmentDirectoryHtml] = await Promise.all([
+  fs.readFile("js/government-link-details.js", "utf8"),
+  fs.readFile("government-links.html", "utf8")
+]);
+const governmentAssignment = governmentDetailsSource.indexOf("window.GOVERNMENT_LINK_DETAILS");
+if (governmentAssignment < 0) throw new Error("Could not locate the saved government guide data.");
+const governmentEquals = governmentDetailsSource.indexOf("=", governmentAssignment);
+const governmentGuides = JSON.parse(
+  governmentDetailsSource.slice(governmentEquals + 1).trim().replace(/;\\s*$/, "")
+);
+const governmentGuideCount = Object.keys(governmentGuides).length;
+const governmentResourceCardCount = (
+  governmentDirectoryHtml.match(/class=["'][^"']*\\bgov-resource-card\\b[^"']*["']/g) || []
+).length;
+if (!governmentGuideCount || !governmentResourceCardCount) {
+  throw new Error("Government directory snapshot is incomplete; refusing to refresh GitHub snapshots.");
+}
+if (governmentGuideCount < Number(expected.government_link_detail_guides || 0)) {
+  throw new Error("Government guide count is lower than the saved baseline; refusing to overwrite snapshots.");
+}
+if (governmentResourceCardCount < Number(expected.government_directory_resource_cards || 0)) {
+  throw new Error("Government directory card count is lower than the saved baseline; refusing to overwrite snapshots.");
+}
+
 const [settingsRows, serviceRows, newsRows, documentRows] = await Promise.all([
   readTable("settings", "select=*&id=eq.1"),
   readTable("services", "select=*&order=sort_order.asc"),
@@ -105,7 +129,9 @@ manifest.baseline_counts = {
   homepage_service_records: services.length,
   full_service_detail_records: services.length,
   master_document_labels: masterDocuments.length,
-  homepage_news_snapshot: news.length
+  homepage_news_snapshot: news.length,
+  government_link_detail_guides: governmentGuideCount,
+  government_directory_resource_cards: governmentResourceCardCount
 };
 manifest.github_snapshot_files = [...new Set([
   ...(manifest.github_snapshot_files || []),
@@ -116,9 +142,12 @@ manifest.github_snapshot_files = [...new Set([
   "data/sitemap-static-news-ids.json",
   "sitemap-static.xml"
 ])];
+manifest.storage_policy = manifest.storage_policy || {};
+manifest.storage_policy.baseline_content =
+  `All current website pages and baseline content are version-controlled in GitHub, including ${services.length} service records, ${governmentResourceCardCount} government directory resource cards and ${governmentGuideCount} government/public-service detail guides.`;
 manifest.notes = [
   `The GitHub snapshot was refreshed from Supabase on ${manifest.snapshot_date}: ${services.length} service records, ${news.length} notice records and ${masterDocuments.length} master-document labels.`,
-  "Government directory resource cards and the 168 existing government/public-service detail guides remain version-controlled in GitHub.",
+  `Government directory resource cards (${governmentResourceCardCount}) and government/public-service detail guides (${governmentGuideCount}) remain version-controlled in GitHub.`,
   "The sitemap includes all exported static service/news detail URLs; sitemap-live.xml excludes those saved IDs and lists only later Supabase records.",
   "The export does not edit AdSense scripts, publisher IDs, ads.txt or advertising configuration."
 ];
