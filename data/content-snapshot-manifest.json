@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-25",
+  "snapshot_date": "2026-12-26",
   "site": "https://www.bgicybercafe.world/",
   "storage_policy": {
-    "baseline_content": "Current published pages, 23 baseline service records, government directory and detail guides are version-controlled in GitHub.",
+    "baseline_content": "All current website pages and baseline content are version-controlled in GitHub, including 32 service records, 199 government directory resource cards and 168 government/public-service detail guides.",
     "future_admin_created_services": "Supabase; public pages merge new records with the GitHub baseline.",
     "future_admin_created_news": "Supabase; public news pages merge new records with the GitHub baseline.",
     "future_admin_created_master_documents": "Supabase for new admin additions.",
@@ -32,8 +32,8 @@
     "js/sitemap.js"
   ],
   "notes": [
-    "The GitHub snapshot was refreshed from Supabase on 2026-12-25: 32 service records, 5 notice records and 173 master-document labels.",
-    "Government directory resource cards and the 168 existing government/public-service detail guides remain version-controlled in GitHub.",
+    "The GitHub snapshot was refreshed from Supabase on 2026-12-26: 32 service records, 5 notice records and 173 master-document labels.",
+    "Government directory resource cards (199) and government/public-service detail guides (168) remain version-controlled in GitHub.",
     "The sitemap includes all exported static service/news detail URLs; sitemap-live.xml excludes those saved IDs and lists only later Supabase records.",
     "The export does not edit AdSense scripts, publisher IDs, ads.txt or advertising configuration."
   ]
