@@ -31,11 +31,11 @@ const governmentAssignment = governmentDetailsSource.indexOf("window.GOVERNMENT_
 if (governmentAssignment < 0) throw new Error("Could not locate the saved government guide data.");
 const governmentEquals = governmentDetailsSource.indexOf("=", governmentAssignment);
 const governmentGuides = JSON.parse(
-  governmentDetailsSource.slice(governmentEquals + 1).trim().replace(/;\\s*$/, "")
+  governmentDetailsSource.slice(governmentEquals + 1).trim().replace(/;\s*$/, "")
 );
 const governmentGuideCount = Object.keys(governmentGuides).length;
 const governmentResourceCardCount = (
-  governmentDirectoryHtml.match(/class=["'][^"']*\\bgov-resource-card\\b[^"']*["']/g) || []
+  governmentDirectoryHtml.match(/class=["'][^"']*\bgov-resource-card\b[^"']*["']/g) || []
 ).length;
 if (!governmentGuideCount || !governmentResourceCardCount) {
   throw new Error("Government directory snapshot is incomplete; refusing to refresh GitHub snapshots.");
