@@ -2095,3 +2095,33 @@ html[data-theme="dark"] .btn-share-whatsapp {
   color:#b9f1cb;
 }
 html[data-theme="dark"] .btn-share-whatsapp:hover { background:#205237; color:#e0ffe9; }
+
+/* Align WhatsApp sharing as a full-width action below the primary service buttons. */
+#services .service-actions .btn-share-whatsapp {
+  grid-column: 1 / -1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: stretch;
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  box-sizing: border-box;
+  padding: 9px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-shadow: 0 2px 7px rgba(23, 107, 59, .08);
+}
+#services .service-actions .btn-share-whatsapp:hover {
+  transform: translateY(-1px);
+}
+#services .service-actions .btn-share-whatsapp:focus-visible {
+  outline: 3px solid rgba(37, 160, 88, .35);
+  outline-offset: 2px;
+}
+
